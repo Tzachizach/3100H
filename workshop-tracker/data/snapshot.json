@@ -1,32 +1,184 @@
 {
- "checked_at": "2026-12-12T16:04:42Z",
+ "checked_at": "2026-12-12T16:05:47Z",
  "departments": [
   {
    "school": "Columbia University",
    "unit": "Columbia Business School \u2014 Accounting Division",
    "series_name": "Accounting Seminars (Accounting Division seminar series)",
-   "monitor_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events",
+   "monitor_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
    "other_urls": [
     "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2025-2026",
     "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027 (guessed from the 2025-26 URL pattern; returned HTTP 403 like every other business.columbia.edu URL)",
     "https://business.columbia.edu/faculty/divisions/accounting/2026-columbia-burton-accounting-conference"
    ],
    "fall2026": {
-    "status": "blocked",
-    "verified": false,
-    "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events",
-    "note": "business.columbia.edu returned HTTP 403 to curl: a Cloudflare 'Just a moment...' bot-check page. WebFetch also failed (host could not be resolved). Search results showed only the 2025-26 seminar page and no Fall 2026 listing. No events recorded.",
-    "events": []
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+    "note": "Checked by hand in Chrome, Dec 12, 2026. No paper titles on the page.",
+    "events": [
+     {
+      "date": "2026-09-11",
+      "speaker": "Kathryn Kadous",
+      "affiliation": "Emory University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-09-18",
+      "speaker": "Maria Khrakovsky",
+      "affiliation": "The Ohio State University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-09-26",
+      "speaker": "Li Azinovic Yang",
+      "affiliation": "University of Chicago",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "Page says Friday, Sep 26, 2026, which is a Saturday; checked by hand in Chrome"
+     },
+     {
+      "date": "2026-10-09",
+      "speaker": "Anna Costello",
+      "affiliation": "University of Chicago",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-10-16",
+      "speaker": "Clare Wang",
+      "affiliation": "University of Colorado, Boulder",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-10-30",
+      "speaker": "Haresh Sapra",
+      "affiliation": "University of Chicago",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-11-05",
+      "speaker": "Beth Blankspoor",
+      "affiliation": "University of Washington",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-11-18",
+      "speaker": "Liyan Yang",
+      "affiliation": "University of Toronto",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-12-11",
+      "speaker": "Sinja Leonelli",
+      "affiliation": "NYU",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "Page says Dec 11, 2025 within the 2026-27 list; Dec 11, 2026 is the Friday; checked by hand in Chrome"
+     }
+    ]
    },
    "spring2027": {
-    "status": "blocked",
-    "verified": false,
-    "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events",
-    "note": "Same block as Fall 2026. Search found no Spring 2027 Columbia accounting seminar listing. No events recorded.",
-    "events": []
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+    "note": "Checked by hand in Chrome, Dec 12, 2026. Rooms TBD, no paper titles.",
+    "events": [
+     {
+      "date": "2027-02-26",
+      "speaker": "Mohan Venkatachalam",
+      "affiliation": "Duke University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2027-03-12",
+      "speaker": "Tanya Paul",
+      "affiliation": "UC Berkeley",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2027-04-02",
+      "speaker": "Jing Wen",
+      "affiliation": "City University of Hong Kong",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2027-04-09",
+      "speaker": "David Veenman",
+      "affiliation": "University of Amsterdam",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2027-04-16",
+      "speaker": "Richard Sloan",
+      "affiliation": "University of Southern California",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "Page spells the name 'Richard Sload'; checked by hand in Chrome"
+     },
+     {
+      "date": "2027-04-23",
+      "speaker": "Cyrus Aghamolla",
+      "affiliation": "Rice University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     }
+    ]
    },
-   "latest_year_listed": "2025-26 (unverified: seen only in search results; the site could not be loaded)",
-   "notes": "The site could not be loaded: HTTP 403 (Cloudflare bot check) on curl, and WebFetch could not resolve the host. A per-year archive page exists, /seminars-and-events/accounting-seminars-2025-2026 (search leads, unverified: Friday 10:30 AM-12:00 PM sessions, Jeremy Bertomeu on 2025-09-12 through Bradford Levy on 2026-04-24). The 2026-27 page, if there is one, probably follows the same URL pattern. Other series: Burton Accounting Conference (45th, Nov 6-7, 2026), Junior Accounting Conference, Management Accounting Conference. To check the live schedule, open it in a browser or ask the division."
+   "latest_year_listed": "2026-27",
+   "notes": "Checked by hand in Chrome on Dec 12, 2026 (the site blocks automated checks). Schedule is on the 'Accounting Seminars (2026-2027)' page linked from the division's seminars page. No titles or coauthors listed."
   },
   {
    "school": "Cornell University",
@@ -184,21 +336,62 @@
     "https://www.hbs.edu/faculty/research/seminars-conferences/Pages/default.aspx"
    ],
    "fall2026": {
-    "status": "blocked",
-    "verified": false,
-    "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
-    "note": "www.hbs.edu answers automated requests with HTTP 202 and a JavaScript bot challenge ('we need to verify that you're not a robot') on both the A&M events page and the central Seminars & Conferences page; WebFetch could not resolve the host. Web search turned up only Fall 2025 A&M seminars (Oct 1-Dec 3, 2025, Hawes 101) and nothing for Fall 2026, so no events recorded.",
-    "events": []
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+    "note": "Checked by hand in Chrome; listed under the page's 'Past' filter. No paper titles.",
+    "events": [
+     {
+      "date": "2026-09-23",
+      "speaker": "Gaizka Ormazabal",
+      "affiliation": "IESE",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-09-30",
+      "speaker": "Clive Lennox",
+      "affiliation": "USC Marshall",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-10-14",
+      "speaker": "Chloe Xie",
+      "affiliation": "MIT Sloan",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     },
+     {
+      "date": "2026-11-04",
+      "speaker": "Jody Grewal",
+      "affiliation": "University of Toronto Mississauga",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
+     }
+    ]
    },
    "spring2027": {
-    "status": "blocked",
-    "verified": false,
+    "status": "not_found",
+    "verified": true,
     "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
-    "note": "Blocked by bot challenge; web search found no Spring 2027 A&M seminar listings.",
+    "note": "Page shows 'Upcoming (0)'.",
     "events": []
    },
-   "latest_year_listed": "unknown (page blocked; search snippets suggest Fall 2025 / 2025-26)",
-   "notes": "Needs a real browser to check. Per search snippets: series is limited to HBS faculty and doctoral students, 12:00-1:45 pm in Hawes 101, contact cneal@hbs.edu."
+   "latest_year_listed": "2026-27 (fall only)",
+   "notes": "Checked by hand in Chrome on Dec 12, 2026 (the site blocks automated checks). Entries read 'A&M Seminar - <name>'. Last event before Fall 2026: Valeri Nikolaev (Chicago Booth), 2026-05-14."
   },
   {
    "school": "Indiana University",
@@ -1260,28 +1453,59 @@
    "school": "University of Michigan",
    "unit": "Stephen M. Ross School of Business \u2014 Accounting Area",
    "series_name": "Kapnick Accounting Seminar Series",
-   "monitor_url": "https://michiganross.umich.edu/faculty-research/accounting-workshops",
+   "monitor_url": "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting/kapnick-seminar-series",
    "other_urls": [
     "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting/kapnick-seminar-series",
     "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting",
     "http://paton.bus.umich.edu/conference/harvey-e-kapnick-accounting-spring-conference"
    ],
    "fall2026": {
-    "status": "blocked",
-    "verified": false,
-    "source_url": "https://michiganross.umich.edu/faculty-research/accounting-workshops",
-    "note": "michiganross.umich.edu returned HTTP 403 to curl: a Cloudflare 'Just a moment...' bot-check page, for both the accounting-workshops and kapnick-seminar-series URLs. WebFetch also failed (host could not be resolved). Search results showed the series description but no Fall 2026 dates or speakers. No events recorded.",
-    "events": []
+    "status": "partial",
+    "verified": true,
+    "source_url": "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting/kapnick-seminar-series",
+    "note": "Checked by hand in Chrome. The page shows month and day only, no year.",
+    "events": [
+     {
+      "date": "2026-10-30",
+      "speaker": "David Volant",
+      "affiliation": "Indiana University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting/kapnick-seminar-series",
+      "verified": true,
+      "status_note": "Year not shown on page; Fall 2026 assumed; checked by hand in Chrome"
+     },
+     {
+      "date": "2026-11-06",
+      "speaker": "Jim Naughton",
+      "affiliation": "University of Virginia",
+      "title": "Environmental Regulatory Fragmentation",
+      "coauthors": null,
+      "source_url": "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting/kapnick-seminar-series",
+      "verified": true,
+      "status_note": "Year not shown on page; Fall 2026 assumed; checked by hand in Chrome"
+     },
+     {
+      "date": "2026-12-11",
+      "speaker": "Stephen Glaeser",
+      "affiliation": "University of North Carolina, Chapel Hill",
+      "title": "Tax Spillovers in Investment: Evidence from Bonus Depreciation and Innovation",
+      "coauthors": null,
+      "source_url": "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting/kapnick-seminar-series",
+      "verified": true,
+      "status_note": "Year not shown on page; Fall 2026 assumed; checked by hand in Chrome"
+     }
+    ]
    },
    "spring2027": {
-    "status": "blocked",
-    "verified": false,
-    "source_url": "https://michiganross.umich.edu/faculty-research/accounting-workshops",
-    "note": "Same block as Fall 2026. Search found no Winter 2027 Kapnick schedule. Michigan calls its January-April term 'Winter'. No events recorded.",
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting/kapnick-seminar-series",
+    "note": "No winter/spring section on the Kapnick seminar page.",
     "events": []
    },
-   "latest_year_listed": "Fall 2024 (unverified: the only schedule seen in search results, a page titled 'Kapnick Accounting Seminar Series - Fall 2024 Schedule')",
-   "notes": "The site could not be loaded (HTTP 403 Cloudflare bot check; WebFetch could not resolve the host). Search leads, unverified: the Fall 2024 page listed Brandon Gipper (Stanford, Nov 1), Brian Miller (Indiana, Nov 8) and Matthew Bloomfield (Wharton, Nov 19), 3:00-4:20 pm. The Harvey E. Kapnick Accounting Spring Conference (Paton Center) is a separate event and was listed for May 7-8, 2026. Faculty support contact shown in search: Sue Ruehle. To check the live schedule, open it in a browser or ask the area."
+   "latest_year_listed": "2026-27 (fall only; year inferred)",
+   "notes": "Checked by hand in Chrome on Dec 12, 2026 (the site blocks automated checks). The accounting-workshops URL redirects to the Kapnick Accounting Seminar Series page."
   },
   {
    "school": "University of North Carolina at Chapel Hill",
@@ -1314,17 +1538,17 @@
    "school": "University of Notre Dame",
    "unit": "Mendoza College of Business \u2014 Department of Accountancy",
    "series_name": "Accountancy Seminars (Eugene B. Clark Research Seminar Series)",
-   "monitor_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+   "monitor_url": "https://mendoza.nd.edu/speaker-series/eugene-b-clark-research-seminar-series/accountancy",
    "other_urls": [
     "https://mendoza.nd.edu/news-events/speaker-series/eugene-clark-research-seminar-series/",
     "https://mendoza.nd.edu/research-faculty/",
     "https://mendoza.nd.edu/events/category/clark-research-seminar-series/list/?eventDisplay=past"
    ],
    "fall2026": {
-    "status": "blocked",
-    "verified": false,
-    "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
-    "note": "The official page could not be loaded: curl got HTTP 403 (bot protection) and WebFetch failed. The event below comes only from search-index text of the Clark series listing and the research-faculty page. The category page also showed a conflicting slot for the same speaker (Nov 17, 9:00-10:15am). Other Fall 2026 talks may exist.",
+    "status": "partial",
+    "verified": true,
+    "source_url": "https://mendoza.nd.edu/events/10353",
+    "note": "Checked by hand in Chrome; from the Mendoza events calendar filtered to the Clark series.",
     "events": [
      {
       "date": "2026-11-13",
@@ -1332,20 +1556,21 @@
       "affiliation": "University of Wisconsin-Madison",
       "title": null,
       "coauthors": null,
-      "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
-      "verified": false
+      "source_url": "https://mendoza.nd.edu/events/10353",
+      "verified": true,
+      "status_note": "checked by hand in Chrome"
      }
     ]
    },
    "spring2027": {
-    "status": "blocked",
-    "verified": false,
-    "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
-    "note": "The official page could not be loaded (403). Search results showed no 2027 accountancy seminars.",
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://mendoza.nd.edu/events?type=Eugene+B+Clark+Research+Seminar+Series&start=2026-08-01&end=2027-05-31",
+    "note": "No Spring 2027 accountancy seminars in the Clark series calendar.",
     "events": []
    },
-   "latest_year_listed": "2026-27 per search index (one Fall 2026 event, unverified)",
-   "notes": "mendoza.nd.edu refuses automated access (HTTP 403). Seminars usually run Fridays 10:00-11:15am, with one event page per talk. Search results also showed past talks: Spring 2026 had Granja (Chicago, Feb 20), Blann (Georgia Tech, Feb 27) and Armstrong (Stanford, Mar 20); Fall 2025 had Grewal (Toronto, Oct 3), Ogneva (USC, Oct 17) and Yoon (BU, Oct 31, 2025). The department also held the 2026 Notre Dame Accounting Research Conference (Sept 2026, on Cvent), a conference and not this series."
+   "latest_year_listed": "2025-26 on the seminars page; one 2026-27 talk in the events calendar",
+   "notes": "Checked by hand in Chrome on Dec 12, 2026 (the site blocks automated checks). The old category URL now returns 404. The Accountancy Seminars page still lists 2025-26 (last: Christopher S. Armstrong, Stanford, 2026-03-20); only Wangerin appears for 2026-27 in the events calendar."
   },
   {
    "school": "University of Pennsylvania",

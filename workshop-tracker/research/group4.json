@@ -1,238 +1,238 @@
 [
-  {
-    "school": "University of Washington",
-    "unit": "Foster School of Business — Accounting",
-    "series_name": "Accounting Research Workshop (ACCTG 599, weekly; no public schedule page)",
-    "monitor_url": "https://foster.uw.edu/faculty-research/academic-departments/accounting/",
-    "other_urls": [
-      "https://foster.uw.edu/academics/degree-programs/phd-program/major-areas-of-specialization/accounting/",
-      "https://foster.uw.edu/page-sitemap.xml",
-      "https://foster.uw.edu/wp-json/tribe/events/v1/events?search=accounting&start_date=2026-07-01&end_date=2027-06-30"
-    ],
-    "fall2026": {
-      "status": "not_found",
-      "source_url": "https://foster.uw.edu/faculty-research/academic-departments/accounting/",
-      "note": "The accounting department page loaded (200) but has no seminar or workshop section. The site sitemap has /seminars/ pages for Finance, Marketing, ISOM and Management & Organization but none for Accounting. The Foster events calendar API, searched for accounting, seminar and workshop in 2026-27, returns only Executive Education events.",
-      "verified": true,
-      "events": []
-    },
-    "spring2027": {
-      "status": "not_found",
-      "source_url": "https://foster.uw.edu/faculty-research/academic-departments/accounting/",
-      "note": "Same as Fall: no public listing of accounting workshop speakers anywhere on foster.uw.edu.",
-      "verified": true,
-      "events": []
-    },
-    "latest_year_listed": "none (no public accounting workshop schedule on the site)",
-    "notes": "The PhD accounting page (loaded) lists 'ACCTG 599 (1) Accounting Research Workshop — Weekly accounting workshop series', so the series exists but its schedule is not public. monitor_url remains the department landing page because no schedule page exists. Accounting conference pages exist (UW Financial Reporting Conference, UBCOW Conference, RAST 2024, Burgstahler Conference); these are conferences, not the workshop. The sitemap was last modified 2026-12-11."
+ {
+  "school": "University of Washington",
+  "unit": "Foster School of Business \u2014 Accounting",
+  "series_name": "Accounting Research Workshop (ACCTG 599, weekly; no public schedule page)",
+  "monitor_url": "https://foster.uw.edu/faculty-research/academic-departments/accounting/",
+  "other_urls": [
+   "https://foster.uw.edu/academics/degree-programs/phd-program/major-areas-of-specialization/accounting/",
+   "https://foster.uw.edu/page-sitemap.xml",
+   "https://foster.uw.edu/wp-json/tribe/events/v1/events?search=accounting&start_date=2026-07-01&end_date=2027-06-30"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "source_url": "https://foster.uw.edu/faculty-research/academic-departments/accounting/",
+   "note": "The accounting department page loaded (200) but has no seminar or workshop section. The site sitemap has /seminars/ pages for Finance, Marketing, ISOM and Management & Organization but none for Accounting. The Foster events calendar API, searched for accounting, seminar and workshop in 2026-27, returns only Executive Education events.",
+   "verified": true,
+   "events": []
   },
-  {
-    "school": "University of North Carolina at Chapel Hill",
-    "unit": "Kenan-Flagler Business School — Accounting",
-    "series_name": "Accounting research workshop (no public schedule page)",
-    "monitor_url": "https://www.kenan-flagler.unc.edu/programs/phd/academics-areas/accounting/",
-    "other_urls": [
-      "https://www.kenan-flagler.unc.edu/accounting/",
-      "https://www.kenan-flagler.unc.edu/wp-sitemap.xml",
-      "https://www.kenan-flagler.unc.edu/events/"
-    ],
-    "fall2026": {
-      "status": "not_found",
-      "source_url": "https://www.kenan-flagler.unc.edu/programs/phd/academics-areas/accounting/",
-      "note": "I loaded the PhD accounting page, the /accounting/ page and the /research/ page; none lists a workshop schedule. I scanned all 1,694 event URLs in the WordPress sitemap (last modified 2026-12-09): there are no accounting research workshop or seminar events, only MAC admissions events, symposia and similar. The WordPress search API returned nothing.",
-      "verified": true,
-      "events": []
-    },
-    "spring2027": {
-      "status": "not_found",
-      "source_url": "https://www.kenan-flagler.unc.edu/programs/phd/academics-areas/accounting/",
-      "note": "Same as Fall: no public Spring 2027 accounting workshop listing found.",
-      "verified": true,
-      "events": []
-    },
-    "latest_year_listed": "none (no public accounting workshop schedule on the site)",
-    "notes": "UNC does not appear to post its accounting workshop schedule publicly. The PhD page lists only PhD seminar courses (e.g., Seminar in Empirical Accounting Research). Other series: the UNC Tax Symposium. In the earlier search pass, one summary dated it Apr 16-17, 2027 (paper deadline Dec 15, 2026) and another said Mar 18-19, 2027. I did not re-verify it on the site."
+  "spring2027": {
+   "status": "not_found",
+   "source_url": "https://foster.uw.edu/faculty-research/academic-departments/accounting/",
+   "note": "Same as Fall: no public listing of accounting workshop speakers anywhere on foster.uw.edu.",
+   "verified": true,
+   "events": []
   },
-  {
-    "school": "Indiana University",
-    "unit": "Kelley School of Business — Accounting",
-    "series_name": "Accounting Department Research Workshop",
-    "monitor_url": "https://kelley.iu.edu/faculty-research/departments/accounting/events/index.html",
-    "other_urls": [
-      "https://events.iu.edu/kelley-departments/all/tags/Accounting",
-      "https://events.iu.edu/live/json/events/tag/Accounting/start_date/2026-07-01/end_date/2027-06-30/max/200"
-    ],
-    "fall2026": {
-      "status": "posted",
-      "source_url": "https://events.iu.edu/live/json/events/tag/Accounting/start_date/2026-07-01/end_date/2027-06-30/max/200",
-      "note": "I checked the events.iu.edu (LiveWhale) JSON feed for Accounting-tagged Kelley Departments events in 2026-27: 5 Friday workshops, 3:15-4:30 p.m., Godfrey Graduate and Executive Education Center. No paper titles are shown; the descriptions say only 'will present a research paper'. Fall events have dropped off the Kelley page, which shows only upcoming events.",
-      "verified": true,
-      "events": [
-        {
-          "date": "2026-09-11",
-          "speaker": "Greg Miller",
-          "affiliation": "University of Michigan",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2378879-accounting-workshop-with-greg-miller",
-          "verified": true
-        },
-        {
-          "date": "2026-10-16",
-          "speaker": "Sarah Zechman",
-          "affiliation": "University of Colorado",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2378880-accounting-workshop-with-sarah-zechman",
-          "verified": true
-        },
-        {
-          "date": "2026-10-23",
-          "speaker": "John McInnis",
-          "affiliation": "University of Texas at Austin",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2378882-accounting-workshop-with-john-mcinnis",
-          "verified": true
-        },
-        {
-          "date": "2026-10-30",
-          "speaker": "Steve Smith",
-          "affiliation": "Brigham Young University",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2378883-accounting-workshop-with-steve-smith",
-          "verified": true
-        },
-        {
-          "date": "2026-11-13",
-          "speaker": "Leo Barcellos",
-          "affiliation": "Arizona State University",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2378885-accounting-workshop-with-leo-barcellos",
-          "verified": true
-        }
-      ]
-    },
-    "spring2027": {
-      "status": "posted",
-      "source_url": "https://kelley.iu.edu/faculty-research/departments/accounting/events/index.html",
-      "note": "Shown on the Kelley accounting events page and in the events.iu.edu feed: 6 Friday workshops, 3:15-4:30 p.m., Godfrey Center. No paper titles are given. Affiliations are as written on the pages.",
-      "verified": true,
-      "events": [
-        {
-          "date": "2027-02-26",
-          "speaker": "Nicole Cade",
-          "affiliation": "University of Pittsburgh",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2497360-accounting-workshop-with-nicole-cade",
-          "verified": true
-        },
-        {
-          "date": "2027-03-05",
-          "speaker": "Jenna Burke",
-          "affiliation": "University of Colorado (linked profile is CU Denver)",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2497363-accounting-workshop-with-jenna-burke",
-          "verified": true
-        },
-        {
-          "date": "2027-03-12",
-          "speaker": "John Barrios",
-          "affiliation": "Yale",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2497366-accounting-workshop-with-john-barrios",
-          "verified": true
-        },
-        {
-          "date": "2027-03-26",
-          "speaker": "Leo Barcellos",
-          "affiliation": "Arizona State",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2501588-accounting-workshop-with-leo-barcellos",
-          "verified": true
-        },
-        {
-          "date": "2027-04-16",
-          "speaker": "Ed deHaan",
-          "affiliation": "Stanford",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2497367-accounting-department-workshop-with-ed-dehaan",
-          "verified": true
-        },
-        {
-          "date": "2027-04-23",
-          "speaker": "Anup Srivastava",
-          "affiliation": "University of Calgary",
-          "title": null,
-          "coauthors": null,
-          "source_url": "https://events.iu.edu/kelley-departments/event/2497368-accounting-workshop-with-calgary-university",
-          "verified": true
-        }
-      ]
-    },
-    "latest_year_listed": "2026-27",
-    "notes": "Leo Barcellos (Arizona State) is listed twice: 2026-11-13 (Fall) and 2027-03-26 (Spring). The Spring event was created later (feed last_modified about 2026-12-08), which may mean a reschedule, but the Fall event is still in the feed and not marked canceled. Spring events were last modified around 2026-12-02 to 12-08. The Apr 23 event is titled 'Accounting Workshop with Calgary University'; its description names the speaker as Anup Srivastava. Other series: the Kelley Accounting Research Symposium, 2026-10-02, with presenters Mark Piorkowski (Indiana), Jasmine Bol (Tulane), Jeff Hoopes (UNC), Lisa Tiplady (Notre Dame) and Ben Van Landuyt (UIUC). The page also mentions brown bag seminars, but none are listed. The events.iu.edu pages render with JavaScript, so the JSON feed URL is the most reliable to monitor; the Kelley page lists upcoming events only."
+  "latest_year_listed": "none (no public accounting workshop schedule on the site)",
+  "notes": "The PhD accounting page (loaded) lists 'ACCTG 599 (1) Accounting Research Workshop \u2014 Weekly accounting workshop series', so the series exists but its schedule is not public. monitor_url remains the department landing page because no schedule page exists. Accounting conference pages exist (UW Financial Reporting Conference, UBCOW Conference, RAST 2024, Burgstahler Conference); these are conferences, not the workshop. The sitemap was last modified 2026-12-11."
+ },
+ {
+  "school": "University of North Carolina at Chapel Hill",
+  "unit": "Kenan-Flagler Business School \u2014 Accounting",
+  "series_name": "Accounting research workshop (no public schedule page)",
+  "monitor_url": "https://www.kenan-flagler.unc.edu/programs/phd/academics-areas/accounting/",
+  "other_urls": [
+   "https://www.kenan-flagler.unc.edu/accounting/",
+   "https://www.kenan-flagler.unc.edu/wp-sitemap.xml",
+   "https://www.kenan-flagler.unc.edu/events/"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "source_url": "https://www.kenan-flagler.unc.edu/programs/phd/academics-areas/accounting/",
+   "note": "I loaded the PhD accounting page, the /accounting/ page and the /research/ page; none lists a workshop schedule. I scanned all 1,694 event URLs in the WordPress sitemap (last modified 2026-12-09): there are no accounting research workshop or seminar events, only MAC admissions events, symposia and similar. The WordPress search API returned nothing.",
+   "verified": true,
+   "events": []
   },
-  {
-    "school": "University of Rochester",
-    "unit": "Simon Business School — Accounting",
-    "series_name": "Accounting Seminar / Accounting Workshop (ACC 501)",
-    "monitor_url": "https://simon.rochester.edu/faculty-research/areas-of-research/accounting",
-    "other_urls": [
-      "https://simon.rochester.edu/programs/phd/academics/accounting",
-      "https://simon.rochester.edu/sites/default/files/2026-11/Spring-2027-Course-Schedule-11.04.2026.html",
-      "https://simon.rochester.edu/events",
-      "https://simon.rochester.edu/sitemap.xml"
-    ],
-    "fall2026": {
-      "status": "not_found",
-      "source_url": "https://simon.rochester.edu/programs/phd/academics/accounting",
-      "note": "I loaded the PhD accounting page, the accounting research-area page, the /events page and the sitemap (993 URLs). None lists accounting workshop speakers. The PhD page mentions presenting the qualifying paper 'at AEC510 or an Accounting Workshop that fall'.",
-      "verified": true,
-      "events": []
-    },
-    "spring2027": {
-      "status": "not_found",
-      "source_url": "https://simon.rochester.edu/sites/default/files/2026-11/Spring-2027-Course-Schedule-11.04.2026.html",
-      "note": "The Spring 2027 course schedule (generated Nov 4, 2026; loaded) lists ACC 501 section 1, 'Accounting Seminar', instructor Wu, 1 credit, in-person, with no days or times. It names no speakers.",
-      "verified": true,
-      "events": []
-    },
-    "latest_year_listed": "none (no public speaker list on the site)",
-    "notes": "The workshop runs as PhD course ACC 501 (coordinator Wu), and the speaker schedule is not public. The /events page shows only admissions and webinar events. Other series: the Rochester Business & Policy Seminar Series (not accounting), and conferences at /faculty-research/conferences. The JAE Conference was mentioned in the earlier search pass but was not re-verified."
+  "spring2027": {
+   "status": "not_found",
+   "source_url": "https://www.kenan-flagler.unc.edu/programs/phd/academics-areas/accounting/",
+   "note": "Same as Fall: no public Spring 2027 accounting workshop listing found.",
+   "verified": true,
+   "events": []
   },
-  {
-    "school": "Yale University",
-    "unit": "Yale School of Management — Accounting",
-    "series_name": "Accounting seminar (weekly; no public schedule page)",
-    "monitor_url": "https://som.yale.edu/programs/phd/overview/accounting",
-    "other_urls": [
-      "https://som.yale.edu/faculty-research/faculty-directory/accounting",
-      "https://som.yale.edu/event/2026/07/2026-yale-accounting-conference",
-      "https://som.yale.edu/sitemap.xml"
-    ],
-    "fall2026": {
-      "status": "not_found",
-      "source_url": "https://som.yale.edu/programs/phd/overview/accounting",
-      "note": "I loaded the PhD accounting page and scanned the full sitemap (12,062 URLs, last modified 2026-12-11). Yale SOM has seminar-series pages for Finance, Operations, Organizations & Management, Marketing, and Innovation & Entrepreneurship, but none for Accounting. There are no 2026 or 2027 accounting seminar event pages.",
-      "verified": true,
-      "events": []
+  "latest_year_listed": "none (no public accounting workshop schedule on the site)",
+  "notes": "UNC does not appear to post its accounting workshop schedule publicly. The PhD page lists only PhD seminar courses (e.g., Seminar in Empirical Accounting Research). Other series: the UNC Tax Symposium. In the earlier search pass, one summary dated it Apr 16-17, 2027 (paper deadline Dec 15, 2026) and another said Mar 18-19, 2027. I did not re-verify it on the site."
+ },
+ {
+  "school": "Indiana University",
+  "unit": "Kelley School of Business \u2014 Accounting",
+  "series_name": "Accounting Department Research Workshop",
+  "monitor_url": "https://kelley.iu.edu/faculty-research/departments/accounting/events/index.html",
+  "other_urls": [
+   "https://events.iu.edu/kelley-departments/all/tags/Accounting",
+   "https://events.iu.edu/live/json/events/tag/Accounting/start_date/2026-07-01/end_date/2027-06-30/max/200"
+  ],
+  "fall2026": {
+   "status": "posted",
+   "source_url": "https://events.iu.edu/live/json/events/tag/Accounting/start_date/2026-07-01/end_date/2027-06-30/max/200",
+   "note": "I checked the events.iu.edu (LiveWhale) JSON feed for Accounting-tagged Kelley Departments events in 2026-27: 5 Friday workshops, 3:15-4:30 p.m., Godfrey Graduate and Executive Education Center. No paper titles are shown; the descriptions say only 'will present a research paper'. Fall events have dropped off the Kelley page, which shows only upcoming events.",
+   "verified": true,
+   "events": [
+    {
+     "date": "2026-09-11",
+     "speaker": "Greg Miller",
+     "affiliation": "University of Michigan",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2378879-accounting-workshop-with-greg-miller",
+     "verified": true
     },
-    "spring2027": {
-      "status": "not_found",
-      "source_url": "https://som.yale.edu/programs/phd/overview/accounting",
-      "note": "Same as Fall: no public Spring 2027 accounting seminar listing.",
-      "verified": true,
-      "events": []
+    {
+     "date": "2026-10-16",
+     "speaker": "Sarah Zechman",
+     "affiliation": "University of Colorado",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2378880-accounting-workshop-with-sarah-zechman",
+     "verified": true
     },
-    "latest_year_listed": "none (no public accounting seminar schedule on the site)",
-    "notes": "The PhD accounting page mentions 'weekly seminars where faculty and fellow PhD students present and discuss their work', but no speaker list is posted. The only accounting events on the site are conferences: the 2026 Yale Accounting Conference (event page /event/2026/07/, invitation only), plus older recruiting, summer and fall conferences."
-  }
+    {
+     "date": "2026-10-23",
+     "speaker": "John McInnis",
+     "affiliation": "University of Texas at Austin",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2378882-accounting-workshop-with-john-mcinnis",
+     "verified": true
+    },
+    {
+     "date": "2026-10-30",
+     "speaker": "Steve Smith",
+     "affiliation": "Brigham Young University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2378883-accounting-workshop-with-steve-smith",
+     "verified": true
+    },
+    {
+     "date": "2026-11-13",
+     "speaker": "Leo Barcellos",
+     "affiliation": "Arizona State University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2378885-accounting-workshop-with-leo-barcellos",
+     "verified": true
+    }
+   ]
+  },
+  "spring2027": {
+   "status": "posted",
+   "source_url": "https://kelley.iu.edu/faculty-research/departments/accounting/events/index.html",
+   "note": "Shown on the Kelley accounting events page and in the events.iu.edu feed: 6 Friday workshops, 3:15-4:30 p.m., Godfrey Center. No paper titles are given. Affiliations are as written on the pages.",
+   "verified": true,
+   "events": [
+    {
+     "date": "2027-02-26",
+     "speaker": "Nicole Cade",
+     "affiliation": "University of Pittsburgh",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2497360-accounting-workshop-with-nicole-cade",
+     "verified": true
+    },
+    {
+     "date": "2027-03-05",
+     "speaker": "Jenna Burke",
+     "affiliation": "University of Colorado (linked profile is CU Denver)",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2497363-accounting-workshop-with-jenna-burke",
+     "verified": true
+    },
+    {
+     "date": "2027-03-12",
+     "speaker": "John Barrios",
+     "affiliation": "Yale",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2497366-accounting-workshop-with-john-barrios",
+     "verified": true
+    },
+    {
+     "date": "2027-03-26",
+     "speaker": "Leo Barcellos",
+     "affiliation": "Arizona State",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2501588-accounting-workshop-with-leo-barcellos",
+     "verified": true
+    },
+    {
+     "date": "2027-04-16",
+     "speaker": "Ed deHaan",
+     "affiliation": "Stanford",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2497367-accounting-department-workshop-with-ed-dehaan",
+     "verified": true
+    },
+    {
+     "date": "2027-04-23",
+     "speaker": "Anup Srivastava",
+     "affiliation": "University of Calgary",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://events.iu.edu/kelley-departments/event/2497368-accounting-workshop-with-calgary-university",
+     "verified": true
+    }
+   ]
+  },
+  "latest_year_listed": "2026-27",
+  "notes": "Leo Barcellos (Arizona State) is listed twice: 2026-11-13 (Fall) and 2027-03-26 (Spring). The Spring event was created later (feed last_modified about 2026-12-08), which may mean a reschedule, but the Fall event is still in the feed and not marked canceled. Spring events were last modified around 2026-12-02 to 12-08. The Apr 23 event is titled 'Accounting Workshop with Calgary University'; its description names the speaker as Anup Srivastava. Other series: the Kelley Accounting Research Symposium, 2026-10-02, with presenters Mark Piorkowski (Indiana), Jasmine Bol (Tulane), Jeff Hoopes (UNC), Lisa Tiplady (Notre Dame) and Ben Van Landuyt (UIUC). The page also mentions brown bag seminars, but none are listed. The events.iu.edu pages render with JavaScript, so the JSON feed URL is the most reliable to monitor; the Kelley page lists upcoming events only."
+ },
+ {
+  "school": "University of Rochester",
+  "unit": "Simon Business School \u2014 Accounting",
+  "series_name": "Accounting Seminar / Accounting Workshop (ACC 501)",
+  "monitor_url": "https://simon.rochester.edu/faculty-research/areas-of-research/accounting",
+  "other_urls": [
+   "https://simon.rochester.edu/programs/phd/academics/accounting",
+   "https://simon.rochester.edu/sites/default/files/2026-11/Spring-2027-Course-Schedule-11.04.2026.html",
+   "https://simon.rochester.edu/events",
+   "https://simon.rochester.edu/sitemap.xml"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "source_url": "https://simon.rochester.edu/programs/phd/academics/accounting",
+   "note": "I loaded the PhD accounting page, the accounting research-area page, the /events page and the sitemap (993 URLs). None lists accounting workshop speakers. The PhD page mentions presenting the qualifying paper 'at AEC510 or an Accounting Workshop that fall'.",
+   "verified": true,
+   "events": []
+  },
+  "spring2027": {
+   "status": "not_found",
+   "source_url": "https://simon.rochester.edu/sites/default/files/2026-11/Spring-2027-Course-Schedule-11.04.2026.html",
+   "note": "The Spring 2027 course schedule (generated Nov 4, 2026; loaded) lists ACC 501 section 1, 'Accounting Seminar', instructor Wu, 1 credit, in-person, with no days or times. It names no speakers.",
+   "verified": true,
+   "events": []
+  },
+  "latest_year_listed": "none (no public speaker list on the site)",
+  "notes": "The workshop runs as PhD course ACC 501 (coordinator Wu), and the speaker schedule is not public. The /events page shows only admissions and webinar events. Other series: the Rochester Business & Policy Seminar Series (not accounting), and conferences at /faculty-research/conferences. The JAE Conference was mentioned in the earlier search pass but was not re-verified."
+ },
+ {
+  "school": "Yale University",
+  "unit": "Yale School of Management \u2014 Accounting",
+  "series_name": "Accounting seminar (weekly; no public schedule page)",
+  "monitor_url": "https://som.yale.edu/programs/phd/overview/accounting",
+  "other_urls": [
+   "https://som.yale.edu/faculty-research/faculty-directory/accounting",
+   "https://som.yale.edu/event/2026/07/2026-yale-accounting-conference",
+   "https://som.yale.edu/sitemap.xml"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "source_url": "https://som.yale.edu/programs/phd/overview/accounting",
+   "note": "I loaded the PhD accounting page and scanned the full sitemap (12,062 URLs, last modified 2026-12-11). Yale SOM has seminar-series pages for Finance, Operations, Organizations & Management, Marketing, and Innovation & Entrepreneurship, but none for Accounting. There are no 2026 or 2027 accounting seminar event pages.",
+   "verified": true,
+   "events": []
+  },
+  "spring2027": {
+   "status": "not_found",
+   "source_url": "https://som.yale.edu/programs/phd/overview/accounting",
+   "note": "Same as Fall: no public Spring 2027 accounting seminar listing.",
+   "verified": true,
+   "events": []
+  },
+  "latest_year_listed": "none (no public accounting seminar schedule on the site)",
+  "notes": "The PhD accounting page mentions 'weekly seminars where faculty and fellow PhD students present and discuss their work', but no speaker list is posted. The only accounting events on the site are conferences: the 2026 Yale Accounting Conference (event page /event/2026/07/, invitation only), plus older recruiting, summer and fall conferences."
+ }
 ]

@@ -29,6 +29,9 @@ SPEAKER_ALIASES = {
     "John Manuel Barrios": "John Barrios",
     "Joe Pacelli": "Joseph Pacelli",
     "Ethan C. Rouen": "Ethan Rouen",
+    "Beth Blankspoor": "Elizabeth Blankespoor",
+    "Beth Blankespoor": "Elizabeth Blankespoor",
+    "Li Azinovic Yang": "Li Azinovic-Yang",
 }
 
 # Ordered (substring, canonical home institution); first match wins.
@@ -53,6 +56,9 @@ HOME_RULES = [
     ("london business school", "London Business School"), ("lse", "LSE"),
     ("oxford", "Oxford"), ("zurich", "Zurich"), ("bocconi", "Bocconi"), ("iese", "IESE"),
     ("georgia", "Georgia"), ("uic", "UIC"),
+    ("toronto", "Toronto"), ("mit sloan", "MIT"), ("massachusetts institute", "MIT"),
+    ("berkeley", "Berkeley"), ("haas", "Berkeley"), ("emory", "Emory"), ("rice university", "Rice"),
+    ("wisconsin", "Wisconsin"), ("amsterdam", "Amsterdam"), ("city university of hong kong", "CityU Hong Kong"),
 ]
 
 

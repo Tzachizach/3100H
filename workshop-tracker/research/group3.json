@@ -1,7 +1,7 @@
 [
  {
   "school": "Duke University",
-  "unit": "Fuqua School of Business — Accounting",
+  "unit": "Fuqua School of Business \u2014 Accounting",
   "series_name": "Accounting workshop series (area 'Events' page)",
   "monitor_url": "https://areas.fuqua.duke.edu/accounting/workshops/",
   "other_urls": [
@@ -28,7 +28,7 @@
  },
  {
   "school": "New York University",
-  "unit": "Stern School of Business — Department of Accounting",
+  "unit": "Stern School of Business \u2014 Department of Accounting",
   "series_name": "Accounting Department Research Seminar Series",
   "monitor_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
   "other_urls": [
@@ -145,7 +145,7 @@
  },
  {
   "school": "Northwestern University",
-  "unit": "Kellogg School of Management — Accounting Information & Management (AIM)",
+  "unit": "Kellogg School of Management \u2014 Accounting Information & Management (AIM)",
   "series_name": "AIM Seminar Series (Research Seminar)",
   "monitor_url": "https://www.kellogg.northwestern.edu/academics-research/events/?academicDepartments=Accounting%20Information%20%26%20Management",
   "other_urls": [
@@ -191,7 +191,7 @@
      "date": "2026-10-14",
      "speaker": "Daniele Macciocchi",
      "affiliation": "Miami Herbert Business School",
-     "title": "Transparency in Voting: Institutional Investors’ Disclosure of Voting Rationales",
+     "title": "Transparency in Voting: Institutional Investors\u2019 Disclosure of Voting Rationales",
      "coauthors": null,
      "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261014_macciocchi/",
      "verified": true
@@ -237,7 +237,7 @@
  },
  {
   "school": "University of Iowa",
-  "unit": "Tippie College of Business — Department of Accounting",
+  "unit": "Tippie College of Business \u2014 Department of Accounting",
   "series_name": "PwC (PricewaterhouseCoopers) Accounting Workshop / Friday research seminar",
   "monitor_url": "https://events.uiowa.edu/api/v1/views/events_api.json?display_id=month&search=Accounting&filters[startdate][value][date]=01-01-2027&filters[enddate][value][date]=05-31-2027&items_per_page=100&page=0",
   "other_urls": [
@@ -266,7 +266,7 @@
  },
  {
   "school": "University of Illinois Urbana-Champaign",
-  "unit": "Gies College of Business — Department of Accountancy",
+  "unit": "Gies College of Business \u2014 Department of Accountancy",
   "series_name": "Accountancy research workshop (no public schedule found)",
   "monitor_url": "https://calendars.illinois.edu/list/7?KEYWORDS=accountancy&startDate=01/01/2027&endDate=05/31/2027",
   "other_urls": [

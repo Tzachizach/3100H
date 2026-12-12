@@ -82,17 +82,17 @@
   "school": "University of Notre Dame",
   "unit": "Mendoza College of Business \u2014 Department of Accountancy",
   "series_name": "Accountancy Seminars (Eugene B. Clark Research Seminar Series)",
-  "monitor_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+  "monitor_url": "https://mendoza.nd.edu/speaker-series/eugene-b-clark-research-seminar-series/accountancy",
   "other_urls": [
    "https://mendoza.nd.edu/news-events/speaker-series/eugene-clark-research-seminar-series/",
    "https://mendoza.nd.edu/research-faculty/",
    "https://mendoza.nd.edu/events/category/clark-research-seminar-series/list/?eventDisplay=past"
   ],
   "fall2026": {
-   "status": "blocked",
-   "verified": false,
-   "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
-   "note": "The official page could not be loaded: curl got HTTP 403 (bot protection) and WebFetch failed. The event below comes only from search-index text of the Clark series listing and the research-faculty page. The category page also showed a conflicting slot for the same speaker (Nov 17, 9:00-10:15am). Other Fall 2026 talks may exist.",
+   "status": "partial",
+   "verified": true,
+   "source_url": "https://mendoza.nd.edu/events/10353",
+   "note": "Checked by hand in Chrome; from the Mendoza events calendar filtered to the Clark series.",
    "events": [
     {
      "date": "2026-11-13",
@@ -100,20 +100,21 @@
      "affiliation": "University of Wisconsin-Madison",
      "title": null,
      "coauthors": null,
-     "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
-     "verified": false
+     "source_url": "https://mendoza.nd.edu/events/10353",
+     "verified": true,
+     "status_note": "checked by hand in Chrome"
     }
    ]
   },
   "spring2027": {
-   "status": "blocked",
-   "verified": false,
-   "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
-   "note": "The official page could not be loaded (403). Search results showed no 2027 accountancy seminars.",
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://mendoza.nd.edu/events?type=Eugene+B+Clark+Research+Seminar+Series&start=2026-08-01&end=2027-05-31",
+   "note": "No Spring 2027 accountancy seminars in the Clark series calendar.",
    "events": []
   },
-  "latest_year_listed": "2026-27 per search index (one Fall 2026 event, unverified)",
-  "notes": "mendoza.nd.edu refuses automated access (HTTP 403). Seminars usually run Fridays 10:00-11:15am, with one event page per talk. Search results also showed past talks: Spring 2026 had Granja (Chicago, Feb 20), Blann (Georgia Tech, Feb 27) and Armstrong (Stanford, Mar 20); Fall 2025 had Grewal (Toronto, Oct 3), Ogneva (USC, Oct 17) and Yoon (BU, Oct 31, 2025). The department also held the 2026 Notre Dame Accounting Research Conference (Sept 2026, on Cvent), a conference and not this series."
+  "latest_year_listed": "2025-26 on the seminars page; one 2026-27 talk in the events calendar",
+  "notes": "Checked by hand in Chrome on Dec 12, 2026 (the site blocks automated checks). The old category URL now returns 404. The Accountancy Seminars page still lists 2025-26 (last: Christopher S. Armstrong, Stanford, 2026-03-20); only Wangerin appears for 2026-27 in the events calendar."
  },
  {
   "school": "Texas A&M University",

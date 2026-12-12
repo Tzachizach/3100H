@@ -1,7 +1,7 @@
 [
  {
   "school": "University of Chicago",
-  "unit": "Booth School of Business — Accounting",
+  "unit": "Booth School of Business \u2014 Accounting",
   "series_name": "Accounting Research Workshop",
   "monitor_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
   "other_urls": [
@@ -158,7 +158,7 @@
     {
      "date": "2027-04-01",
      "speaker": "Martin Schmalz",
-     "affiliation": "Oxford (Saïd)",
+     "affiliation": "Oxford (Sa\u00efd)",
      "title": null,
      "coauthors": null,
      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
@@ -169,7 +169,7 @@
      "date": "2027-04-05",
      "speaker": "Esteban Aburto",
      "affiliation": "Chicago Booth",
-     "title": "How Does Contract Disclosure Affect Governments’ Ability to Capture Resource Rents?",
+     "title": "How Does Contract Disclosure Affect Governments\u2019 Ability to Capture Resource Rents?",
      "coauthors": null,
      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
      "verified": true,
@@ -242,7 +242,7 @@
     {
      "date": "2027-05-06",
      "speaker": "Thomas Bourveau",
-     "affiliation": "Oxford (Saïd)",
+     "affiliation": "Oxford (Sa\u00efd)",
      "title": null,
      "coauthors": null,
      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
@@ -283,11 +283,11 @@
    ]
   },
   "latest_year_listed": "2026-27",
-  "notes": "Page states: 'The 2026–27 Accounting Research Workshop organizers are Booth professors Li Azinovic-Yang and Anthony Le.' Single HTML page with all three quarters; paper links posted when available. No page last-updated date shown. Dual-modality workshops (link emailed). Related: 2027 Ray Ball JAR Conference Apr 30-May 1, 2027 (separate conference). Verified by curl download on 2026-12-12."
+  "notes": "Page states: 'The 2026\u201327 Accounting Research Workshop organizers are Booth professors Li Azinovic-Yang and Anthony Le.' Single HTML page with all three quarters; paper links posted when available. No page last-updated date shown. Dual-modality workshops (link emailed). Related: 2027 Ray Ball JAR Conference Apr 30-May 1, 2027 (separate conference). Verified by curl download on 2026-12-12."
  },
  {
   "school": "Stanford University",
-  "unit": "Graduate School of Business — Accounting",
+  "unit": "Graduate School of Business \u2014 Accounting",
   "series_name": "Accounting Workshop Series (Accounting Seminar)",
   "monitor_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
   "other_urls": [
@@ -461,7 +461,7 @@
  },
  {
   "school": "University of Pennsylvania",
-  "unit": "Wharton School — Accounting Department",
+  "unit": "Wharton School \u2014 Accounting Department",
   "series_name": "Accounting Department Workshop (Research Seminars)",
   "monitor_url": "https://accounting.wharton.upenn.edu/research/workshops/",
   "other_urls": [
@@ -542,7 +542,7 @@
  },
  {
   "school": "Massachusetts Institute of Technology",
-  "unit": "MIT Sloan School of Management — Accounting Group",
+  "unit": "MIT Sloan School of Management \u2014 Accounting Group",
   "series_name": "Accounting Seminar",
   "monitor_url": "https://sloangroups.mit.edu/SAAS/accounting-seminar/",
   "other_urls": [
@@ -570,27 +570,68 @@
  },
  {
   "school": "Harvard University",
-  "unit": "Harvard Business School — Accounting & Management Unit",
+  "unit": "Harvard Business School \u2014 Accounting & Management Unit",
   "series_name": "Accounting & Management Unit Seminar",
   "monitor_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
   "other_urls": [
    "https://www.hbs.edu/faculty/research/seminars-conferences/Pages/default.aspx"
   ],
   "fall2026": {
-   "status": "blocked",
-   "verified": false,
-   "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
-   "note": "www.hbs.edu answers automated requests with HTTP 202 and a JavaScript bot challenge ('we need to verify that you're not a robot') on both the A&M events page and the central Seminars & Conferences page; WebFetch could not resolve the host. Web search turned up only Fall 2025 A&M seminars (Oct 1-Dec 3, 2025, Hawes 101) and nothing for Fall 2026, so no events recorded.",
-   "events": []
+   "status": "posted",
+   "verified": true,
+   "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+   "note": "Checked by hand in Chrome; listed under the page's 'Past' filter. No paper titles.",
+   "events": [
+    {
+     "date": "2026-09-23",
+     "speaker": "Gaizka Ormazabal",
+     "affiliation": "IESE",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+     "verified": true,
+     "status_note": "checked by hand in Chrome"
+    },
+    {
+     "date": "2026-09-30",
+     "speaker": "Clive Lennox",
+     "affiliation": "USC Marshall",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+     "verified": true,
+     "status_note": "checked by hand in Chrome"
+    },
+    {
+     "date": "2026-10-14",
+     "speaker": "Chloe Xie",
+     "affiliation": "MIT Sloan",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+     "verified": true,
+     "status_note": "checked by hand in Chrome"
+    },
+    {
+     "date": "2026-11-04",
+     "speaker": "Jody Grewal",
+     "affiliation": "University of Toronto Mississauga",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx?filter=past",
+     "verified": true,
+     "status_note": "checked by hand in Chrome"
+    }
+   ]
   },
   "spring2027": {
-   "status": "blocked",
-   "verified": false,
+   "status": "not_found",
+   "verified": true,
    "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
-   "note": "Blocked by bot challenge; web search found no Spring 2027 A&M seminar listings.",
+   "note": "Page shows 'Upcoming (0)'.",
    "events": []
   },
-  "latest_year_listed": "unknown (page blocked; search snippets suggest Fall 2025 / 2025-26)",
-  "notes": "Needs a real browser to check. Per search snippets: series is limited to HBS faculty and doctoral students, 12:00-1:45 pm in Hawes 101, contact cneal@hbs.edu."
+  "latest_year_listed": "2026-27 (fall only)",
+  "notes": "Checked by hand in Chrome on Dec 12, 2026 (the site blocks automated checks). Entries read 'A&M Seminar - <name>'. Last event before Fall 2026: Valeri Nikolaev (Chicago Booth), 2026-05-14."
  }
 ]

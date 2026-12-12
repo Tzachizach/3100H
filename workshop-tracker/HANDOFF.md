@@ -14,34 +14,32 @@ Later, possibly a daily check for updates (not set up yet: Tzachi said "no daily
 
 - 25 departments were researched; **Ohio State (the home department) is excluded from the dashboard**
   at Tzachi's request, so 24 are shown.
-- Spring 2027 speakers public at 6: Chicago Booth, Stanford, Cornell, NYU Stern, Indiana, Berkeley.
-- Fall 2026 speakers listed at 10.
-- 91 invitee slots in total. Booth's internal Monday-noon presenter slots are excluded
+- Spring 2027 speakers public at 7: Chicago Booth, Stanford, Cornell, NYU Stern, Indiana, Berkeley, Columbia.
+- Fall 2026 speakers listed at 13.
+- 113 invitee slots in total (65 fall, 48 spring). Booth's internal Monday-noon presenter slots are excluded
   (they carry a `"slot"` field in `research/group1.json`).
 - Booth and Stanford are on quarters: their "Spring 2027" column includes Winter 2027.
-- 7 invitees are "search only" (Berkeley's 6 Fall 2026 talks, which have since dropped off its
-  page, and 1 Notre Dame name): taken from a search engine's copy of the official page.
+- 6 invitees are "search only" (Berkeley's Fall 2026 talks, which have since dropped off its
+  page): taken from a search engine's copy of the official page.
 
-## Next task: the four pages that block automated checks
+## Done: the four pages that block automated checks
 
-Open each in Chrome (new tab), follow any "2026-2027" / "Spring 2027" link, and record only what
-the page shows:
+Columbia, Michigan, Harvard and Notre Dame were read by hand in Chrome on Dec 12, 2026 and merged
+(their events carry `"status_note": "... checked by hand in Chrome"`). Decisions made:
+- Columbia lists Sinja Leonelli on "Friday, December 11, 2025" inside its 2026-27 list: recorded as 2026-12-11.
+  Its "Friday, September 26, 2026" (a Saturday) is kept as shown, with a note.
+- Columbia spells "Richard Sload": recorded as Richard Sloan (USC), with the page spelling in the note.
+- Michigan's Kapnick page shows month/day only: dates recorded as Fall 2026, flagged "Year not shown on page".
+- Harvard's Fall 2026 talks sit under the page's "Past" filter; "Upcoming (0)" for spring.
+- Notre Dame: only Wangerin (Nov 13) for 2026-27, from the Mendoza events calendar.
 
-1. Columbia:   https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events
-2. Michigan:   https://michiganross.umich.edu/faculty-research/accounting-workshops
-3. Harvard:    https://www.hbs.edu/faculty/units/am/Pages/events.aspx
-4. Notre Dame: https://mendoza.nd.edu/events/category/clark-research-seminar-series/
+These four pages also need a hand check in Chrome for any future update; automated checks are refused.
 
-Write the results into that school's object in `research/group*.json` (Columbia and Michigan
-in group2, Harvard in group1, Notre Dame in group5), keeping the same shape:
-- term `status`: posted | partial | tbd_only | not_found | login_required | blocked
-- term `verified`: true, and set `source_url` to the page the speakers came from
-- each event: `date` (YYYY-MM-DD), `speaker`, `affiliation`, `title`, `coauthors`,
-  `source_url`, `verified`: true, and `"status_note": "checked by hand in Chrome"`
-- replace any `verified: false` (search-only) events for that school with what the page shows
-- update `monitor_url` and `notes`
+## Possible next steps (ask Tzachi first)
 
-Then rebuild (step below) and show Tzachi what changed.
+- A daily (or weekly) recheck of the monitor URLs for changes, especially new Spring 2027 lists.
+  Tzachi said "no daily schedule yet".
+- Confirm Michigan's year and Columbia's two odd dates if they matter.
 
 ## Files
 
