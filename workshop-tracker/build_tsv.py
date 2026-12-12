@@ -17,6 +17,7 @@ STATUS_LABEL = {
     "not_found": "Not found",
     "unreachable": "Site unreachable",
     "login_required": "Login required",
+    "blocked": "Site blocks automated check",
 }
 
 
@@ -34,11 +35,11 @@ def main(results_dir, out_dir, checked_at):
     depts.sort(key=lambda d: d["school"])
 
     school_cols = ["school", "unit", "series_name", "monitor_url",
-                   "fall_status", "fall_count", "fall_url", "fall_note",
-                   "spring_status", "spring_count", "spring_url", "spring_note",
+                   "fall_status", "fall_count", "fall_url", "fall_note", "fall_verified",
+                   "spring_status", "spring_count", "spring_url", "spring_note", "spring_verified",
                    "latest_year_listed", "notes", "checked_at"]
     event_cols = ["id", "school", "term", "date", "speaker", "affiliation",
-                  "title", "coauthors", "source_url"]
+                  "title", "coauthors", "verified", "source_url"]
     srows, erows = [], []
     for d in depts:
         row = {"school": d["school"], "unit": d.get("unit"),
@@ -54,12 +55,14 @@ def main(results_dir, out_dir, checked_at):
             row[pre + "_count"] = len(evs)
             row[pre + "_url"] = t.get("source_url")
             row[pre + "_note"] = t.get("note")
+            row[pre + "_verified"] = "yes" if t.get("verified") else "no"
             for e in evs:
                 erows.append({"school": d["school"], "term": label,
                               "date": e.get("date"), "speaker": e.get("speaker"),
                               "affiliation": e.get("affiliation"),
                               "title": e.get("title"),
                               "coauthors": e.get("coauthors"),
+                              "verified": "yes" if e.get("verified") else "search only",
                               "source_url": e.get("source_url") or t.get("source_url")})
         srows.append(row)
     erows.sort(key=lambda e: (e["term"] != "Fall 2026", str(e["date"] or ""), e["school"]))

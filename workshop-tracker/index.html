@@ -71,7 +71,7 @@
 
   <section class="aw-card" id="status" data-embeddable>
     <h2 class="aw-h2">Status by department</h2>
-    <p class="aw-muted">Posted: named speakers on the page. Partial: some slots named. Dates only / TBD: a calendar with no names yet. Not found: no page for that term located.</p>
+    <p class="aw-muted">Posted: named speakers on the page. Partial: some slots named. Dates only / TBD: a calendar with no names yet. Not found: no page for that term located. Login required or blocked: the page exists but can't be read without a sign-in, or refuses automated checks.</p>
     <div class="aw-scroll">
       <table class="aw-table" data-source="schools" data-row-key="school">
         <thead><tr>
@@ -91,7 +91,7 @@
 
   <section class="aw-card" id="invitees" data-embeddable>
     <h2 class="aw-h2">Invitees</h2>
-    <p class="aw-muted">Every speaker named on a department's page for the two terms, with the paper when the page gives it.</p>
+    <p class="aw-muted">Every speaker named for the two terms, with the paper when the page gives it. "Search only" means the school's page refused our check, so the name comes from a search engine's copy of that page.</p>
     <div class="aw-filters">
       <select class="dash-select" id="f-term" aria-label="Term">
         <option value="">Both terms</option>
@@ -110,6 +110,7 @@
           <th data-field="speaker">Speaker</th>
           <th data-field="affiliation">Home institution</th>
           <th data-field="title">Paper</th>
+          <th data-field="verified">Checked on page</th>
           <th data-field="source_url">Source</th>
         </tr></thead>
         <tbody data-draw="events-body"></tbody>
@@ -209,7 +210,7 @@ window.awFmtDate = (s) => {
 };
 window.awPill = (status) => {
   const s = (status || '').toLowerCase();
-  const cls = s === 'posted' ? 'ok' : (s === 'partial' || s.startsWith('dates')) ? 'warn' : (s.includes('unreach') || s.includes('login')) ? 'bad' : 'none';
+  const cls = s === 'posted' ? 'ok' : (s === 'partial' || s.startsWith('dates')) ? 'warn' : (s.includes('unreach') || s.includes('login') || s.includes('block')) ? 'bad' : 'none';
   const el = document.createElement('span');
   el.className = 'aw-pill ' + cls;
   el.textContent = status || 'Not found';
@@ -295,19 +296,19 @@ dash.draw('events-body', (tb) => {
   tb.replaceChildren();
   const rows = awFiltered();
   if (!rows) {
-    const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 6;
+    const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 7;
     td.textContent = r.status === 'loading' ? 'Loading…' : (r.status === 'error' ? 'The invitee list failed to load.' : '—');
     return;
   }
   if (!rows.length) {
-    const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 6; td.className = 'aw-muted';
+    const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 7; td.className = 'aw-muted';
     td.textContent = 'No invitees match these filters.';
     return;
   }
   let lastTerm = null;
   for (const e of rows) {
     if (!awState.term && e.term !== lastTerm) {
-      const h = tb.insertRow(); const td = h.insertCell(); td.colSpan = 6;
+      const h = tb.insertRow(); const td = h.insertCell(); td.colSpan = 7;
       const b = document.createElement('b'); b.textContent = e.term; td.append(b);
       lastTerm = e.term;
     }
@@ -319,6 +320,7 @@ dash.draw('events-body', (tb) => {
     const t = tr.insertCell();
     t.textContent = e.title || '—';
     if (e.coauthors) { const c = document.createElement('div'); c.className = 'aw-muted'; c.textContent = 'with ' + e.coauthors; t.append(c); }
+    const vc = tr.insertCell(); vc.className = e.verified === 'yes' ? '' : 'aw-muted'; vc.textContent = e.verified === 'yes' ? 'yes' : 'search only';
     tr.insertCell().append(awLink(e.source_url, 'page ↗'));
   }
 });
