@@ -5,7 +5,10 @@ U.S. accounting departments, for Fall 2026 and Spring 2027.
 
 - `data/snapshot.json`: full per-department record (monitor URL, status per term, speakers, notes).
 - `data/schools.tsv`, `data/events.tsv`: flat files the dashboard reads.
-- `build_tsv.py`: turns per-group research JSON into the files above.
+- `research/`: per-group research JSON, the source the data files are built from.
+- `build_tsv.py`: turns `research/` into the files above.
+- `build_offline.py`: writes `export/` (offline dashboard HTML, Excel workbook, CSVs).
+- `HANDOFF.md`: state of the work and next steps, for a session continuing it.
 - `index.html`: the dashboard page (Claude dashboard artifact).
 
 Each department's `monitor_url` is the page to recheck. A daily check would re-fetch those

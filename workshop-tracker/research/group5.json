@@ -1,0 +1,144 @@
+[
+ {
+  "school": "University of Southern California",
+  "unit": "Marshall \u2014 Leventhal School of Accounting",
+  "series_name": "Accounting Research Forum (ARF; outside speakers each semester, run with the PhD course ACCT 621)",
+  "monitor_url": "https://www.marshall.usc.edu/departments/leventhal-school-accounting",
+  "other_urls": [
+   "https://www.marshall.usc.edu/departments/leventhal-school-accounting/faculty",
+   "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/files/accounting_phd_program_handbook_2024-2025_hu1uwup3qi.pdf"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://www.marshall.usc.edu/departments/leventhal-school-accounting",
+   "note": "Checked live on 2026-12-12. The old Accounting Research Forum URL (/departments/leventhal-school-accounting/faculty/accounting-research-forum) now redirects to the generic /departments page. Neither the Leventhal landing page nor its /faculty page links to any seminar, workshop or forum page. Guessed URLs (/seminars, /research, /research-seminars, /faculty/seminars, /leventhal-conferences) all redirect to /departments. No public schedule exists on marshall.usc.edu.",
+   "events": []
+  },
+  "spring2027": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://www.marshall.usc.edu/departments/leventhal-school-accounting",
+   "note": "Same as Fall 2026: no public seminar page.",
+   "events": []
+  },
+  "latest_year_listed": "none currently public (the ARF page has been removed; an older search-index copy showed only Spring 2021)",
+  "notes": "The 2024-25 PhD handbook (PDF) says outside researchers present working papers each semester in the Leventhal Accounting Research Forum. The site no longer publishes the schedule, so it is probably available only internally or by email. monitor_url is the department landing page; watch it for a new seminar link. The SEC & Financial Reporting Conference (June 2026) is a conference, not the workshop series."
+ },
+ {
+  "school": "The Ohio State University",
+  "unit": "Fisher College of Business \u2014 Department of Accounting & MIS",
+  "series_name": "Thomas J. Burns Research Colloquium in Accounting and MIS (TJ Burns Colloquium Series; AMIS Speaker Series page)",
+  "monitor_url": "https://fisher.osu.edu/academic-departments/amis/speaker-series",
+  "other_urls": [
+   "https://fisher.osu.edu/academic-departments/amis/",
+   "https://fisher.osu.edu/academic-departments/amis/current-prospective-students/phd-program/phd-curriculum"
+  ],
+  "fall2026": {
+   "status": "login_required",
+   "verified": true,
+   "source_url": "https://fisher.osu.edu/academic-departments/amis/speaker-series",
+   "note": "Checked live on 2026-12-12. /speaker-series and /speakers both redirect to a Drupal login page (/academic-departments/amis/user/login?destination=/academic-departments/amis/speaker-series). No public copy found: the AMIS home, research and PhD pages do not list colloquium speakers, and /colloquium and /research/colloquium return 404.",
+   "events": []
+  },
+  "spring2027": {
+   "status": "login_required",
+   "verified": true,
+   "source_url": "https://fisher.osu.edu/academic-departments/amis/speaker-series",
+   "note": "Same login wall as Fall 2026.",
+   "events": []
+  },
+  "latest_year_listed": "unknown (page behind login; an older search-index copy showed 2024-25 as the latest year)",
+  "notes": "The AMIS home page still links to /speaker-series, but the page is no longer public. The PhD curriculum page confirms the TJ Burns Colloquium Series is the venue for research presentations and third-year PhD student talks. The page also used to list EY MAcc Speaker Series guests, a professional series. An OSU login, or asking the AMIS office (FCOB-AMIS@osu.edu), is needed to see the schedule."
+ },
+ {
+  "school": "Penn State University",
+  "unit": "Smeal College of Business \u2014 Department of Accounting",
+  "series_name": "Accounting weekly research colloquium (visiting researchers; no public schedule page found)",
+  "monitor_url": "https://smeal.psu.edu/dept/accounting/research",
+  "other_urls": [
+   "https://www.smeal.psu.edu/phd/accounting/",
+   "https://www.smeal.psu.edu/accounting/research/accounting-research-conference",
+   "https://25livepub.collegenet.com/events-calendar/pa/university-park/business/smeal/accounting/finance/mba/marketing/management/trading-room/supply-chain/alumni/smeal-seminars"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://smeal.psu.edu/dept/accounting/research",
+   "note": "Accounting department and research pages and the Smeal events page load (Dec 12, 2026) but list no workshop speakers.",
+   "events": []
+  },
+  "spring2027": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://smeal.psu.edu/dept/accounting/research",
+   "note": "Accounting department and research pages and the Smeal events page load (Dec 12, 2026) but list no workshop speakers.",
+   "events": []
+  },
+  "latest_year_listed": "none found (search index shows no public accounting seminar schedule; the Accounting Research Conference page covers May 2025)",
+  "notes": "Checked live on Dec 12, 2026 after smeal.psu.edu was allowed: smeal.psu.edu/dept/accounting, /dept/accounting/research and /news/events have no accounting seminar listing. The PhD page mentions a weekly research colloquium, but its schedule is not public."
+ },
+ {
+  "school": "University of Notre Dame",
+  "unit": "Mendoza College of Business \u2014 Department of Accountancy",
+  "series_name": "Accountancy Seminars (Eugene B. Clark Research Seminar Series)",
+  "monitor_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+  "other_urls": [
+   "https://mendoza.nd.edu/news-events/speaker-series/eugene-clark-research-seminar-series/",
+   "https://mendoza.nd.edu/research-faculty/",
+   "https://mendoza.nd.edu/events/category/clark-research-seminar-series/list/?eventDisplay=past"
+  ],
+  "fall2026": {
+   "status": "blocked",
+   "verified": false,
+   "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+   "note": "The official page could not be loaded: curl got HTTP 403 (bot protection) and WebFetch failed. The event below comes only from search-index text of the Clark series listing and the research-faculty page. The category page also showed a conflicting slot for the same speaker (Nov 17, 9:00-10:15am). Other Fall 2026 talks may exist.",
+   "events": [
+    {
+     "date": "2026-11-13",
+     "speaker": "Daniel Wangerin",
+     "affiliation": "University of Wisconsin-Madison",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+     "verified": false
+    }
+   ]
+  },
+  "spring2027": {
+   "status": "blocked",
+   "verified": false,
+   "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+   "note": "The official page could not be loaded (403). Search results showed no 2027 accountancy seminars.",
+   "events": []
+  },
+  "latest_year_listed": "2026-27 per search index (one Fall 2026 event, unverified)",
+  "notes": "mendoza.nd.edu refuses automated access (HTTP 403). Seminars usually run Fridays 10:00-11:15am, with one event page per talk. Search results also showed past talks: Spring 2026 had Granja (Chicago, Feb 20), Blann (Georgia Tech, Feb 27) and Armstrong (Stanford, Mar 20); Fall 2025 had Grewal (Toronto, Oct 3), Ogneva (USC, Oct 17) and Yoon (BU, Oct 31, 2025). The department also held the 2026 Notre Dame Accounting Research Conference (Sept 2026, on Cvent), a conference and not this series."
+ },
+ {
+  "school": "Texas A&M University",
+  "unit": "Mays Business School \u2014 James Benjamin Department of Accounting",
+  "series_name": "Accounting workshop program (visiting scholars; no public schedule page)",
+  "monitor_url": "https://mays.tamu.edu/departments/accounting/",
+  "other_urls": [
+   "https://mays.tamu.edu/graduate/phd/accounting/",
+   "https://mays.tamu.edu/page-sitemap.xml"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://mays.tamu.edu/departments/accounting/",
+   "note": "Checked live on 2026-12-12. The accounting department page (HTTP 200) has no seminar or workshop section or link. None of the 299 URLs in the Mays page sitemap is an accounting seminar or workshop page. /departments/accounting/seminars/, /workshops/, /research-workshops/ and /events/ all return 404.",
+   "events": []
+  },
+  "spring2027": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://mays.tamu.edu/departments/accounting/",
+   "note": "Same as Fall 2026: no public schedule.",
+   "events": []
+  },
+  "latest_year_listed": "none (no public workshop schedule)",
+  "notes": "The live PhD Accounting page says the department offers 'a workshop program that brings leading scholars to campus', but the schedule is not published. The old Texas A&M Accounting Research Conference URL (/departments/accounting/texas-am-accounting-research-conference/) now returns 404. Department contact: Accounting@mays.tamu.edu."
+ }
+]

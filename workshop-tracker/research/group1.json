@@ -1,0 +1,596 @@
+[
+ {
+  "school": "University of Chicago",
+  "unit": "Booth School of Business — Accounting",
+  "series_name": "Accounting Research Workshop",
+  "monitor_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+  "other_urls": [
+   "https://www.chicagobooth.edu/research/chookaszian/events/jar-conference",
+   "https://www.chicagobooth.edu/faculty/research-workshops"
+  ],
+  "fall2026": {
+   "status": "posted",
+   "verified": true,
+   "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+   "note": "Autumn 2026 quarter fully posted with titles: 8 talks, Thursdays 1:20-2:50 pm, Harper C06. No workshop Nov 12 (JAE Conference), Nov 26 (Thanksgiving), Dec 10 (exam week).",
+   "events": [
+    {
+     "date": "2026-10-01",
+     "speaker": "Hans Christensen",
+     "affiliation": "Chicago Booth",
+     "title": "Accountants in Developing Economies",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true
+    },
+    {
+     "date": "2026-10-08",
+     "speaker": "Xiaoxi Wu",
+     "affiliation": "Bocconi University",
+     "title": "Skinner (1994) Revisited: Yes, Firms Still Voluntarily Disclose Bad News",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true
+    },
+    {
+     "date": "2026-10-15",
+     "speaker": "Samuel Chang",
+     "affiliation": "Chicago Booth",
+     "title": "Information Sharing in Global Audit Networks",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true
+    },
+    {
+     "date": "2026-10-22",
+     "speaker": "Ivan Marinovic",
+     "affiliation": "Stanford University",
+     "title": "Dynamic Disclosure and Incentives in Expert Services",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true
+    },
+    {
+     "date": "2026-10-29",
+     "speaker": "Qi Chen",
+     "affiliation": "Duke University",
+     "title": "Provisioning Against Bank Runs",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true
+    },
+    {
+     "date": "2026-11-05",
+     "speaker": "Oscar Timmermans",
+     "affiliation": "LSE",
+     "title": "Transparency on the Wrong Margin: Evidence from the Physician Payments Sunshine Act",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true
+    },
+    {
+     "date": "2026-11-19",
+     "speaker": "Khrystyna Bochkay",
+     "affiliation": "University of Miami",
+     "title": "Staying under the radar: The case of sustainability disclosures in the US",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true
+    },
+    {
+     "date": "2026-12-03",
+     "speaker": "Luminita Enache",
+     "affiliation": "University of Calgary",
+     "title": "Regulating Intermediary Pricing: Evidence from U.S. Medicaid Reforms",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true
+    }
+   ]
+  },
+  "spring2027": {
+   "status": "partial",
+   "verified": true,
+   "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+   "note": "Booth is on quarters; this term covers Winter 2027 + Spring 2027 quarters as shown on the page. Winter 2027: Jan 7, 14, 21, 28 and Feb 4 are 'TBD / Recruiting' (job-market talks, not listed as events); 4 named speakers Feb 11-Mar 4, titles TBD. Spring 2027: 14 named speakers Mar 22-May 20; most titles TBD. The Monday noon slots (Mar 22, Apr 5, Apr 12, Apr 19, May 3, May 17) are shorter sessions with Booth presenters, likely internal/PhD talks; the Thursday 1:20 slots are the external-speaker workshop. No workshop Apr 29 (JAR Conference Apr 30-May 1, 2027).",
+   "events": [
+    {
+     "date": "2027-02-11",
+     "speaker": "Charles McClure",
+     "affiliation": "Chicago Booth",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Winter 2027"
+    },
+    {
+     "date": "2027-02-18",
+     "speaker": "Anna Costello",
+     "affiliation": "Chicago Booth",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Winter 2027"
+    },
+    {
+     "date": "2027-02-25",
+     "speaker": "Martin Jacob",
+     "affiliation": "IESE Business School",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Winter 2027"
+    },
+    {
+     "date": "2027-03-04",
+     "speaker": "Wei Cai",
+     "affiliation": "Columbia University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Winter 2027"
+    },
+    {
+     "date": "2027-03-22",
+     "speaker": "Subhradip Sarker",
+     "affiliation": "Chicago Booth",
+     "title": "Firm Cost Advantage",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027",
+     "slot": "Mon 12:00-1:00 pm"
+    },
+    {
+     "date": "2027-03-25",
+     "speaker": "Mary Vernon",
+     "affiliation": "UIC",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-04-01",
+     "speaker": "Martin Schmalz",
+     "affiliation": "Oxford (Saïd)",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-04-05",
+     "speaker": "Esteban Aburto",
+     "affiliation": "Chicago Booth",
+     "title": "How Does Contract Disclosure Affect Governments’ Ability to Capture Resource Rents?",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027",
+     "slot": "Mon 12:00-1:00 pm"
+    },
+    {
+     "date": "2027-04-08",
+     "speaker": "Mirko Heinle",
+     "affiliation": "Wharton (UPenn)",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-04-12",
+     "speaker": "Killian Huber",
+     "affiliation": "Chicago Booth (Finance)",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027",
+     "slot": "Mon 11:45-1:00 pm"
+    },
+    {
+     "date": "2027-04-15",
+     "speaker": "Kristen Valentine",
+     "affiliation": "University of Georgia",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-04-19",
+     "speaker": "Jizhou Wang",
+     "affiliation": "Chicago Booth",
+     "title": "Financial Trademarks",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027",
+     "slot": "Mon 12:00-1:00 pm"
+    },
+    {
+     "date": "2027-04-22",
+     "speaker": "John Barrios",
+     "affiliation": "Yale",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-05-03",
+     "speaker": "Carolina Maia Silva Araujo",
+     "affiliation": "Chicago Booth",
+     "title": "Importing Credibility",
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027",
+     "slot": "Mon 12:00-1:00 pm"
+    },
+    {
+     "date": "2027-05-06",
+     "speaker": "Thomas Bourveau",
+     "affiliation": "Oxford (Saïd)",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-05-13",
+     "speaker": "Matthew Shaffer",
+     "affiliation": "UVA Darden",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-05-17",
+     "speaker": "Laura Gu",
+     "affiliation": "Chicago Booth",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027",
+     "slot": "Mon 12:00-1:00 pm"
+    },
+    {
+     "date": "2027-05-20",
+     "speaker": "Aytekin Ertan",
+     "affiliation": "London Business School",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+     "verified": true,
+     "quarter": "Spring 2027"
+    }
+   ]
+  },
+  "latest_year_listed": "2026-27",
+  "notes": "Page states: 'The 2026–27 Accounting Research Workshop organizers are Booth professors Li Azinovic-Yang and Anthony Le.' Single HTML page with all three quarters; paper links posted when available. No page last-updated date shown. Dual-modality workshops (link emailed). Related: 2027 Ray Ball JAR Conference Apr 30-May 1, 2027 (separate conference). Verified by curl download on 2026-12-12."
+ },
+ {
+  "school": "Stanford University",
+  "unit": "Graduate School of Business — Accounting",
+  "series_name": "Accounting Workshop Series (Accounting Seminar)",
+  "monitor_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+  "other_urls": [
+   "https://www.gsb.stanford.edu/faculty-research/accounting",
+   "https://www.gsb.stanford.edu/events/accounting-summer-camp-2026"
+  ],
+  "fall2026": {
+   "status": "posted",
+   "verified": true,
+   "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+   "note": "Fall 2026 fully posted with titles, paper PDFs and coauthors: 5 external talks, Wednesdays 12:20-1:35 pm, M104 (Dec 2 in BC130). Sept 23 (12:30-2:20 pm) is '1st year Presentations' (internal, not listed as event).",
+   "events": [
+    {
+     "date": "2026-10-07",
+     "speaker": "Allen Huang",
+     "affiliation": "The Hong Kong University of Science and Technology",
+     "title": "Generative AI and Investor Processing of Financial Media",
+     "coauthors": "Tony Cho, Joseph Pacelli, Kristina Rennekamp",
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true
+    },
+    {
+     "date": "2026-10-21",
+     "speaker": "Kimberlyn Munevar",
+     "affiliation": "Texas A&M University",
+     "title": "Pricing Partisan Identity: Evidence from School Bonds",
+     "coauthors": "Jess Cornaggia, June Huang, Delphine Samuels",
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true
+    },
+    {
+     "date": "2026-11-04",
+     "speaker": "John Manuel Barrios",
+     "affiliation": "Yale University",
+     "title": "Financializing the Professions: The Rise of Private Equity in Accounting",
+     "coauthors": "Inna Abramova",
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true
+    },
+    {
+     "date": "2026-11-18",
+     "speaker": "Ethan C. Rouen",
+     "affiliation": "Harvard University",
+     "title": "Making Equity Incentives Actionable: Internal Communication and Broad-Based Employee Ownership",
+     "coauthors": "Sam Karasik, Ashley Whillans",
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true
+    },
+    {
+     "date": "2026-12-02",
+     "speaker": "Thomas Rauter",
+     "affiliation": "University of Zurich",
+     "title": "Corporate Accounting and Transparency Practices around the World: Measurement and Effects",
+     "coauthors": "Emanuele Colonnelli",
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "room": "BC130"
+    }
+   ]
+  },
+  "spring2027": {
+   "status": "partial",
+   "verified": true,
+   "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+   "note": "Stanford is on quarters; this term covers the page's Winter 2027 (5 speakers) and Spring 2027 (5 speakers) tables. Dates, speakers and affiliations are posted; title column empty so far.",
+   "events": [
+    {
+     "date": "2027-02-03",
+     "speaker": "Frederik Kohl",
+     "affiliation": "London Business School",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Winter 2027"
+    },
+    {
+     "date": "2027-02-10",
+     "speaker": "Agata Farina",
+     "affiliation": "The University of Chicago Booth School of Business",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Winter 2027"
+    },
+    {
+     "date": "2027-03-03",
+     "speaker": "David Volant",
+     "affiliation": "Indiana University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Winter 2027"
+    },
+    {
+     "date": "2027-03-10",
+     "speaker": "Philip Bond",
+     "affiliation": "University of Washington",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Winter 2027"
+    },
+    {
+     "date": "2027-03-31",
+     "speaker": "Brad Badertscher",
+     "affiliation": "University of Notre Dame",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Winter 2027"
+    },
+    {
+     "date": "2027-04-07",
+     "speaker": "Allison P. Koester",
+     "affiliation": "Georgetown University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-04-14",
+     "speaker": "Fabrizio Ferri",
+     "affiliation": "University of Miami",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-04-21",
+     "speaker": "Miguel Angel Minutti-Meza",
+     "affiliation": "University of Miami",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-05-12",
+     "speaker": "Christopher Stewart",
+     "affiliation": "The University of Chicago Booth School of Business",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Spring 2027"
+    },
+    {
+     "date": "2027-05-26",
+     "speaker": "Gwen Yu",
+     "affiliation": "University of Michigan",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+     "verified": true,
+     "quarter": "Spring 2027"
+    }
+   ]
+  },
+  "latest_year_listed": "2026-27",
+  "notes": "Seminar organizers listed: Suzie Noh, Ron Kasznik, Fabian Nagel. Open to Stanford GSB faculty and PhD students (others request permission). Page shows Winter 2027, Spring 2027, Fall 2026 tables (in that order). No last-updated date shown; latest paper PDF uploads are in /sites/default/files/2026-11/. Other series: Accounting Summer Camp (Aug 13-14, 2026). Earlier search-snippet leads (e.g., Feb 3 Rauter, Apr 7 Stewart) were WRONG; the live page has Rauter Dec 2, 2026 and Stewart May 12, 2027."
+ },
+ {
+  "school": "University of Pennsylvania",
+  "unit": "Wharton School — Accounting Department",
+  "series_name": "Accounting Department Workshop (Research Seminars)",
+  "monitor_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+  "other_urls": [
+   "https://research.wharton.upenn.edu/events-hq/a1WVr00000DkW0bMAF/",
+   "https://accountingtheory.org/events"
+  ],
+  "fall2026": {
+   "status": "posted",
+   "verified": true,
+   "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+   "note": "Fall 2026 posted with paper titles: 6 external speakers; time 12:00-1:20 pm, location 'SH DH 1203'. PhD Student Presentations on Aug 27, Sept 8, 10, 15, Dec 8, 10, 2026 (not listed as events).",
+   "events": [
+    {
+     "date": "2026-09-17",
+     "speaker": "Ilan Guttman",
+     "affiliation": "NYU",
+     "title": "Dynamic Voluntary Disclosure and Investment Efficiency",
+     "coauthors": null,
+     "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+     "verified": true
+    },
+    {
+     "date": "2026-10-15",
+     "speaker": "Gwen Yu",
+     "affiliation": "Michigan",
+     "title": "Informed merchants: A randomized field experiment on peer information of microenterprises in China",
+     "coauthors": null,
+     "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+     "verified": true
+    },
+    {
+     "date": "2026-10-22",
+     "speaker": "Christine Cuny",
+     "affiliation": "NYU",
+     "title": "How Information Frictions Shape Tax-Motivated Giving",
+     "coauthors": null,
+     "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+     "verified": true
+    },
+    {
+     "date": "2026-10-29",
+     "speaker": "Eddie Watts",
+     "affiliation": "Yale",
+     "title": "Trading in the Dark: Information Frictions in Private Markets",
+     "coauthors": null,
+     "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+     "verified": true
+    },
+    {
+     "date": "2026-11-05",
+     "speaker": "Maureen McNichols",
+     "affiliation": "Stanford",
+     "title": "Auditor Internal Control Attestation and Its Consequences for Innovation and Reporting Quality",
+     "coauthors": null,
+     "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+     "verified": true
+    },
+    {
+     "date": "2026-11-19",
+     "speaker": "Bill Mayew",
+     "affiliation": "Duke",
+     "title": "The Effect of Value-Based Payment Contracts on Hospital Costs and Quality",
+     "coauthors": null,
+     "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+     "verified": true
+    }
+   ]
+  },
+  "spring2027": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+   "note": "Workshops page shows only a Fall 2026 table; no Spring 2027 section yet. Wharton Research events-hq page for the Accounting Department Workshop is JavaScript-rendered ('Loading Event Page...') and its RSS feed has no accounting entries. An earlier search snippet listing Feb 26-May 7 speakers (Venkatachalam, Leuz, Bradshaw, Ormazabal, Zakolyukina) had no year and could not be tied to 2027; not recorded.",
+   "events": []
+  },
+  "latest_year_listed": "2026-27 (Fall 2026 only)",
+  "notes": "Page last modified 2026-11-13 (WordPress article:modified_time / dateModified). No archive links for past years on the page. The weekly Wharton research seminar bulletin is reportedly PennKey-restricted. Related: AES Conference at Wharton June 4-5, 2027 (separate)."
+ },
+ {
+  "school": "Massachusetts Institute of Technology",
+  "unit": "MIT Sloan School of Management — Accounting Group",
+  "series_name": "Accounting Seminar",
+  "monitor_url": "https://sloangroups.mit.edu/SAAS/accounting-seminar/",
+  "other_urls": [
+   "https://sloangroups.mit.edu/saas/home/",
+   "https://sloangroups.mit.edu/SAAS/events/",
+   "https://mitsloan.mit.edu/faculty/academic-groups/accounting",
+   "https://mitsloan.mit.edu/faculty/academic-groups/accounting/seminars-events"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://sloangroups.mit.edu/SAAS/accounting-seminar/",
+   "note": "SloanGroups 'Accounting Seminar' page loads but its event table is empty; its only link, 'Click here to visit the Accounting Seminar website' (mitsloan.mit.edu/faculty/academic-groups/accounting/seminars-events), returns HTTP 404. SAAS events page says 'There are no upcoming events.' MIT accounting group page has no seminar link.",
+   "events": []
+  },
+  "spring2027": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://sloangroups.mit.edu/SAAS/accounting-seminar/",
+   "note": "No Spring 2027 schedule on any MIT page loaded (SAAS accounting seminar page, SAAS events, accounting group page). The departmental seminar page 404s.",
+   "events": []
+  },
+  "latest_year_listed": "none shown",
+  "notes": "No public schedule found. The departmental seminar page linked from SloanGroups is a dead link (404, checked 2026-12-12), so the schedule may have moved or may only go out to subscribers by email/SloanGroups login. monitor_url is the SloanGroups seminar page; also re-check the 404 URL in case it is restored. Other MIT event: 2027 Symposium on Private Firms (May 20, 2027), not this series."
+ },
+ {
+  "school": "Harvard University",
+  "unit": "Harvard Business School — Accounting & Management Unit",
+  "series_name": "Accounting & Management Unit Seminar",
+  "monitor_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
+  "other_urls": [
+   "https://www.hbs.edu/faculty/research/seminars-conferences/Pages/default.aspx"
+  ],
+  "fall2026": {
+   "status": "blocked",
+   "verified": false,
+   "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
+   "note": "www.hbs.edu answers automated requests with HTTP 202 and a JavaScript bot challenge ('we need to verify that you're not a robot') on both the A&M events page and the central Seminars & Conferences page; WebFetch could not resolve the host. Web search turned up only Fall 2025 A&M seminars (Oct 1-Dec 3, 2025, Hawes 101) and nothing for Fall 2026, so no events recorded.",
+   "events": []
+  },
+  "spring2027": {
+   "status": "blocked",
+   "verified": false,
+   "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
+   "note": "Blocked by bot challenge; web search found no Spring 2027 A&M seminar listings.",
+   "events": []
+  },
+  "latest_year_listed": "unknown (page blocked; search snippets suggest Fall 2025 / 2025-26)",
+  "notes": "Needs a real browser to check. Per search snippets: series is limited to HBS faculty and doctoral students, 12:00-1:45 pm in Hawes 101, contact cneal@hbs.edu."
+ }
+]

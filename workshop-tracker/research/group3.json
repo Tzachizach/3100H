@@ -1,0 +1,296 @@
+[
+ {
+  "school": "Duke University",
+  "unit": "Fuqua School of Business — Accounting",
+  "series_name": "Accounting workshop series (area 'Events' page)",
+  "monitor_url": "https://areas.fuqua.duke.edu/accounting/workshops/",
+  "other_urls": [
+   "https://areas.fuqua.duke.edu/accounting/",
+   "https://sites.fuqua.duke.edu/accounting-summer-school/",
+   "https://sites.google.com/view/dukeuncfallcamp2026/home"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://areas.fuqua.duke.edu/accounting/workshops/",
+   "note": "Page loaded (HTTP 200) on 2026-12-12. It only says the department hosts 'periodic workshops featuring presentations by academics and prospective faculty members throughout the academic year' plus internal brown bags; no dates, speakers or schedule link. The accounting area home page has no schedule either.",
+   "events": []
+  },
+  "spring2027": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://areas.fuqua.duke.edu/accounting/workshops/",
+   "note": "Same page; no Spring 2027 speakers listed. Duke does not appear to publish its accounting workshop schedule publicly.",
+   "events": []
+  },
+  "latest_year_listed": "none (no dated workshop schedule published on the area site)",
+  "notes": "No 'last updated' date shown. Other series on the page: internal brown bag presentations; Duke/UNC Fall Camp (invitation-only, link to sites.google.com/view/dukeuncfallcamp2026); Accounting Theory Summer School with the Accounting and Economics Society. www.fuqua.duke.edu (main site/calendar) was not in the allowed network list and was not checked."
+ },
+ {
+  "school": "New York University",
+  "unit": "Stern School of Business — Department of Accounting",
+  "series_name": "Accounting Department Research Seminar Series",
+  "monitor_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+  "other_urls": [
+   "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events"
+  ],
+  "fall2026": {
+   "status": "posted",
+   "verified": true,
+   "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+   "note": "5 seminars listed, all topics 'TBA'. Live page loaded 2026-12-12 (adds Dec 3 Ogneva, not in earlier search text).",
+   "events": [
+    {
+     "date": "2026-09-24",
+     "speaker": "Tim Baldenius",
+     "affiliation": "Columbia Business School, Columbia University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    },
+    {
+     "date": "2026-10-08",
+     "speaker": "Stephen Glaeser",
+     "affiliation": "Kenan-Flagler Business School, The University of North Carolina at Chapel Hill",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    },
+    {
+     "date": "2026-10-29",
+     "speaker": "Anastasia Zakolyukina",
+     "affiliation": "Zicklin School of Business, Baruch College",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    },
+    {
+     "date": "2026-11-19",
+     "speaker": "Marco Errico",
+     "affiliation": "Tilburg School of Economics and Management, Tilburg University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    },
+    {
+     "date": "2026-12-03",
+     "speaker": "Maria Ogneva",
+     "affiliation": "Marshall School of Business, University of Southern California",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    }
+   ]
+  },
+  "spring2027": {
+   "status": "posted",
+   "verified": true,
+   "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+   "note": "5 seminars listed, all topics 'TBA'.",
+   "events": [
+    {
+     "date": "2027-01-28",
+     "speaker": "John Donovan",
+     "affiliation": "Mendoza College of Business, University of Notre Dame",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    },
+    {
+     "date": "2027-02-04",
+     "speaker": "Sara Malik",
+     "affiliation": "David Eccles School of Business, The University of Utah",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    },
+    {
+     "date": "2027-03-11",
+     "speaker": "Joseph Pacelli",
+     "affiliation": "Harvard Business School, Harvard University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    },
+    {
+     "date": "2027-04-01",
+     "speaker": "Brian Mittendorf",
+     "affiliation": "Max M. Fisher College of Business, The Ohio State University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    },
+    {
+     "date": "2027-04-08",
+     "speaker": "Wei Cai",
+     "affiliation": "Columbia Business School, Columbia University",
+     "title": null,
+     "coauthors": null,
+     "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+     "verified": true
+    }
+   ]
+  },
+  "latest_year_listed": "2026-27",
+  "notes": "Page states seminars are open to NYU faculty and PhD students; contact gw2326@stern.nyu.edu. All 2026-27 topics TBA (titles usually filled in later; past years show titles, e.g., AY 2025-26 archive on the same page). No 'last updated' date shown. Other department events: Four-School Conference, Summer Camps, AES events, Big Apple Accounting Conference."
+ },
+ {
+  "school": "Northwestern University",
+  "unit": "Kellogg School of Management — Accounting Information & Management (AIM)",
+  "series_name": "AIM Seminar Series (Research Seminar)",
+  "monitor_url": "https://www.kellogg.northwestern.edu/academics-research/events/?academicDepartments=Accounting%20Information%20%26%20Management",
+  "other_urls": [
+   "https://www.kellogg.northwestern.edu/api/dynamiceventslisting?listingId=1e5f9e4b-7b08-4404-b2a0-863020962188&pageId=56308f78-950b-4f4b-bd1b-4dbdca66e7d6&academicDepartments=Accounting%20Information%20%26%20Management&eventDateRange=Upcoming%20events",
+   "https://www.kellogg.northwestern.edu/academics-research/academic-departments/accounting/",
+   "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/260923_glaeser/",
+   "https://sites.northwestern.edu/kelloggaccountingconference/"
+  ],
+  "fall2026": {
+   "status": "posted",
+   "verified": true,
+   "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/",
+   "note": "7 AIM research seminars (Fall quarter 2026) from Kellogg's own events listing (JSON feed behind the events page, filtered to AIM, past events), with titles and affiliations; Glaeser event page also loaded directly. Wednesdays 1:30 p.m. CT, KGH.",
+   "events": [
+    {
+     "date": "2026-09-23",
+     "speaker": "Stephen Glaeser",
+     "affiliation": "University of North Carolina - Kenan-Flagler Business School",
+     "title": "Tax Spillovers in Investment: Evidence from Bonus Depreciation and Innovation",
+     "coauthors": null,
+     "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/260923_glaeser/",
+     "verified": true
+    },
+    {
+     "date": "2026-09-30",
+     "speaker": "Brian Monsen",
+     "affiliation": "Ohio State University - Fisher College of Business",
+     "title": "Last Man Standing: Unintended Consequences of Multiemployer Pension Transparency",
+     "coauthors": null,
+     "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/260930_monsen/",
+     "verified": true
+    },
+    {
+     "date": "2026-10-07",
+     "speaker": "Clive Lennox",
+     "affiliation": "USC - Marshall School of Business",
+     "title": "Estimating the impact of audits on reported earnings: Large sample evidence from the United States",
+     "coauthors": null,
+     "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261007_lennox/",
+     "verified": true
+    },
+    {
+     "date": "2026-10-14",
+     "speaker": "Daniele Macciocchi",
+     "affiliation": "Miami Herbert Business School",
+     "title": "Transparency in Voting: Institutional Investors’ Disclosure of Voting Rationales",
+     "coauthors": null,
+     "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261014_macciocchi/",
+     "verified": true
+    },
+    {
+     "date": "2026-11-04",
+     "speaker": "Zach Kaplan",
+     "affiliation": "Washington University - Olin Business School",
+     "title": "Holding for Appearances: IPO Allocations, Portfolio Disclosure and Fund Performance",
+     "coauthors": null,
+     "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261104_kaplan/",
+     "verified": true
+    },
+    {
+     "date": "2026-11-11",
+     "speaker": "Mark Piorkowski",
+     "affiliation": "Indiana University - Kelley School of Business",
+     "title": "Beyond Denials: Corporate Disclosure Responses to Activist Short Seller Campaigns",
+     "coauthors": null,
+     "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261111_piorkowski/",
+     "verified": true
+    },
+    {
+     "date": "2026-11-18",
+     "speaker": "Miao Liu",
+     "affiliation": "Boston College - Carroll School of Management",
+     "title": "From Accounting Fundamentals to Return Predictors: AI-Guided Hypothesis Discovery",
+     "coauthors": null,
+     "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261118_liu/",
+     "verified": true
+    }
+   ]
+  },
+  "spring2027": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://www.kellogg.northwestern.edu/api/dynamiceventslisting?listingId=1e5f9e4b-7b08-4404-b2a0-863020962188&pageId=56308f78-950b-4f4b-bd1b-4dbdca66e7d6&academicDepartments=Accounting%20Information%20%26%20Management&eventDateRange=Upcoming%20events",
+   "note": "Kellogg events feed returns 0 upcoming AIM events (checked 2026-12-12), and the AIM department page says 'There are no upcoming events.' Winter/Spring quarter 2027 seminars not yet posted.",
+   "events": []
+  },
+  "latest_year_listed": "2026-27 (AY2027, Fall quarter only)",
+  "notes": "Schedule lives in Kellogg's central events listing (filter: Accounting Information & Management); individual event pages under /academics-research/events/academic-departments/accounting-information-management/ay2027/YYMMDD_name/. The department landing page shows only an 'Upcoming Events' box. Contact for invites: Kevin Lim. Other AIM series in the same feed (excluded): Brown Bag Seminars, e.g., 2026-09-24 June Huang (listed 'June Haung'; Univ. of Chicago / UT Austin) 'Debt by Democracy: Bond Referendum Requirements and Municipal Borrowing' and 2026-10-01 Ally Lin (AIM / ESMT Berlin) 'Economic Consequences of Stress Test Model Disclosure'. Bala Balachandran Accounting Conference Aug 13-14, 2026 (2027: Aug 5-6). No 'last updated' date shown."
+ },
+ {
+  "school": "University of Iowa",
+  "unit": "Tippie College of Business — Department of Accounting",
+  "series_name": "PwC (PricewaterhouseCoopers) Accounting Workshop / Friday research seminar",
+  "monitor_url": "https://events.uiowa.edu/api/v1/views/events_api.json?display_id=month&search=Accounting&filters[startdate][value][date]=01-01-2027&filters[enddate][value][date]=05-31-2027&items_per_page=100&page=0",
+  "other_urls": [
+   "https://events.uiowa.edu/department/367",
+   "https://tippie.uiowa.edu/faculty-research/forums",
+   "https://tippie.uiowa.edu/about/accounting-department",
+   "https://events.uiowa.edu/83148",
+   "https://students.tippie.uiowa.edu/sites/students.tippie.uiowa.edu/files/2026-04/accounting-grad-student-handbook.pdf"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://events.uiowa.edu/api/v1/views/events_api.json?display_id=month&search=Accounting&filters[startdate][value][date]=08-01-2026&filters[enddate][value][date]=05-31-2027&items_per_page=100&page=0",
+   "note": "UI events calendar (via its public JSON API, search 'Accounting', Aug 2026-May 2027) returns only 7 admissions/college events tagged Department of Accounting, no research workshops; searches for 'PwC' and 'PricewaterhouseCoopers' return nothing. Tippie Research Forums page and Accounting Department page list no accounting seminar series.",
+   "events": []
+  },
+  "spring2027": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://events.uiowa.edu/api/v1/views/events_api.json?display_id=month&search=Accounting&filters[startdate][value][date]=01-01-2027&filters[enddate][value][date]=05-31-2027&items_per_page=100&page=0",
+   "note": "No Spring 2027 accounting workshops on events.uiowa.edu or tippie.uiowa.edu as of 2026-12-12.",
+   "events": []
+  },
+  "latest_year_listed": "2023-24 (last public listing: 'PriceWaterhouse Coopers Workshop: Stephen Glaeser', Dec 8, 2023, events.uiowa.edu/83148, seen in search only)",
+  "notes": "events.uiowa.edu/department/367 is a JavaScript app (HTML has no content); the JSON API at events.uiowa.edu/api/v1/views/events_api.json works and is the best automated check. The accounting PhD handbook (2026-04) describes weekly Friday PwC seminars with external and internal speakers (1:30-2:45pm), but the schedule is not posted publicly. Tippie Research Forums page lists only Tow Lectures (Finance, Economics), Business Analytics guest lecturer series, Behavioral and Research Methods roundtables."
+ },
+ {
+  "school": "University of Illinois Urbana-Champaign",
+  "unit": "Gies College of Business — Department of Accountancy",
+  "series_name": "Accountancy research workshop (no public schedule found)",
+  "monitor_url": "https://calendars.illinois.edu/list/7?KEYWORDS=accountancy&startDate=01/01/2027&endDate=05/31/2027",
+  "other_urls": [
+   "https://giesbusiness.illinois.edu/accountancy",
+   "https://giesbusiness.illinois.edu/events",
+   "https://calendars.illinois.edu/list/6581",
+   "https://giesbusiness.illinois.edu/news-and-events/aaa-international-accounting-section-2026-2027-webinar-series",
+   "https://giesbusiness.illinois.edu/accountancy/international-accounting-symposium"
+  ],
+  "fall2026": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://calendars.illinois.edu/list/7?KEYWORDS=accountancy&startDate=08/01/2026&endDate=05/31/2027",
+   "note": "Accountancy department page has no workshop/seminar link; Gies events page lists no accountancy seminars; the Gies Internal (Master) calendar (list/6581) includes only Finance Events; campus calendar keyword searches ('accountancy', 'accountancy workshop', 'accounting workshop', 'accountancy seminar', Aug 2026-May 2027) return only an employer showcase (Feb 3, 2027).",
+   "events": []
+  },
+  "spring2027": {
+   "status": "not_found",
+   "verified": true,
+   "source_url": "https://calendars.illinois.edu/list/7?KEYWORDS=accountancy&startDate=08/01/2026&endDate=05/31/2027",
+   "note": "No Spring 2027 Accountancy workshop listings found on giesbusiness.illinois.edu or calendars.illinois.edu.",
+   "events": []
+  },
+  "latest_year_listed": "none found (no public workshop schedule on allowed Gies/Illinois sites)",
+  "notes": "research.giesbusiness.illinois.edu (Gies research events) was not on the allowed host list and was not checked. Related but separate (not the workshop): AAA International Accounting Section 2026-27 Webinar Series hosted by David Godsell (page loaded): 2026-09-15 Daniel Aobdia (Penn State) 'The Class Pay Gap in Public Accounting'; 2026-10-13 Ray Ball (Chicago) 'Some Thoughts on International Accounting Research'; 2026-11-17 Matthew Ege (Texas A&M); 2026-12-01 Alexander Edwards (Toronto); 2027-01-19 Kaitlyn Kroeger (Iowa) 'How Do U.S. Multinationals Navigate the Global Minimum Tax?'; 2027-02-16 Harald Amberger (WU Vienna); 2027-03-16 Pietro Bonetti (IESE); 2027-04-13 Shirley Lu (HBS). 2027 Illinois International Accounting Symposium April 14-17, 2027, University of Auckland."
+ }
+]
