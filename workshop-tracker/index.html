@@ -32,6 +32,10 @@
 .aw-notes summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
 .aw-notes ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; line-height: 1.5; }
 .aw-note-cell { max-width: 38ch; }
+.aw-term-cell { min-width: 260px; }
+.aw-inv { list-style: none; margin: var(--cds-gap-xs) 0 0; padding: 0; font-size: var(--cds-font-size-caption); line-height: 1.5; }
+.aw-inv-date { display: inline-block; min-width: 4.2em; color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.aw-inv-name { font-weight: var(--cds-font-weight-medium); }
 .aw-more { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 2px; }
 .aw-more summary { cursor: pointer; }
 .aw-more[open] > div { margin-top: var(--cds-gap-xs); max-width: 42ch; line-height: 1.45; }
@@ -74,16 +78,16 @@
 
   <section class="aw-card" id="status" data-embeddable>
     <h2 class="aw-h2">Status by department</h2>
-    <p class="aw-muted">Posted: named speakers on the page. Partial: some slots named. Dates only / TBD: a calendar with no names yet. Not found: no page for that term located. Login required or blocked: the page exists but can't be read without a sign-in, or refuses automated checks.</p>
+    <p class="aw-muted">Each term lists the invited speakers with their dates. Posted: named speakers on the page. Partial: some slots named. Dates only / TBD: a calendar with no names yet. Not found: no page for that term located. Login required or blocked: the page exists but can't be read without a sign-in, or refuses automated checks.</p>
     <div class="aw-scroll">
       <table class="aw-table" data-source="schools" data-row-key="school">
         <thead><tr>
           <th data-field="school">Department</th>
           <th data-field="series_name">Series</th>
-          <th data-field="fall_status">Fall 2026</th>
-          <th data-field="fall_count">Fall invitees</th>
-          <th data-field="spring_status">Spring 2027</th>
-          <th data-field="spring_count">Spring invitees</th>
+          <th data-field="fall_status">Fall 2026 invitees</th>
+          <th data-field="fall_count">#</th>
+          <th data-field="spring_status">Spring 2027 invitees</th>
+          <th data-field="spring_count">#</th>
           <th data-field="latest_year_listed">Latest year shown</th>
           <th data-field="notes">Notes</th>
         </tr></thead>
@@ -93,7 +97,7 @@
   </section>
 
   <section class="aw-card" id="invitees" data-embeddable>
-    <h2 class="aw-h2">Invitees</h2>
+    <h2 class="aw-h2">All invitees, searchable</h2>
     <p class="aw-muted">Every speaker named for the two terms, with the paper when the page gives it. "Search only" means the school's page refused our check, so the name comes from a search engine's copy of that page.</p>
     <div class="aw-filters">
       <select class="dash-select" id="f-term" aria-label="Term">
@@ -211,6 +215,10 @@ window.awFmtDate = (s) => {
   const d = d3.utcParse('%Y-%m-%d')(s || '');
   return d ? d3.utcFormat('%b %-d, %Y')(d) : (s || '');
 };
+window.awShortDate = (s) => {
+  const d = d3.utcParse('%Y-%m-%d')(s || '');
+  return d ? d3.utcFormat('%b %-d')(d) : (s || '');
+};
 window.awPill = (status) => {
   const s = (status || '').toLowerCase();
   const cls = s === 'posted' ? 'ok' : (s === 'partial' || s.startsWith('dates')) ? 'warn' : (s.includes('unreach') || s.includes('login') || s.includes('block')) ? 'bad' : 'none';
@@ -260,6 +268,8 @@ dash.draw('schools-body', (tb) => {
     td.textContent = r.status === 'loading' ? 'Loading…' : (r.status === 'error' ? 'The department list failed to load.' : '—');
     return;
   }
+  const ev = dash.data('events');
+  const evAll = ev.status === 'ok' ? ev.data : [];
   for (const s of r.data) {
     const tr = tb.insertRow();
     const c0 = tr.insertCell();
@@ -267,8 +277,23 @@ dash.draw('schools-body', (tb) => {
     const u = document.createElement('div'); u.className = 'aw-muted'; u.textContent = s.unit || ''; c0.append(u);
     tr.insertCell().textContent = s.series_name || '—';
     for (const p of ['fall', 'spring']) {
-      const c = tr.insertCell();
+      const c = tr.insertCell(); c.className = 'aw-term-cell';
       c.append(awPill(s[p + '_status']));
+      const term = p === 'fall' ? 'Fall 2026' : 'Spring 2027';
+      const mine = evAll.filter((e) => e.school === s.school && e.term === term);
+      if (mine.length) {
+        const ul = document.createElement('ul'); ul.className = 'aw-inv';
+        for (const e of mine) {
+          const li = document.createElement('li');
+          const dt = document.createElement('span'); dt.className = 'aw-inv-date'; dt.textContent = awShortDate(e.date); li.append(dt);
+          const nm = document.createElement('span'); nm.className = 'aw-inv-name'; nm.textContent = e.speaker; li.append(nm);
+          if (e.affiliation) { const af = document.createElement('span'); af.className = 'aw-muted'; af.textContent = ' · ' + e.affiliation; li.append(af); }
+          if (e.verified !== 'yes') { const v = document.createElement('span'); v.className = 'aw-muted'; v.textContent = ' (search only)'; li.append(v); }
+          if (e.note && /cancel/i.test(e.note)) { const v = document.createElement('span'); v.className = 'aw-muted'; v.textContent = ' (cancelled)'; li.append(v); }
+          ul.append(li);
+        }
+        c.append(ul);
+      }
       if (awSafeUrl(s[p + '_url'])) { const d = document.createElement('div'); d.className = 'aw-muted'; d.append(awLink(s[p + '_url'], 'schedule ↗')); c.append(d); }
       if (s[p + '_note']) c.append(awDetails('Details', s[p + '_note']));
       const n = tr.insertCell(); n.className = 'aw-num'; n.textContent = s[p + '_count'] || '0';
@@ -370,7 +395,7 @@ dash.draw('affil-chart', (el) => {
   let labelW = 0;
   for (const d of data) { probe.text(d.affiliation); labelW = Math.max(labelW, probe.node().getComputedTextLength()); }
   probe.remove();
-  labelW = Math.min(labelW + 8, W * 0.45);
+  labelW = Math.min(labelW + 12, W * 0.45);
   const H = data.length * (barH + gap);
   svg.attr('height', H).attr('viewBox', `0 0 ${W} ${H}`);
   const x = d3.scaleLinear().domain([0, d3.max(data, (d) => d.slots)]).range([0, Math.max(10, W - labelW - 30)]);
@@ -379,7 +404,7 @@ dash.draw('affil-chart', (el) => {
   g.append('text').attr('x', labelW - 8).attr('y', barH / 2).attr('dy', '0.35em').attr('text-anchor', 'end')
     .text((d) => d.affiliation).each(function () {
       let t = this.textContent;
-      while (this.getComputedTextLength() > labelW - 10 && t.length > 4) { t = t.slice(0, -2); this.textContent = t + '…'; }
+      while (this.getComputedTextLength() > labelW - 8 && t.length > 4) { t = t.slice(0, -2); this.textContent = t + '…'; }
     });
   g.append('rect').attr('x', labelW).attr('height', barH).attr('width', (d) => x(d.slots)).attr('rx', 3)
     .style('fill', dash.colors[0]);
