@@ -32,6 +32,9 @@
 .aw-notes summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
 .aw-notes ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; line-height: 1.5; }
 .aw-note-cell { max-width: 38ch; }
+.aw-more { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 2px; }
+.aw-more summary { cursor: pointer; }
+.aw-more[open] > div { margin-top: var(--cds-gap-xs); max-width: 42ch; line-height: 1.45; }
 </style>
 
 <div class="aw">
@@ -172,11 +175,11 @@ dash.calc('summary', {
 dash.calc('affiliations', {
   inputs: ['events'],
   title: 'Invitees by home institution',
-  description: 'Speaker slots per home institution, both terms, top 12.',
+  description: 'Speaker slots per home institution (names standardized, e.g. Yale University = Yale), both terms, top 12.',
   fn: (events) => {
     const m = new Map();
     for (const e of events) {
-      const a = (e.affiliation || '').trim();
+      const a = (e.home || '').trim();
       if (!a) continue;
       m.set(a, (m.get(a) || 0) + 1);
     }
@@ -192,9 +195,9 @@ dash.calc('repeat_speakers', {
   fn: (events) => {
     const m = new Map();
     for (const e of events) {
-      const k = (e.speaker || '').trim();
+      const k = (e.speaker_std || e.speaker || '').trim();
       if (!k) continue;
-      const r = m.get(k) || { speaker: k, affiliation: e.affiliation || '', hosts: new Set(), visits: 0 };
+      const r = m.get(k) || { speaker: k, affiliation: e.home || e.affiliation || '', hosts: new Set(), visits: 0 };
       r.hosts.add(e.school); r.visits += 1; m.set(k, r);
     }
     return [...m.values()].filter((r) => r.hosts.size >= 2)
@@ -215,6 +218,12 @@ window.awPill = (status) => {
   el.className = 'aw-pill ' + cls;
   el.textContent = status || 'Not found';
   return el;
+};
+window.awDetails = (label, text) => {
+  const d = document.createElement('details'); d.className = 'aw-more';
+  const sm = document.createElement('summary'); sm.textContent = label; d.append(sm);
+  const t = document.createElement('div'); t.textContent = text; d.append(t);
+  return d;
 };
 window.awLink = (url, text) => {
   const u = awSafeUrl(url);
@@ -261,11 +270,12 @@ dash.draw('schools-body', (tb) => {
       const c = tr.insertCell();
       c.append(awPill(s[p + '_status']));
       if (awSafeUrl(s[p + '_url'])) { const d = document.createElement('div'); d.className = 'aw-muted'; d.append(awLink(s[p + '_url'], 'schedule ↗')); c.append(d); }
-      if (s[p + '_note']) { const d = document.createElement('div'); d.className = 'aw-muted'; d.textContent = s[p + '_note']; c.append(d); }
+      if (s[p + '_note']) c.append(awDetails('Details', s[p + '_note']));
       const n = tr.insertCell(); n.className = 'aw-num'; n.textContent = s[p + '_count'] || '0';
     }
     tr.insertCell().textContent = s.latest_year_listed || '—';
-    const nc = tr.insertCell(); nc.className = 'aw-muted aw-note-cell'; nc.textContent = s.notes || '';
+    const nc = tr.insertCell(); nc.className = 'aw-note-cell';
+    if (s.notes) nc.append(awDetails('Notes', s.notes));
   }
 });
 
@@ -320,6 +330,7 @@ dash.draw('events-body', (tb) => {
     const t = tr.insertCell();
     t.textContent = e.title || '—';
     if (e.coauthors) { const c = document.createElement('div'); c.className = 'aw-muted'; c.textContent = 'with ' + e.coauthors; t.append(c); }
+    if (e.note) { const c = document.createElement('div'); c.className = 'aw-muted'; c.textContent = e.note; t.append(c); }
     const vc = tr.insertCell(); vc.className = e.verified === 'yes' ? '' : 'aw-muted'; vc.textContent = e.verified === 'yes' ? 'yes' : 'search only';
     tr.insertCell().append(awLink(e.source_url, 'page ↗'));
   }

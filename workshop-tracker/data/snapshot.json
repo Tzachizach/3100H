@@ -1,0 +1,1604 @@
+{
+ "checked_at": "2026-12-12T15:41:31Z",
+ "departments": [
+  {
+   "school": "Columbia University",
+   "unit": "Columbia Business School \u2014 Accounting Division",
+   "series_name": "Accounting Seminars (Accounting Division seminar series)",
+   "monitor_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events",
+   "other_urls": [
+    "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2025-2026",
+    "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events/accounting-seminars-2026-2027 (guessed from the 2025-26 URL pattern; returned HTTP 403 like every other business.columbia.edu URL)",
+    "https://business.columbia.edu/faculty/divisions/accounting/2026-columbia-burton-accounting-conference"
+   ],
+   "fall2026": {
+    "status": "blocked",
+    "verified": false,
+    "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events",
+    "note": "business.columbia.edu returned HTTP 403 to curl: a Cloudflare 'Just a moment...' bot-check page. WebFetch also failed (host could not be resolved). Search results showed only the 2025-26 seminar page and no Fall 2026 listing. No events recorded.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "blocked",
+    "verified": false,
+    "source_url": "https://business.columbia.edu/faculty/divisions/accounting/seminars-and-events",
+    "note": "Same block as Fall 2026. Search found no Spring 2027 Columbia accounting seminar listing. No events recorded.",
+    "events": []
+   },
+   "latest_year_listed": "2025-26 (unverified: seen only in search results; the site could not be loaded)",
+   "notes": "The site could not be loaded: HTTP 403 (Cloudflare bot check) on curl, and WebFetch could not resolve the host. A per-year archive page exists, /seminars-and-events/accounting-seminars-2025-2026 (search leads, unverified: Friday 10:30 AM-12:00 PM sessions, Jeremy Bertomeu on 2025-09-12 through Bradford Levy on 2026-04-24). The 2026-27 page, if there is one, probably follows the same URL pattern. Other series: Burton Accounting Conference (45th, Nov 6-7, 2026), Junior Accounting Conference, Management Accounting Conference. To check the live schedule, open it in a browser or ask the division."
+  },
+  {
+   "school": "Cornell University",
+   "unit": "SC Johnson College of Business (Johnson) \u2014 Accounting",
+   "series_name": "Accounting Workshop",
+   "monitor_url": "https://blogs.cornell.edu/workshops/accounting/",
+   "other_urls": [
+    "https://blogs.cornell.edu/workshops/",
+    "https://business.cornell.edu/faculty-research/accounting.html"
+   ],
+   "fall2026": {
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+    "note": "Live page loaded (HTTP 200). Organizers: Emma Wang and Martin Wiernsperger. Presentations are Fridays 11:45 a.m.-1:00 p.m. unless noted. Rooms are B11 Sage Hall. The Oct 12 session falls on a Monday.",
+    "events": [
+     {
+      "date": "2026-09-18",
+      "speaker": "Anna Costello",
+      "affiliation": "University of Chicago",
+      "title": "Words on Drugs",
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true,
+      "status_note": "CANCELLED per page"
+     },
+     {
+      "date": "2026-09-25",
+      "speaker": "Christine Cuny",
+      "affiliation": "NYU",
+      "title": "How Information Frictions Shape Tax-Motivated Giving",
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true
+     },
+     {
+      "date": "2026-10-02",
+      "speaker": "Ethan Rouen",
+      "affiliation": "Harvard Business School",
+      "title": "Making Equity Incentives Actionable: Internal Communication and Broad-Based Employee Ownership",
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true
+     },
+     {
+      "date": "2026-10-12",
+      "speaker": "Nicole Cade",
+      "affiliation": "University of Pittsburgh",
+      "title": "Rate, Safety, or Convenience? Evidence on depositor preferences from a hypothetical choice experiment",
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true,
+      "status_note": "Monday"
+     },
+     {
+      "date": "2026-11-20",
+      "speaker": "Joe Pacelli",
+      "affiliation": "Harvard Business School",
+      "title": "Partisan Resumes: ESG Signaling over the Political Cycle",
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+    "note": "Live page loaded. All speakers and dates are posted. Presentation titles and rooms are 'TBD'.",
+    "events": [
+     {
+      "date": "2027-02-05",
+      "speaker": "Urooj Khan",
+      "affiliation": "University of Texas",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true
+     },
+     {
+      "date": "2027-03-05",
+      "speaker": "Mohan Venkatachalam",
+      "affiliation": "Duke University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true
+     },
+     {
+      "date": "2027-04-02",
+      "speaker": "Michael Williamson",
+      "affiliation": "University of Illinois",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true
+     },
+     {
+      "date": "2027-04-16",
+      "speaker": "Shane Dikolli",
+      "affiliation": "University of Virginia",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true
+     },
+     {
+      "date": "2027-04-23",
+      "speaker": "Xiumin Martin",
+      "affiliation": "Washington University St. Louis",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://blogs.cornell.edu/workshops/accounting/",
+      "verified": true
+     }
+    ]
+   },
+   "latest_year_listed": "2026-27",
+   "notes": "The page shows no last-updated date. It is a WordPress blog (blogs.cornell.edu/workshops/) that also hosts the other Johnson seminar series: Finance, Marketing, AI Brown Bag Series and more. Administrative support: acsupport@cornell.edu. Spring 2027 titles are still TBD, so re-check the page for them."
+  },
+  {
+   "school": "Duke University",
+   "unit": "Fuqua School of Business \u2014 Accounting",
+   "series_name": "Accounting workshop series (area 'Events' page)",
+   "monitor_url": "https://areas.fuqua.duke.edu/accounting/workshops/",
+   "other_urls": [
+    "https://areas.fuqua.duke.edu/accounting/",
+    "https://sites.fuqua.duke.edu/accounting-summer-school/",
+    "https://sites.google.com/view/dukeuncfallcamp2026/home"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://areas.fuqua.duke.edu/accounting/workshops/",
+    "note": "Page loaded (HTTP 200) on 2026-12-12. It only says the department hosts 'periodic workshops featuring presentations by academics and prospective faculty members throughout the academic year' plus internal brown bags; no dates, speakers or schedule link. The accounting area home page has no schedule either.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://areas.fuqua.duke.edu/accounting/workshops/",
+    "note": "Same page; no Spring 2027 speakers listed. Duke does not appear to publish its accounting workshop schedule publicly.",
+    "events": []
+   },
+   "latest_year_listed": "none (no dated workshop schedule published on the area site)",
+   "notes": "No 'last updated' date shown. Other series on the page: internal brown bag presentations; Duke/UNC Fall Camp (invitation-only, link to sites.google.com/view/dukeuncfallcamp2026); Accounting Theory Summer School with the Accounting and Economics Society. www.fuqua.duke.edu (main site/calendar) was not in the allowed network list and was not checked."
+  },
+  {
+   "school": "Harvard University",
+   "unit": "Harvard Business School \u2014 Accounting & Management Unit",
+   "series_name": "Accounting & Management Unit Seminar",
+   "monitor_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
+   "other_urls": [
+    "https://www.hbs.edu/faculty/research/seminars-conferences/Pages/default.aspx"
+   ],
+   "fall2026": {
+    "status": "blocked",
+    "verified": false,
+    "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
+    "note": "www.hbs.edu answers automated requests with HTTP 202 and a JavaScript bot challenge ('we need to verify that you're not a robot') on both the A&M events page and the central Seminars & Conferences page; WebFetch could not resolve the host. Web search turned up only Fall 2025 A&M seminars (Oct 1-Dec 3, 2025, Hawes 101) and nothing for Fall 2026, so no events recorded.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "blocked",
+    "verified": false,
+    "source_url": "https://www.hbs.edu/faculty/units/am/Pages/events.aspx",
+    "note": "Blocked by bot challenge; web search found no Spring 2027 A&M seminar listings.",
+    "events": []
+   },
+   "latest_year_listed": "unknown (page blocked; search snippets suggest Fall 2025 / 2025-26)",
+   "notes": "Needs a real browser to check. Per search snippets: series is limited to HBS faculty and doctoral students, 12:00-1:45 pm in Hawes 101, contact cneal@hbs.edu."
+  },
+  {
+   "school": "Indiana University",
+   "unit": "Kelley School of Business \u2014 Accounting",
+   "series_name": "Accounting Department Research Workshop",
+   "monitor_url": "https://kelley.iu.edu/faculty-research/departments/accounting/events/index.html",
+   "other_urls": [
+    "https://events.iu.edu/kelley-departments/all/tags/Accounting",
+    "https://events.iu.edu/live/json/events/tag/Accounting/start_date/2026-07-01/end_date/2027-06-30/max/200"
+   ],
+   "fall2026": {
+    "status": "posted",
+    "source_url": "https://events.iu.edu/live/json/events/tag/Accounting/start_date/2026-07-01/end_date/2027-06-30/max/200",
+    "note": "I checked the events.iu.edu (LiveWhale) JSON feed for Accounting-tagged Kelley Departments events in 2026-27: 5 Friday workshops, 3:15-4:30 p.m., Godfrey Graduate and Executive Education Center. No paper titles are shown; the descriptions say only 'will present a research paper'. Fall events have dropped off the Kelley page, which shows only upcoming events.",
+    "verified": true,
+    "events": [
+     {
+      "date": "2026-09-11",
+      "speaker": "Greg Miller",
+      "affiliation": "University of Michigan",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2378879-accounting-workshop-with-greg-miller",
+      "verified": true
+     },
+     {
+      "date": "2026-10-16",
+      "speaker": "Sarah Zechman",
+      "affiliation": "University of Colorado",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2378880-accounting-workshop-with-sarah-zechman",
+      "verified": true
+     },
+     {
+      "date": "2026-10-23",
+      "speaker": "John McInnis",
+      "affiliation": "University of Texas at Austin",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2378882-accounting-workshop-with-john-mcinnis",
+      "verified": true
+     },
+     {
+      "date": "2026-10-30",
+      "speaker": "Steve Smith",
+      "affiliation": "Brigham Young University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2378883-accounting-workshop-with-steve-smith",
+      "verified": true
+     },
+     {
+      "date": "2026-11-13",
+      "speaker": "Leo Barcellos",
+      "affiliation": "Arizona State University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2378885-accounting-workshop-with-leo-barcellos",
+      "verified": true
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "posted",
+    "source_url": "https://kelley.iu.edu/faculty-research/departments/accounting/events/index.html",
+    "note": "Shown on the Kelley accounting events page and in the events.iu.edu feed: 6 Friday workshops, 3:15-4:30 p.m., Godfrey Center. No paper titles are given. Affiliations are as written on the pages.",
+    "verified": true,
+    "events": [
+     {
+      "date": "2027-02-26",
+      "speaker": "Nicole Cade",
+      "affiliation": "University of Pittsburgh",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2497360-accounting-workshop-with-nicole-cade",
+      "verified": true
+     },
+     {
+      "date": "2027-03-05",
+      "speaker": "Jenna Burke",
+      "affiliation": "University of Colorado (linked profile is CU Denver)",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2497363-accounting-workshop-with-jenna-burke",
+      "verified": true
+     },
+     {
+      "date": "2027-03-12",
+      "speaker": "John Barrios",
+      "affiliation": "Yale",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2497366-accounting-workshop-with-john-barrios",
+      "verified": true
+     },
+     {
+      "date": "2027-03-26",
+      "speaker": "Leo Barcellos",
+      "affiliation": "Arizona State",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2501588-accounting-workshop-with-leo-barcellos",
+      "verified": true
+     },
+     {
+      "date": "2027-04-16",
+      "speaker": "Ed deHaan",
+      "affiliation": "Stanford",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2497367-accounting-department-workshop-with-ed-dehaan",
+      "verified": true
+     },
+     {
+      "date": "2027-04-23",
+      "speaker": "Anup Srivastava",
+      "affiliation": "University of Calgary",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://events.iu.edu/kelley-departments/event/2497368-accounting-workshop-with-calgary-university",
+      "verified": true
+     }
+    ]
+   },
+   "latest_year_listed": "2026-27",
+   "notes": "Leo Barcellos (Arizona State) is listed twice: 2026-11-13 (Fall) and 2027-03-26 (Spring). The Spring event was created later (feed last_modified about 2026-12-08), which may mean a reschedule, but the Fall event is still in the feed and not marked canceled. Spring events were last modified around 2026-12-02 to 12-08. The Apr 23 event is titled 'Accounting Workshop with Calgary University'; its description names the speaker as Anup Srivastava. Other series: the Kelley Accounting Research Symposium, 2026-10-02, with presenters Mark Piorkowski (Indiana), Jasmine Bol (Tulane), Jeff Hoopes (UNC), Lisa Tiplady (Notre Dame) and Ben Van Landuyt (UIUC). The page also mentions brown bag seminars, but none are listed. The events.iu.edu pages render with JavaScript, so the JSON feed URL is the most reliable to monitor; the Kelley page lists upcoming events only."
+  },
+  {
+   "school": "Massachusetts Institute of Technology",
+   "unit": "MIT Sloan School of Management \u2014 Accounting Group",
+   "series_name": "Accounting Seminar",
+   "monitor_url": "https://sloangroups.mit.edu/SAAS/accounting-seminar/",
+   "other_urls": [
+    "https://sloangroups.mit.edu/saas/home/",
+    "https://sloangroups.mit.edu/SAAS/events/",
+    "https://mitsloan.mit.edu/faculty/academic-groups/accounting",
+    "https://mitsloan.mit.edu/faculty/academic-groups/accounting/seminars-events"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://sloangroups.mit.edu/SAAS/accounting-seminar/",
+    "note": "SloanGroups 'Accounting Seminar' page loads but its event table is empty; its only link, 'Click here to visit the Accounting Seminar website' (mitsloan.mit.edu/faculty/academic-groups/accounting/seminars-events), returns HTTP 404. SAAS events page says 'There are no upcoming events.' MIT accounting group page has no seminar link.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://sloangroups.mit.edu/SAAS/accounting-seminar/",
+    "note": "No Spring 2027 schedule on any MIT page loaded (SAAS accounting seminar page, SAAS events, accounting group page). The departmental seminar page 404s.",
+    "events": []
+   },
+   "latest_year_listed": "none shown",
+   "notes": "No public schedule found. The departmental seminar page linked from SloanGroups is a dead link (404, checked 2026-12-12), so the schedule may have moved or may only go out to subscribers by email/SloanGroups login. monitor_url is the SloanGroups seminar page; also re-check the 404 URL in case it is restored. Other MIT event: 2027 Symposium on Private Firms (May 20, 2027), not this series."
+  },
+  {
+   "school": "New York University",
+   "unit": "Stern School of Business \u2014 Department of Accounting",
+   "series_name": "Accounting Department Research Seminar Series",
+   "monitor_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+   "other_urls": [
+    "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events"
+   ],
+   "fall2026": {
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+    "note": "5 seminars listed, all topics 'TBA'. Live page loaded 2026-12-12 (adds Dec 3 Ogneva, not in earlier search text).",
+    "events": [
+     {
+      "date": "2026-09-24",
+      "speaker": "Tim Baldenius",
+      "affiliation": "Columbia Business School, Columbia University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     },
+     {
+      "date": "2026-10-08",
+      "speaker": "Stephen Glaeser",
+      "affiliation": "Kenan-Flagler Business School, The University of North Carolina at Chapel Hill",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     },
+     {
+      "date": "2026-10-29",
+      "speaker": "Anastasia Zakolyukina",
+      "affiliation": "Zicklin School of Business, Baruch College",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     },
+     {
+      "date": "2026-11-19",
+      "speaker": "Marco Errico",
+      "affiliation": "Tilburg School of Economics and Management, Tilburg University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     },
+     {
+      "date": "2026-12-03",
+      "speaker": "Maria Ogneva",
+      "affiliation": "Marshall School of Business, University of Southern California",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+    "note": "5 seminars listed, all topics 'TBA'.",
+    "events": [
+     {
+      "date": "2027-01-28",
+      "speaker": "John Donovan",
+      "affiliation": "Mendoza College of Business, University of Notre Dame",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     },
+     {
+      "date": "2027-02-04",
+      "speaker": "Sara Malik",
+      "affiliation": "David Eccles School of Business, The University of Utah",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     },
+     {
+      "date": "2027-03-11",
+      "speaker": "Joseph Pacelli",
+      "affiliation": "Harvard Business School, Harvard University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     },
+     {
+      "date": "2027-04-01",
+      "speaker": "Brian Mittendorf",
+      "affiliation": "Max M. Fisher College of Business, The Ohio State University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     },
+     {
+      "date": "2027-04-08",
+      "speaker": "Wei Cai",
+      "affiliation": "Columbia Business School, Columbia University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/accounting/events/seminar-series",
+      "verified": true
+     }
+    ]
+   },
+   "latest_year_listed": "2026-27",
+   "notes": "Page states seminars are open to NYU faculty and PhD students; contact gw2326@stern.nyu.edu. All 2026-27 topics TBA (titles usually filled in later; past years show titles, e.g., AY 2025-26 archive on the same page). No 'last updated' date shown. Other department events: Four-School Conference, Summer Camps, AES events, Big Apple Accounting Conference."
+  },
+  {
+   "school": "Northwestern University",
+   "unit": "Kellogg School of Management \u2014 Accounting Information & Management (AIM)",
+   "series_name": "AIM Seminar Series (Research Seminar)",
+   "monitor_url": "https://www.kellogg.northwestern.edu/academics-research/events/?academicDepartments=Accounting%20Information%20%26%20Management",
+   "other_urls": [
+    "https://www.kellogg.northwestern.edu/api/dynamiceventslisting?listingId=1e5f9e4b-7b08-4404-b2a0-863020962188&pageId=56308f78-950b-4f4b-bd1b-4dbdca66e7d6&academicDepartments=Accounting%20Information%20%26%20Management&eventDateRange=Upcoming%20events",
+    "https://www.kellogg.northwestern.edu/academics-research/academic-departments/accounting/",
+    "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/260923_glaeser/",
+    "https://sites.northwestern.edu/kelloggaccountingconference/"
+   ],
+   "fall2026": {
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/",
+    "note": "7 AIM research seminars (Fall quarter 2026) from Kellogg's own events listing (JSON feed behind the events page, filtered to AIM, past events), with titles and affiliations; Glaeser event page also loaded directly. Wednesdays 1:30 p.m. CT, KGH.",
+    "events": [
+     {
+      "date": "2026-09-23",
+      "speaker": "Stephen Glaeser",
+      "affiliation": "University of North Carolina - Kenan-Flagler Business School",
+      "title": "Tax Spillovers in Investment: Evidence from Bonus Depreciation and Innovation",
+      "coauthors": null,
+      "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/260923_glaeser/",
+      "verified": true
+     },
+     {
+      "date": "2026-09-30",
+      "speaker": "Brian Monsen",
+      "affiliation": "Ohio State University - Fisher College of Business",
+      "title": "Last Man Standing: Unintended Consequences of Multiemployer Pension Transparency",
+      "coauthors": null,
+      "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/260930_monsen/",
+      "verified": true
+     },
+     {
+      "date": "2026-10-07",
+      "speaker": "Clive Lennox",
+      "affiliation": "USC - Marshall School of Business",
+      "title": "Estimating the impact of audits on reported earnings: Large sample evidence from the United States",
+      "coauthors": null,
+      "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261007_lennox/",
+      "verified": true
+     },
+     {
+      "date": "2026-10-14",
+      "speaker": "Daniele Macciocchi",
+      "affiliation": "Miami Herbert Business School",
+      "title": "Transparency in Voting: Institutional Investors\u2019 Disclosure of Voting Rationales",
+      "coauthors": null,
+      "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261014_macciocchi/",
+      "verified": true
+     },
+     {
+      "date": "2026-11-04",
+      "speaker": "Zach Kaplan",
+      "affiliation": "Washington University - Olin Business School",
+      "title": "Holding for Appearances: IPO Allocations, Portfolio Disclosure and Fund Performance",
+      "coauthors": null,
+      "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261104_kaplan/",
+      "verified": true
+     },
+     {
+      "date": "2026-11-11",
+      "speaker": "Mark Piorkowski",
+      "affiliation": "Indiana University - Kelley School of Business",
+      "title": "Beyond Denials: Corporate Disclosure Responses to Activist Short Seller Campaigns",
+      "coauthors": null,
+      "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261111_piorkowski/",
+      "verified": true
+     },
+     {
+      "date": "2026-11-18",
+      "speaker": "Miao Liu",
+      "affiliation": "Boston College - Carroll School of Management",
+      "title": "From Accounting Fundamentals to Return Predictors: AI-Guided Hypothesis Discovery",
+      "coauthors": null,
+      "source_url": "https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/accounting-information-management/ay2027/261118_liu/",
+      "verified": true
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://www.kellogg.northwestern.edu/api/dynamiceventslisting?listingId=1e5f9e4b-7b08-4404-b2a0-863020962188&pageId=56308f78-950b-4f4b-bd1b-4dbdca66e7d6&academicDepartments=Accounting%20Information%20%26%20Management&eventDateRange=Upcoming%20events",
+    "note": "Kellogg events feed returns 0 upcoming AIM events (checked 2026-12-12), and the AIM department page says 'There are no upcoming events.' Winter/Spring quarter 2027 seminars not yet posted.",
+    "events": []
+   },
+   "latest_year_listed": "2026-27 (AY2027, Fall quarter only)",
+   "notes": "Schedule lives in Kellogg's central events listing (filter: Accounting Information & Management); individual event pages under /academics-research/events/academic-departments/accounting-information-management/ay2027/YYMMDD_name/. The department landing page shows only an 'Upcoming Events' box. Contact for invites: Kevin Lim. Other AIM series in the same feed (excluded): Brown Bag Seminars, e.g., 2026-09-24 June Huang (listed 'June Haung'; Univ. of Chicago / UT Austin) 'Debt by Democracy: Bond Referendum Requirements and Municipal Borrowing' and 2026-10-01 Ally Lin (AIM / ESMT Berlin) 'Economic Consequences of Stress Test Model Disclosure'. Bala Balachandran Accounting Conference Aug 13-14, 2026 (2027: Aug 5-6). No 'last updated' date shown."
+  },
+  {
+   "school": "Penn State University",
+   "unit": "Smeal College of Business \u2014 Department of Accounting",
+   "series_name": "Accounting weekly research colloquium (visiting researchers; no public schedule page found)",
+   "monitor_url": "https://www.smeal.psu.edu/accounting/research",
+   "other_urls": [
+    "https://www.smeal.psu.edu/phd/accounting/",
+    "https://www.smeal.psu.edu/accounting/research/accounting-research-conference",
+    "https://25livepub.collegenet.com/events-calendar/pa/university-park/business/smeal/accounting/finance/mba/marketing/management/trading-room/supply-chain/alumni/smeal-seminars"
+   ],
+   "fall2026": {
+    "status": "unreachable",
+    "verified": false,
+    "source_url": "https://www.smeal.psu.edu/accounting/research",
+    "note": "Not verified live. Every www.smeal.psu.edu URL returns HTTP 307 to https://smeal.psu.edu/... (no www), and that host is blocked in this session. Earlier web-search results found no accounting seminar schedule page and no Fall 2026 accounting talks on the Smeal 25Live seminars calendar.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "unreachable",
+    "verified": false,
+    "source_url": "https://www.smeal.psu.edu/accounting/research",
+    "note": "Not verified live (same redirect problem). Search results showed no Spring 2027 listing.",
+    "events": []
+   },
+   "latest_year_listed": "none found (search index shows no public accounting seminar schedule; the Accounting Research Conference page covers May 2025)",
+   "notes": "To verify, smeal.psu.edu (no www) must be allowed: www.smeal.psu.edu always 307-redirects there. Per search results, the PhD emphasis page says there is a weekly research colloquium with visiting researchers, but no schedule was found online. The invitational Accounting Research Conference runs each May; its 15th edition was May 15-16, 2025."
+  },
+  {
+   "school": "Stanford University",
+   "unit": "Graduate School of Business \u2014 Accounting",
+   "series_name": "Accounting Workshop Series (Accounting Seminar)",
+   "monitor_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+   "other_urls": [
+    "https://www.gsb.stanford.edu/faculty-research/accounting",
+    "https://www.gsb.stanford.edu/events/accounting-summer-camp-2026"
+   ],
+   "fall2026": {
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+    "note": "Fall 2026 fully posted with titles, paper PDFs and coauthors: 5 external talks, Wednesdays 12:20-1:35 pm, M104 (Dec 2 in BC130). Sept 23 (12:30-2:20 pm) is '1st year Presentations' (internal, not listed as event).",
+    "events": [
+     {
+      "date": "2026-10-07",
+      "speaker": "Allen Huang",
+      "affiliation": "The Hong Kong University of Science and Technology",
+      "title": "Generative AI and Investor Processing of Financial Media",
+      "coauthors": "Tony Cho, Joseph Pacelli, Kristina Rennekamp",
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true
+     },
+     {
+      "date": "2026-10-21",
+      "speaker": "Kimberlyn Munevar",
+      "affiliation": "Texas A&M University",
+      "title": "Pricing Partisan Identity: Evidence from School Bonds",
+      "coauthors": "Jess Cornaggia, June Huang, Delphine Samuels",
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true
+     },
+     {
+      "date": "2026-11-04",
+      "speaker": "John Manuel Barrios",
+      "affiliation": "Yale University",
+      "title": "Financializing the Professions: The Rise of Private Equity in Accounting",
+      "coauthors": "Inna Abramova",
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true
+     },
+     {
+      "date": "2026-11-18",
+      "speaker": "Ethan C. Rouen",
+      "affiliation": "Harvard University",
+      "title": "Making Equity Incentives Actionable: Internal Communication and Broad-Based Employee Ownership",
+      "coauthors": "Sam Karasik, Ashley Whillans",
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true
+     },
+     {
+      "date": "2026-12-02",
+      "speaker": "Thomas Rauter",
+      "affiliation": "University of Zurich",
+      "title": "Corporate Accounting and Transparency Practices around the World: Measurement and Effects",
+      "coauthors": "Emanuele Colonnelli",
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "room": "BC130"
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "partial",
+    "verified": true,
+    "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+    "note": "Stanford is on quarters; this term covers the page's Winter 2027 (5 speakers) and Spring 2027 (5 speakers) tables. Dates, speakers and affiliations are posted; title column empty so far.",
+    "events": [
+     {
+      "date": "2027-02-03",
+      "speaker": "Frederik Kohl",
+      "affiliation": "London Business School",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Winter 2027"
+     },
+     {
+      "date": "2027-02-10",
+      "speaker": "Agata Farina",
+      "affiliation": "The University of Chicago Booth School of Business",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Winter 2027"
+     },
+     {
+      "date": "2027-03-03",
+      "speaker": "David Volant",
+      "affiliation": "Indiana University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Winter 2027"
+     },
+     {
+      "date": "2027-03-10",
+      "speaker": "Philip Bond",
+      "affiliation": "University of Washington",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Winter 2027"
+     },
+     {
+      "date": "2027-03-31",
+      "speaker": "Brad Badertscher",
+      "affiliation": "University of Notre Dame",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Winter 2027"
+     },
+     {
+      "date": "2027-04-07",
+      "speaker": "Allison P. Koester",
+      "affiliation": "Georgetown University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-04-14",
+      "speaker": "Fabrizio Ferri",
+      "affiliation": "University of Miami",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-04-21",
+      "speaker": "Miguel Angel Minutti-Meza",
+      "affiliation": "University of Miami",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-05-12",
+      "speaker": "Christopher Stewart",
+      "affiliation": "The University of Chicago Booth School of Business",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-05-26",
+      "speaker": "Gwen Yu",
+      "affiliation": "University of Michigan",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.gsb.stanford.edu/faculty-research/faculty/seminars/accounting",
+      "verified": true,
+      "quarter": "Spring 2027"
+     }
+    ]
+   },
+   "latest_year_listed": "2026-27",
+   "notes": "Seminar organizers listed: Suzie Noh, Ron Kasznik, Fabian Nagel. Open to Stanford GSB faculty and PhD students (others request permission). Page shows Winter 2027, Spring 2027, Fall 2026 tables (in that order). No last-updated date shown; latest paper PDF uploads are in /sites/default/files/2026-11/. Other series: Accounting Summer Camp (Aug 13-14, 2026). Earlier search-snippet leads (e.g., Feb 3 Rauter, Apr 7 Stewart) were WRONG; the live page has Rauter Dec 2, 2026 and Stewart May 12, 2027."
+  },
+  {
+   "school": "Texas A&M University",
+   "unit": "Mays Business School \u2014 James Benjamin Department of Accounting",
+   "series_name": "Accounting workshop program (visiting scholars; no public schedule page)",
+   "monitor_url": "https://mays.tamu.edu/departments/accounting/",
+   "other_urls": [
+    "https://mays.tamu.edu/graduate/phd/accounting/",
+    "https://mays.tamu.edu/page-sitemap.xml"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://mays.tamu.edu/departments/accounting/",
+    "note": "Checked live on 2026-12-12. The accounting department page (HTTP 200) has no seminar or workshop section or link. None of the 299 URLs in the Mays page sitemap is an accounting seminar or workshop page. /departments/accounting/seminars/, /workshops/, /research-workshops/ and /events/ all return 404.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://mays.tamu.edu/departments/accounting/",
+    "note": "Same as Fall 2026: no public schedule.",
+    "events": []
+   },
+   "latest_year_listed": "none (no public workshop schedule)",
+   "notes": "The live PhD Accounting page says the department offers 'a workshop program that brings leading scholars to campus', but the schedule is not published. The old Texas A&M Accounting Research Conference URL (/departments/accounting/texas-am-accounting-research-conference/) now returns 404. Department contact: Accounting@mays.tamu.edu."
+  },
+  {
+   "school": "The Ohio State University",
+   "unit": "Fisher College of Business \u2014 Department of Accounting & MIS",
+   "series_name": "Thomas J. Burns Research Colloquium in Accounting and MIS (TJ Burns Colloquium Series; AMIS Speaker Series page)",
+   "monitor_url": "https://fisher.osu.edu/academic-departments/amis/speaker-series",
+   "other_urls": [
+    "https://fisher.osu.edu/academic-departments/amis/",
+    "https://fisher.osu.edu/academic-departments/amis/current-prospective-students/phd-program/phd-curriculum"
+   ],
+   "fall2026": {
+    "status": "login_required",
+    "verified": true,
+    "source_url": "https://fisher.osu.edu/academic-departments/amis/speaker-series",
+    "note": "Checked live on 2026-12-12. /speaker-series and /speakers both redirect to a Drupal login page (/academic-departments/amis/user/login?destination=/academic-departments/amis/speaker-series). No public copy found: the AMIS home, research and PhD pages do not list colloquium speakers, and /colloquium and /research/colloquium return 404.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "login_required",
+    "verified": true,
+    "source_url": "https://fisher.osu.edu/academic-departments/amis/speaker-series",
+    "note": "Same login wall as Fall 2026.",
+    "events": []
+   },
+   "latest_year_listed": "unknown (page behind login; an older search-index copy showed 2024-25 as the latest year)",
+   "notes": "The AMIS home page still links to /speaker-series, but the page is no longer public. The PhD curriculum page confirms the TJ Burns Colloquium Series is the venue for research presentations and third-year PhD student talks. The page also used to list EY MAcc Speaker Series guests, a professional series. An OSU login, or asking the AMIS office (FCOB-AMIS@osu.edu), is needed to see the schedule."
+  },
+  {
+   "school": "University of California, Berkeley",
+   "unit": "Haas School of Business \u2014 Accounting Group / Center for Financial Reporting & Management (CFRM)",
+   "series_name": "Accounting Seminar (CFRM Research Seminars)",
+   "monitor_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+   "other_urls": [
+    "https://events.berkeley.edu/haas/event/340810-accounting-seminar-with-prof-tom-hagenberg",
+    "https://events.berkeley.edu/haas/event/340809-accounting-seminar-with-prof-kendall-lynch",
+    "https://events.berkeley.edu/haas/event/340808-accounting-seminar-with-prof-daphne-armstrong",
+    "https://events.berkeley.edu/haas/event/340807-accounting-seminar-with-prof-robert-bushman",
+    "https://haas.berkeley.edu/faculty-research/seminars/"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "verified": false,
+    "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+    "note": "The live page was loaded (HTTP 200) but now shows only 'Upcoming Events' (Spring 2027), so the Fall 2026 sessions are no longer listed. The six events below were seen earlier only in search-engine text of this page: Fridays 2:00-3:15 PM in C210, with no affiliation or title shown. They are UNVERIFIED; drop them if only verified data is wanted. The page's 'Past Workshops' table ends at 2023.",
+    "events": [
+     {
+      "date": "2026-10-09",
+      "speaker": "Martin Kapons",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": false
+     },
+     {
+      "date": "2026-10-16",
+      "speaker": "Christina Zhu",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": false
+     },
+     {
+      "date": "2026-10-23",
+      "speaker": "Frank Zhou",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": false
+     },
+     {
+      "date": "2026-10-30",
+      "speaker": "Elizabeth Blankespoor",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": false
+     },
+     {
+      "date": "2026-11-20",
+      "speaker": "Syrena Shirley",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": false
+     },
+     {
+      "date": "2026-12-04",
+      "speaker": "Mark Lang",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": false
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+    "note": "Seen on the live page under 'Upcoming Events': 'Accounting Seminar with Prof X', Fridays 2:00-3:15 PM, room C330. The listing shows no affiliations or paper titles. Each event links to an events.berkeley.edu detail page, which was not loaded because that host is not allowed. More dates may be added.",
+    "events": [
+     {
+      "date": "2027-03-05",
+      "speaker": "Tom Hagenberg",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": true
+     },
+     {
+      "date": "2027-03-19",
+      "speaker": "Kendall Lynch",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": true
+     },
+     {
+      "date": "2027-04-02",
+      "speaker": "Daphne Armstrong",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": true
+     },
+     {
+      "date": "2027-04-30",
+      "speaker": "Robert Bushman",
+      "affiliation": null,
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://haas.berkeley.edu/accounting/faculty-research/research-seminars/",
+      "verified": true
+     }
+    ]
+   },
+   "latest_year_listed": "Spring 2027 (upcoming events feed). The 'Past Workshops' archive table runs only through Spring 2023.",
+   "notes": "Page metadata gives dateModified 2023-11-08, but that covers the static text only: the 'Upcoming Events' block is a live feed from events.berkeley.edu, so past events drop off. Watch this page for newly added Spring 2027 dates. The faculty seminars page gives a different generic slot ('Accounting Seminar, Fridays 2-3:30 p.m., C250'). PHDBA229S, a doctoral 'Research Seminar in Accounting' course, is not the speaker series. Other events: the CFRM Conference."
+  },
+  {
+   "school": "University of Chicago",
+   "unit": "Booth School of Business \u2014 Accounting",
+   "series_name": "Accounting Research Workshop",
+   "monitor_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+   "other_urls": [
+    "https://www.chicagobooth.edu/research/chookaszian/events/jar-conference",
+    "https://www.chicagobooth.edu/faculty/research-workshops"
+   ],
+   "fall2026": {
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+    "note": "Autumn 2026 quarter fully posted with titles: 8 talks, Thursdays 1:20-2:50 pm, Harper C06. No workshop Nov 12 (JAE Conference), Nov 26 (Thanksgiving), Dec 10 (exam week).",
+    "events": [
+     {
+      "date": "2026-10-01",
+      "speaker": "Hans Christensen",
+      "affiliation": "Chicago Booth",
+      "title": "Accountants in Developing Economies",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true
+     },
+     {
+      "date": "2026-10-08",
+      "speaker": "Xiaoxi Wu",
+      "affiliation": "Bocconi University",
+      "title": "Skinner (1994) Revisited: Yes, Firms Still Voluntarily Disclose Bad News",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true
+     },
+     {
+      "date": "2026-10-15",
+      "speaker": "Samuel Chang",
+      "affiliation": "Chicago Booth",
+      "title": "Information Sharing in Global Audit Networks",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true
+     },
+     {
+      "date": "2026-10-22",
+      "speaker": "Ivan Marinovic",
+      "affiliation": "Stanford University",
+      "title": "Dynamic Disclosure and Incentives in Expert Services",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true
+     },
+     {
+      "date": "2026-10-29",
+      "speaker": "Qi Chen",
+      "affiliation": "Duke University",
+      "title": "Provisioning Against Bank Runs",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true
+     },
+     {
+      "date": "2026-11-05",
+      "speaker": "Oscar Timmermans",
+      "affiliation": "LSE",
+      "title": "Transparency on the Wrong Margin: Evidence from the Physician Payments Sunshine Act",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true
+     },
+     {
+      "date": "2026-11-19",
+      "speaker": "Khrystyna Bochkay",
+      "affiliation": "University of Miami",
+      "title": "Staying under the radar: The case of sustainability disclosures in the US",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true
+     },
+     {
+      "date": "2026-12-03",
+      "speaker": "Luminita Enache",
+      "affiliation": "University of Calgary",
+      "title": "Regulating Intermediary Pricing: Evidence from U.S. Medicaid Reforms",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "partial",
+    "verified": true,
+    "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+    "note": "Booth is on quarters; this term covers Winter 2027 + Spring 2027 quarters as shown on the page. Winter 2027: Jan 7, 14, 21, 28 and Feb 4 are 'TBD / Recruiting' (job-market talks, not listed as events); 4 named speakers Feb 11-Mar 4, titles TBD. Spring 2027: 14 named speakers Mar 22-May 20; most titles TBD. The Monday noon slots (Mar 22, Apr 5, Apr 12, Apr 19, May 3, May 17) are shorter sessions with Booth presenters, likely internal/PhD talks; the Thursday 1:20 slots are the external-speaker workshop. No workshop Apr 29 (JAR Conference Apr 30-May 1, 2027).",
+    "events": [
+     {
+      "date": "2027-02-11",
+      "speaker": "Charles McClure",
+      "affiliation": "Chicago Booth",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Winter 2027"
+     },
+     {
+      "date": "2027-02-18",
+      "speaker": "Anna Costello",
+      "affiliation": "Chicago Booth",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Winter 2027"
+     },
+     {
+      "date": "2027-02-25",
+      "speaker": "Martin Jacob",
+      "affiliation": "IESE Business School",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Winter 2027"
+     },
+     {
+      "date": "2027-03-04",
+      "speaker": "Wei Cai",
+      "affiliation": "Columbia University",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Winter 2027"
+     },
+     {
+      "date": "2027-03-22",
+      "speaker": "Subhradip Sarker",
+      "affiliation": "Chicago Booth",
+      "title": "Firm Cost Advantage",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027",
+      "slot": "Mon 12:00-1:00 pm"
+     },
+     {
+      "date": "2027-03-25",
+      "speaker": "Mary Vernon",
+      "affiliation": "UIC",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-04-01",
+      "speaker": "Martin Schmalz",
+      "affiliation": "Oxford (Sa\u00efd)",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-04-05",
+      "speaker": "Esteban Aburto",
+      "affiliation": "Chicago Booth",
+      "title": "How Does Contract Disclosure Affect Governments\u2019 Ability to Capture Resource Rents?",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027",
+      "slot": "Mon 12:00-1:00 pm"
+     },
+     {
+      "date": "2027-04-08",
+      "speaker": "Mirko Heinle",
+      "affiliation": "Wharton (UPenn)",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-04-12",
+      "speaker": "Killian Huber",
+      "affiliation": "Chicago Booth (Finance)",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027",
+      "slot": "Mon 11:45-1:00 pm"
+     },
+     {
+      "date": "2027-04-15",
+      "speaker": "Kristen Valentine",
+      "affiliation": "University of Georgia",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-04-19",
+      "speaker": "Jizhou Wang",
+      "affiliation": "Chicago Booth",
+      "title": "Financial Trademarks",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027",
+      "slot": "Mon 12:00-1:00 pm"
+     },
+     {
+      "date": "2027-04-22",
+      "speaker": "John Barrios",
+      "affiliation": "Yale",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-05-03",
+      "speaker": "Carolina Maia Silva Araujo",
+      "affiliation": "Chicago Booth",
+      "title": "Importing Credibility",
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027",
+      "slot": "Mon 12:00-1:00 pm"
+     },
+     {
+      "date": "2027-05-06",
+      "speaker": "Thomas Bourveau",
+      "affiliation": "Oxford (Sa\u00efd)",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-05-13",
+      "speaker": "Matthew Shaffer",
+      "affiliation": "UVA Darden",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027"
+     },
+     {
+      "date": "2027-05-17",
+      "speaker": "Laura Gu",
+      "affiliation": "Chicago Booth",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027",
+      "slot": "Mon 12:00-1:00 pm"
+     },
+     {
+      "date": "2027-05-20",
+      "speaker": "Aytekin Ertan",
+      "affiliation": "London Business School",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://www.chicagobooth.edu/faculty/research-workshops/accounting-research",
+      "verified": true,
+      "quarter": "Spring 2027"
+     }
+    ]
+   },
+   "latest_year_listed": "2026-27",
+   "notes": "Page states: 'The 2026\u201327 Accounting Research Workshop organizers are Booth professors Li Azinovic-Yang and Anthony Le.' Single HTML page with all three quarters; paper links posted when available. No page last-updated date shown. Dual-modality workshops (link emailed). Related: 2027 Ray Ball JAR Conference Apr 30-May 1, 2027 (separate conference). Verified by curl download on 2026-12-12."
+  },
+  {
+   "school": "University of Illinois Urbana-Champaign",
+   "unit": "Gies College of Business \u2014 Department of Accountancy",
+   "series_name": "Accountancy research workshop (no public schedule found)",
+   "monitor_url": "https://calendars.illinois.edu/list/7?KEYWORDS=accountancy&startDate=01/01/2027&endDate=05/31/2027",
+   "other_urls": [
+    "https://giesbusiness.illinois.edu/accountancy",
+    "https://giesbusiness.illinois.edu/events",
+    "https://calendars.illinois.edu/list/6581",
+    "https://giesbusiness.illinois.edu/news-and-events/aaa-international-accounting-section-2026-2027-webinar-series",
+    "https://giesbusiness.illinois.edu/accountancy/international-accounting-symposium"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://calendars.illinois.edu/list/7?KEYWORDS=accountancy&startDate=08/01/2026&endDate=05/31/2027",
+    "note": "Accountancy department page has no workshop/seminar link; Gies events page lists no accountancy seminars; the Gies Internal (Master) calendar (list/6581) includes only Finance Events; campus calendar keyword searches ('accountancy', 'accountancy workshop', 'accounting workshop', 'accountancy seminar', Aug 2026-May 2027) return only an employer showcase (Feb 3, 2027).",
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://calendars.illinois.edu/list/7?KEYWORDS=accountancy&startDate=08/01/2026&endDate=05/31/2027",
+    "note": "No Spring 2027 Accountancy workshop listings found on giesbusiness.illinois.edu or calendars.illinois.edu.",
+    "events": []
+   },
+   "latest_year_listed": "none found (no public workshop schedule on allowed Gies/Illinois sites)",
+   "notes": "research.giesbusiness.illinois.edu (Gies research events) was not on the allowed host list and was not checked. Related but separate (not the workshop): AAA International Accounting Section 2026-27 Webinar Series hosted by David Godsell (page loaded): 2026-09-15 Daniel Aobdia (Penn State) 'The Class Pay Gap in Public Accounting'; 2026-10-13 Ray Ball (Chicago) 'Some Thoughts on International Accounting Research'; 2026-11-17 Matthew Ege (Texas A&M); 2026-12-01 Alexander Edwards (Toronto); 2027-01-19 Kaitlyn Kroeger (Iowa) 'How Do U.S. Multinationals Navigate the Global Minimum Tax?'; 2027-02-16 Harald Amberger (WU Vienna); 2027-03-16 Pietro Bonetti (IESE); 2027-04-13 Shirley Lu (HBS). 2027 Illinois International Accounting Symposium April 14-17, 2027, University of Auckland."
+  },
+  {
+   "school": "University of Iowa",
+   "unit": "Tippie College of Business \u2014 Department of Accounting",
+   "series_name": "PwC (PricewaterhouseCoopers) Accounting Workshop / Friday research seminar",
+   "monitor_url": "https://events.uiowa.edu/api/v1/views/events_api.json?display_id=month&search=Accounting&filters[startdate][value][date]=01-01-2027&filters[enddate][value][date]=05-31-2027&items_per_page=100&page=0",
+   "other_urls": [
+    "https://events.uiowa.edu/department/367",
+    "https://tippie.uiowa.edu/faculty-research/forums",
+    "https://tippie.uiowa.edu/about/accounting-department",
+    "https://events.uiowa.edu/83148",
+    "https://students.tippie.uiowa.edu/sites/students.tippie.uiowa.edu/files/2026-04/accounting-grad-student-handbook.pdf"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://events.uiowa.edu/api/v1/views/events_api.json?display_id=month&search=Accounting&filters[startdate][value][date]=08-01-2026&filters[enddate][value][date]=05-31-2027&items_per_page=100&page=0",
+    "note": "UI events calendar (via its public JSON API, search 'Accounting', Aug 2026-May 2027) returns only 7 admissions/college events tagged Department of Accounting, no research workshops; searches for 'PwC' and 'PricewaterhouseCoopers' return nothing. Tippie Research Forums page and Accounting Department page list no accounting seminar series.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://events.uiowa.edu/api/v1/views/events_api.json?display_id=month&search=Accounting&filters[startdate][value][date]=01-01-2027&filters[enddate][value][date]=05-31-2027&items_per_page=100&page=0",
+    "note": "No Spring 2027 accounting workshops on events.uiowa.edu or tippie.uiowa.edu as of 2026-12-12.",
+    "events": []
+   },
+   "latest_year_listed": "2023-24 (last public listing: 'PriceWaterhouse Coopers Workshop: Stephen Glaeser', Dec 8, 2023, events.uiowa.edu/83148, seen in search only)",
+   "notes": "events.uiowa.edu/department/367 is a JavaScript app (HTML has no content); the JSON API at events.uiowa.edu/api/v1/views/events_api.json works and is the best automated check. The accounting PhD handbook (2026-04) describes weekly Friday PwC seminars with external and internal speakers (1:30-2:45pm), but the schedule is not posted publicly. Tippie Research Forums page lists only Tow Lectures (Finance, Economics), Business Analytics guest lecturer series, Behavioral and Research Methods roundtables."
+  },
+  {
+   "school": "University of Michigan",
+   "unit": "Stephen M. Ross School of Business \u2014 Accounting Area",
+   "series_name": "Kapnick Accounting Seminar Series",
+   "monitor_url": "https://michiganross.umich.edu/faculty-research/accounting-workshops",
+   "other_urls": [
+    "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting/kapnick-seminar-series",
+    "https://michiganross.umich.edu/faculty-research/areas-of-study/accounting",
+    "http://paton.bus.umich.edu/conference/harvey-e-kapnick-accounting-spring-conference"
+   ],
+   "fall2026": {
+    "status": "blocked",
+    "verified": false,
+    "source_url": "https://michiganross.umich.edu/faculty-research/accounting-workshops",
+    "note": "michiganross.umich.edu returned HTTP 403 to curl: a Cloudflare 'Just a moment...' bot-check page, for both the accounting-workshops and kapnick-seminar-series URLs. WebFetch also failed (host could not be resolved). Search results showed the series description but no Fall 2026 dates or speakers. No events recorded.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "blocked",
+    "verified": false,
+    "source_url": "https://michiganross.umich.edu/faculty-research/accounting-workshops",
+    "note": "Same block as Fall 2026. Search found no Winter 2027 Kapnick schedule. Michigan calls its January-April term 'Winter'. No events recorded.",
+    "events": []
+   },
+   "latest_year_listed": "Fall 2024 (unverified: the only schedule seen in search results, a page titled 'Kapnick Accounting Seminar Series - Fall 2024 Schedule')",
+   "notes": "The site could not be loaded (HTTP 403 Cloudflare bot check; WebFetch could not resolve the host). Search leads, unverified: the Fall 2024 page listed Brandon Gipper (Stanford, Nov 1), Brian Miller (Indiana, Nov 8) and Matthew Bloomfield (Wharton, Nov 19), 3:00-4:20 pm. The Harvey E. Kapnick Accounting Spring Conference (Paton Center) is a separate event and was listed for May 7-8, 2026. Faculty support contact shown in search: Sue Ruehle. To check the live schedule, open it in a browser or ask the area."
+  },
+  {
+   "school": "University of North Carolina at Chapel Hill",
+   "unit": "Kenan-Flagler Business School \u2014 Accounting",
+   "series_name": "Accounting research workshop (no public schedule page)",
+   "monitor_url": "https://www.kenan-flagler.unc.edu/programs/phd/academics-areas/accounting/",
+   "other_urls": [
+    "https://www.kenan-flagler.unc.edu/accounting/",
+    "https://www.kenan-flagler.unc.edu/wp-sitemap.xml",
+    "https://www.kenan-flagler.unc.edu/events/"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "source_url": "https://www.kenan-flagler.unc.edu/programs/phd/academics-areas/accounting/",
+    "note": "I loaded the PhD accounting page, the /accounting/ page and the /research/ page; none lists a workshop schedule. I scanned all 1,694 event URLs in the WordPress sitemap (last modified 2026-12-09): there are no accounting research workshop or seminar events, only MAC admissions events, symposia and similar. The WordPress search API returned nothing.",
+    "verified": true,
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "source_url": "https://www.kenan-flagler.unc.edu/programs/phd/academics-areas/accounting/",
+    "note": "Same as Fall: no public Spring 2027 accounting workshop listing found.",
+    "verified": true,
+    "events": []
+   },
+   "latest_year_listed": "none (no public accounting workshop schedule on the site)",
+   "notes": "UNC does not appear to post its accounting workshop schedule publicly. The PhD page lists only PhD seminar courses (e.g., Seminar in Empirical Accounting Research). Other series: the UNC Tax Symposium. In the earlier search pass, one summary dated it Apr 16-17, 2027 (paper deadline Dec 15, 2026) and another said Mar 18-19, 2027. I did not re-verify it on the site."
+  },
+  {
+   "school": "University of Notre Dame",
+   "unit": "Mendoza College of Business \u2014 Department of Accountancy",
+   "series_name": "Accountancy Seminars (Eugene B. Clark Research Seminar Series)",
+   "monitor_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+   "other_urls": [
+    "https://mendoza.nd.edu/news-events/speaker-series/eugene-clark-research-seminar-series/",
+    "https://mendoza.nd.edu/research-faculty/",
+    "https://mendoza.nd.edu/events/category/clark-research-seminar-series/list/?eventDisplay=past"
+   ],
+   "fall2026": {
+    "status": "blocked",
+    "verified": false,
+    "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+    "note": "The official page could not be loaded: curl got HTTP 403 (bot protection) and WebFetch failed. The event below comes only from search-index text of the Clark series listing and the research-faculty page. The category page also showed a conflicting slot for the same speaker (Nov 17, 9:00-10:15am). Other Fall 2026 talks may exist.",
+    "events": [
+     {
+      "date": "2026-11-13",
+      "speaker": "Daniel Wangerin",
+      "affiliation": "University of Wisconsin-Madison",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+      "verified": false
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "blocked",
+    "verified": false,
+    "source_url": "https://mendoza.nd.edu/events/category/clark-research-seminar-series/",
+    "note": "The official page could not be loaded (403). Search results showed no 2027 accountancy seminars.",
+    "events": []
+   },
+   "latest_year_listed": "2026-27 per search index (one Fall 2026 event, unverified)",
+   "notes": "mendoza.nd.edu refuses automated access (HTTP 403). Seminars usually run Fridays 10:00-11:15am, with one event page per talk. Search results also showed past talks: Spring 2026 had Granja (Chicago, Feb 20), Blann (Georgia Tech, Feb 27) and Armstrong (Stanford, Mar 20); Fall 2025 had Grewal (Toronto, Oct 3), Ogneva (USC, Oct 17) and Yoon (BU, Oct 31, 2025). The department also held the 2026 Notre Dame Accounting Research Conference (Sept 2026, on Cvent), a conference and not this series."
+  },
+  {
+   "school": "University of Pennsylvania",
+   "unit": "Wharton School \u2014 Accounting Department",
+   "series_name": "Accounting Department Workshop (Research Seminars)",
+   "monitor_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+   "other_urls": [
+    "https://research.wharton.upenn.edu/events-hq/a1WVr00000DkW0bMAF/",
+    "https://accountingtheory.org/events"
+   ],
+   "fall2026": {
+    "status": "posted",
+    "verified": true,
+    "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+    "note": "Fall 2026 posted with paper titles: 6 external speakers; time 12:00-1:20 pm, location 'SH DH 1203'. PhD Student Presentations on Aug 27, Sept 8, 10, 15, Dec 8, 10, 2026 (not listed as events).",
+    "events": [
+     {
+      "date": "2026-09-17",
+      "speaker": "Ilan Guttman",
+      "affiliation": "NYU",
+      "title": "Dynamic Voluntary Disclosure and Investment Efficiency",
+      "coauthors": null,
+      "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+      "verified": true
+     },
+     {
+      "date": "2026-10-15",
+      "speaker": "Gwen Yu",
+      "affiliation": "Michigan",
+      "title": "Informed merchants: A randomized field experiment on peer information of microenterprises in China",
+      "coauthors": null,
+      "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+      "verified": true
+     },
+     {
+      "date": "2026-10-22",
+      "speaker": "Christine Cuny",
+      "affiliation": "NYU",
+      "title": "How Information Frictions Shape Tax-Motivated Giving",
+      "coauthors": null,
+      "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+      "verified": true
+     },
+     {
+      "date": "2026-10-29",
+      "speaker": "Eddie Watts",
+      "affiliation": "Yale",
+      "title": "Trading in the Dark: Information Frictions in Private Markets",
+      "coauthors": null,
+      "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+      "verified": true
+     },
+     {
+      "date": "2026-11-05",
+      "speaker": "Maureen McNichols",
+      "affiliation": "Stanford",
+      "title": "Auditor Internal Control Attestation and Its Consequences for Innovation and Reporting Quality",
+      "coauthors": null,
+      "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+      "verified": true
+     },
+     {
+      "date": "2026-11-19",
+      "speaker": "Bill Mayew",
+      "affiliation": "Duke",
+      "title": "The Effect of Value-Based Payment Contracts on Hospital Costs and Quality",
+      "coauthors": null,
+      "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+      "verified": true
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://accounting.wharton.upenn.edu/research/workshops/",
+    "note": "Workshops page shows only a Fall 2026 table; no Spring 2027 section yet. Wharton Research events-hq page for the Accounting Department Workshop is JavaScript-rendered ('Loading Event Page...') and its RSS feed has no accounting entries. An earlier search snippet listing Feb 26-May 7 speakers (Venkatachalam, Leuz, Bradshaw, Ormazabal, Zakolyukina) had no year and could not be tied to 2027; not recorded.",
+    "events": []
+   },
+   "latest_year_listed": "2026-27 (Fall 2026 only)",
+   "notes": "Page last modified 2026-11-13 (WordPress article:modified_time / dateModified). No archive links for past years on the page. The weekly Wharton research seminar bulletin is reportedly PennKey-restricted. Related: AES Conference at Wharton June 4-5, 2027 (separate)."
+  },
+  {
+   "school": "University of Rochester",
+   "unit": "Simon Business School \u2014 Accounting",
+   "series_name": "Accounting Seminar / Accounting Workshop (ACC 501)",
+   "monitor_url": "https://simon.rochester.edu/faculty-research/areas-of-research/accounting",
+   "other_urls": [
+    "https://simon.rochester.edu/programs/phd/academics/accounting",
+    "https://simon.rochester.edu/sites/default/files/2026-11/Spring-2027-Course-Schedule-11.04.2026.html",
+    "https://simon.rochester.edu/events",
+    "https://simon.rochester.edu/sitemap.xml"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "source_url": "https://simon.rochester.edu/programs/phd/academics/accounting",
+    "note": "I loaded the PhD accounting page, the accounting research-area page, the /events page and the sitemap (993 URLs). None lists accounting workshop speakers. The PhD page mentions presenting the qualifying paper 'at AEC510 or an Accounting Workshop that fall'.",
+    "verified": true,
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "source_url": "https://simon.rochester.edu/sites/default/files/2026-11/Spring-2027-Course-Schedule-11.04.2026.html",
+    "note": "The Spring 2027 course schedule (generated Nov 4, 2026; loaded) lists ACC 501 section 1, 'Accounting Seminar', instructor Wu, 1 credit, in-person, with no days or times. It names no speakers.",
+    "verified": true,
+    "events": []
+   },
+   "latest_year_listed": "none (no public speaker list on the site)",
+   "notes": "The workshop runs as PhD course ACC 501 (coordinator Wu), and the speaker schedule is not public. The /events page shows only admissions and webinar events. Other series: the Rochester Business & Policy Seminar Series (not accounting), and conferences at /faculty-research/conferences. The JAE Conference was mentioned in the earlier search pass but was not re-verified."
+  },
+  {
+   "school": "University of Southern California",
+   "unit": "Marshall \u2014 Leventhal School of Accounting",
+   "series_name": "Accounting Research Forum (ARF; outside speakers each semester, run with the PhD course ACCT 621)",
+   "monitor_url": "https://www.marshall.usc.edu/departments/leventhal-school-accounting",
+   "other_urls": [
+    "https://www.marshall.usc.edu/departments/leventhal-school-accounting/faculty",
+    "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/files/accounting_phd_program_handbook_2024-2025_hu1uwup3qi.pdf"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://www.marshall.usc.edu/departments/leventhal-school-accounting",
+    "note": "Checked live on 2026-12-12. The old Accounting Research Forum URL (/departments/leventhal-school-accounting/faculty/accounting-research-forum) now redirects to the generic /departments page. Neither the Leventhal landing page nor its /faculty page links to any seminar, workshop or forum page. Guessed URLs (/seminars, /research, /research-seminars, /faculty/seminars, /leventhal-conferences) all redirect to /departments. No public schedule exists on marshall.usc.edu.",
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://www.marshall.usc.edu/departments/leventhal-school-accounting",
+    "note": "Same as Fall 2026: no public seminar page.",
+    "events": []
+   },
+   "latest_year_listed": "none currently public (the ARF page has been removed; an older search-index copy showed only Spring 2021)",
+   "notes": "The 2024-25 PhD handbook (PDF) says outside researchers present working papers each semester in the Leventhal Accounting Research Forum. The site no longer publishes the schedule, so it is probably available only internally or by email. monitor_url is the department landing page; watch it for a new seminar link. The SEC & Financial Reporting Conference (June 2026) is a conference, not the workshop series."
+  },
+  {
+   "school": "University of Texas at Austin",
+   "unit": "McCombs School of Business \u2014 Shulkin Department of Accounting",
+   "series_name": "Accounting Research Colloquium",
+   "monitor_url": "https://www.mccombs.utexas.edu/faculty-research/departments/accounting/research/research-colloquium/",
+   "other_urls": [
+    "https://news.mccombs.utexas.edu/faculty-news/upcoming-research-events-nov-26/",
+    "https://news.mccombs.utexas.edu/faculty-news/upcoming-research-events-october-2026/",
+    "https://news.mccombs.utexas.edu/faculty-news/upcoming-research-events-sep-2026/",
+    "https://news.mccombs.utexas.edu/faculty-news/"
+   ],
+   "fall2026": {
+    "status": "partial",
+    "verified": true,
+    "source_url": "https://news.mccombs.utexas.edu/faculty-news/upcoming-research-events-nov-26/",
+    "note": "The colloquium page itself (loaded, HTTP 200) still shows only 'Speakers 2025-2026'. The monthly McCombs News 'Upcoming Research Events' posts were also loaded. The Sep 2026 post (dated 2026-09-02) and the Oct 2026 post (dated 2026-10-01) list no accounting colloquium. The Nov 2026 post (dated 2026-11-04) lists one, below, at 10-11:15 a.m. in GSB 3.130. No December 2026 post was found.",
+    "events": [
+     {
+      "date": "2026-11-20",
+      "speaker": "Laura Wang",
+      "affiliation": "University of Illinois Urbana-Champaign",
+      "title": null,
+      "coauthors": null,
+      "source_url": "https://news.mccombs.utexas.edu/faculty-news/upcoming-research-events-nov-26/",
+      "verified": true
+     }
+    ]
+   },
+   "spring2027": {
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://www.mccombs.utexas.edu/faculty-research/departments/accounting/research/research-colloquium/",
+    "note": "The colloquium page was loaded and lists 2025-26 only. No 2026-27 or Spring 2027 speakers are posted, and no 2027 McCombs News research-events post exists yet.",
+    "events": []
+   },
+   "latest_year_listed": "2025-26 on the colloquium page (9/26/25 Eric Holzman through 4/24/26 Erin Towery). The Fall 2026 session is known only from the Nov 2026 news post.",
+   "notes": "The colloquium page's metadata gives dateModified 2026-02-24. It has an 'Invitees + notes / Date / School' table, plus past-speaker tables going back to 2022. Colloquia are typically Fridays 10-11:15 a.m. in GSB 3.130, supported by the Baker Hughes Inc. Centennial Lectureship. McCombs News posts a monthly 'Upcoming Research Events' list at news.mccombs.utexas.edu/faculty-news/, which is worth watching too: it was more current than the colloquium page this fall. Other events: the McCombs Accounting Research Conference, the Texas Audit Research Symposium, the Texas-Waterloo Tax Research Conference and the Ph.D. Conference (Nov 13, 2026)."
+  },
+  {
+   "school": "University of Washington",
+   "unit": "Foster School of Business \u2014 Accounting",
+   "series_name": "Accounting Research Workshop (ACCTG 599, weekly; no public schedule page)",
+   "monitor_url": "https://foster.uw.edu/faculty-research/academic-departments/accounting/",
+   "other_urls": [
+    "https://foster.uw.edu/academics/degree-programs/phd-program/major-areas-of-specialization/accounting/",
+    "https://foster.uw.edu/page-sitemap.xml",
+    "https://foster.uw.edu/wp-json/tribe/events/v1/events?search=accounting&start_date=2026-07-01&end_date=2027-06-30"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "source_url": "https://foster.uw.edu/faculty-research/academic-departments/accounting/",
+    "note": "The accounting department page loaded (200) but has no seminar or workshop section. The site sitemap has /seminars/ pages for Finance, Marketing, ISOM and Management & Organization but none for Accounting. The Foster events calendar API, searched for accounting, seminar and workshop in 2026-27, returns only Executive Education events.",
+    "verified": true,
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "source_url": "https://foster.uw.edu/faculty-research/academic-departments/accounting/",
+    "note": "Same as Fall: no public listing of accounting workshop speakers anywhere on foster.uw.edu.",
+    "verified": true,
+    "events": []
+   },
+   "latest_year_listed": "none (no public accounting workshop schedule on the site)",
+   "notes": "The PhD accounting page (loaded) lists 'ACCTG 599 (1) Accounting Research Workshop \u2014 Weekly accounting workshop series', so the series exists but its schedule is not public. monitor_url remains the department landing page because no schedule page exists. Accounting conference pages exist (UW Financial Reporting Conference, UBCOW Conference, RAST 2024, Burgstahler Conference); these are conferences, not the workshop. The sitemap was last modified 2026-12-11."
+  },
+  {
+   "school": "Yale University",
+   "unit": "Yale School of Management \u2014 Accounting",
+   "series_name": "Accounting seminar (weekly; no public schedule page)",
+   "monitor_url": "https://som.yale.edu/programs/phd/overview/accounting",
+   "other_urls": [
+    "https://som.yale.edu/faculty-research/faculty-directory/accounting",
+    "https://som.yale.edu/event/2026/07/2026-yale-accounting-conference",
+    "https://som.yale.edu/sitemap.xml"
+   ],
+   "fall2026": {
+    "status": "not_found",
+    "source_url": "https://som.yale.edu/programs/phd/overview/accounting",
+    "note": "I loaded the PhD accounting page and scanned the full sitemap (12,062 URLs, last modified 2026-12-11). Yale SOM has seminar-series pages for Finance, Operations, Organizations & Management, Marketing, and Innovation & Entrepreneurship, but none for Accounting. There are no 2026 or 2027 accounting seminar event pages.",
+    "verified": true,
+    "events": []
+   },
+   "spring2027": {
+    "status": "not_found",
+    "source_url": "https://som.yale.edu/programs/phd/overview/accounting",
+    "note": "Same as Fall: no public Spring 2027 accounting seminar listing.",
+    "verified": true,
+    "events": []
+   },
+   "latest_year_listed": "none (no public accounting seminar schedule on the site)",
+   "notes": "The PhD accounting page mentions 'weekly seminars where faculty and fellow PhD students present and discuss their work', but no speaker list is posted. The only accounting events on the site are conferences: the 2026 Yale Accounting Conference (event page /event/2026/07/, invitation only), plus older recruiting, summer and fall conferences."
+  }
+ ]
+}

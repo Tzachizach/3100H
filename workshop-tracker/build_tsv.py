@@ -21,6 +21,45 @@ STATUS_LABEL = {
 }
 
 
+SPEAKER_ALIASES = {
+    "John Manuel Barrios": "John Barrios",
+    "Joe Pacelli": "Joseph Pacelli",
+    "Ethan C. Rouen": "Ethan Rouen",
+}
+
+# Ordered (substring, canonical home institution); first match wins.
+HOME_RULES = [
+    ("booth", "Chicago Booth"), ("university of chicago", "Chicago Booth"),
+    ("columbia", "Columbia"), ("harvard", "Harvard"), ("stanford", "Stanford"),
+    ("wharton", "Wharton"), ("upenn", "Wharton"), ("yale", "Yale"),
+    ("mendoza", "Notre Dame"), ("notre dame", "Notre Dame"),
+    ("kenan-flagler", "UNC"), ("north carolina", "UNC"),
+    ("fisher", "Ohio State"), ("ohio state", "Ohio State"),
+    ("marshall", "USC"), ("usc", "USC"), ("eccles", "Utah"), ("utah", "Utah"),
+    ("zicklin", "Baruch"), ("baruch", "Baruch"), ("tilburg", "Tilburg"),
+    ("nyu", "NYU"), ("new york university", "NYU"), ("stern", "NYU"),
+    ("michigan", "Michigan"), ("duke", "Duke"), ("hong kong university of science", "HKUST"),
+    ("texas a&m", "Texas A&M"), ("university of texas", "UT Austin"), ("texas at austin", "UT Austin"),
+    ("illinois", "Illinois"), ("washington university", "WashU Olin"), ("olin", "WashU Olin"),
+    ("university of washington", "Washington"), ("notre", "Notre Dame"),
+    ("indiana", "Indiana"), ("kelley", "Indiana"), ("miami", "Miami"),
+    ("boston college", "Boston College"), ("pittsburgh", "Pittsburgh"), ("pitt", "Pittsburgh"),
+    ("colorado", "Colorado"), ("brigham young", "BYU"), ("arizona state", "Arizona State"),
+    ("calgary", "Calgary"), ("georgetown", "Georgetown"), ("virginia", "Virginia"), ("darden", "Virginia"),
+    ("london business school", "London Business School"), ("lse", "LSE"),
+    ("oxford", "Oxford"), ("zurich", "Zurich"), ("bocconi", "Bocconi"), ("iese", "IESE"),
+    ("georgia", "Georgia"), ("uic", "UIC"),
+]
+
+
+def home_of(aff):
+    a = (aff or "").lower()
+    for key, canon in HOME_RULES:
+        if key in a:
+            return canon
+    return (aff or "").strip()
+
+
 def clean(v):
     if v is None:
         return ""
@@ -38,8 +77,8 @@ def main(results_dir, out_dir, checked_at):
                    "fall_status", "fall_count", "fall_url", "fall_note", "fall_verified",
                    "spring_status", "spring_count", "spring_url", "spring_note", "spring_verified",
                    "latest_year_listed", "notes", "checked_at"]
-    event_cols = ["id", "school", "term", "date", "speaker", "affiliation",
-                  "title", "coauthors", "verified", "source_url"]
+    event_cols = ["id", "school", "term", "date", "speaker", "speaker_std", "affiliation",
+                  "home", "title", "coauthors", "note", "verified", "source_url"]
     srows, erows = [], []
     for d in depts:
         row = {"school": d["school"], "unit": d.get("unit"),
@@ -50,7 +89,8 @@ def main(results_dir, out_dir, checked_at):
         for key, label in TERMS:
             t = d.get(key) or {}
             pre = "fall" if key.startswith("fall") else "spring"
-            evs = t.get("events") or []
+            # Slots the page marks as internal presenter slots are not outside invitees.
+            evs = [e for e in (t.get("events") or []) if not e.get("slot")]
             row[pre + "_status"] = STATUS_LABEL.get(t.get("status"), t.get("status") or "Not found")
             row[pre + "_count"] = len(evs)
             row[pre + "_url"] = t.get("source_url")
@@ -59,7 +99,10 @@ def main(results_dir, out_dir, checked_at):
             for e in evs:
                 erows.append({"school": d["school"], "term": label,
                               "date": e.get("date"), "speaker": e.get("speaker"),
+                              "speaker_std": SPEAKER_ALIASES.get(clean(e.get("speaker")), clean(e.get("speaker"))),
                               "affiliation": e.get("affiliation"),
+                              "home": home_of(e.get("affiliation")),
+                              "note": "; ".join(x for x in [e.get("quarter"), e.get("status_note")] if x),
                               "title": e.get("title"),
                               "coauthors": e.get("coauthors"),
                               "verified": "yes" if e.get("verified") else "search only",
