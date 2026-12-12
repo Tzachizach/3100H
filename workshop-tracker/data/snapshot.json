@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T15:53:10Z",
+ "checked_at": "2026-12-12T15:54:49Z",
  "departments": [
   {
    "school": "Columbia University",
@@ -790,32 +790,6 @@
    },
    "latest_year_listed": "none (no public workshop schedule)",
    "notes": "The live PhD Accounting page says the department offers 'a workshop program that brings leading scholars to campus', but the schedule is not published. The old Texas A&M Accounting Research Conference URL (/departments/accounting/texas-am-accounting-research-conference/) now returns 404. Department contact: Accounting@mays.tamu.edu."
-  },
-  {
-   "school": "The Ohio State University",
-   "unit": "Fisher College of Business \u2014 Department of Accounting & MIS",
-   "series_name": "Thomas J. Burns Research Colloquium in Accounting and MIS (TJ Burns Colloquium Series; AMIS Speaker Series page)",
-   "monitor_url": "https://fisher.osu.edu/academic-departments/amis/speaker-series",
-   "other_urls": [
-    "https://fisher.osu.edu/academic-departments/amis/",
-    "https://fisher.osu.edu/academic-departments/amis/current-prospective-students/phd-program/phd-curriculum"
-   ],
-   "fall2026": {
-    "status": "login_required",
-    "verified": true,
-    "source_url": "https://fisher.osu.edu/academic-departments/amis/speaker-series",
-    "note": "Checked live on 2026-12-12. /speaker-series and /speakers both redirect to a Drupal login page (/academic-departments/amis/user/login?destination=/academic-departments/amis/speaker-series). No public copy found: the AMIS home, research and PhD pages do not list colloquium speakers, and /colloquium and /research/colloquium return 404.",
-    "events": []
-   },
-   "spring2027": {
-    "status": "login_required",
-    "verified": true,
-    "source_url": "https://fisher.osu.edu/academic-departments/amis/speaker-series",
-    "note": "Same login wall as Fall 2026.",
-    "events": []
-   },
-   "latest_year_listed": "unknown (page behind login; an older search-index copy showed 2024-25 as the latest year)",
-   "notes": "The AMIS home page still links to /speaker-series, but the page is no longer public. The PhD curriculum page confirms the TJ Burns Colloquium Series is the venue for research presentations and third-year PhD student talks. The page also used to list EY MAcc Speaker Series guests, a professional series. An OSU login, or asking the AMIS office (FCOB-AMIS@osu.edu), is needed to see the schedule."
   },
   {
    "school": "University of California, Berkeley",

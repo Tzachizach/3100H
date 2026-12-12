@@ -9,6 +9,10 @@ import json
 import os
 import sys
 
+# Departments kept in the research notes but not shown on the dashboard.
+# Ohio State is the home department: its own invitations are known.
+EXCLUDE = {"The Ohio State University"}
+
 TERMS = [("fall2026", "Fall 2026"), ("spring2027", "Spring 2027")]
 STATUS_LABEL = {
     "posted": "Posted",
@@ -71,6 +75,7 @@ def main(results_dir, out_dir, checked_at):
     for path in sorted(glob.glob(os.path.join(results_dir, "group*.json"))):
         with open(path) as f:
             depts.extend(json.load(f))
+    depts = [d for d in depts if d["school"] not in EXCLUDE]
     depts.sort(key=lambda d: d["school"])
 
     school_cols = ["school", "unit", "series_name", "monitor_url",
