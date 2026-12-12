@@ -1,0 +1,388 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.aw { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.aw-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); }
+.aw-lede { margin: 0; max-width: 70ch; color: var(--color-fg); line-height: 1.5; }
+.aw-sub { margin: var(--cds-gap-xs) 0 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.aw-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+.aw-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.aw-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-xs); }
+.aw-tile-num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; min-height: 1.2em; }
+.aw-tile-foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
+.aw-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.aw-scroll { overflow-x: auto; margin-top: var(--cds-gap-md); }
+.aw-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); }
+.aw-table th { text-align: left; font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.aw-table td { padding: var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.aw-table a { color: inherit; }
+.aw-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.aw-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.aw-pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--cds-font-size-caption); border: 1px solid currentColor; white-space: nowrap; }
+.aw-pill.ok { color: var(--color-ok); }
+.aw-pill.warn { color: var(--color-warn); }
+.aw-pill.bad { color: var(--color-bad); }
+.aw-pill.none { color: var(--color-fg-muted); }
+.aw-filters { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin-top: var(--cds-gap-md); }
+.aw-search { font: inherit; padding: 6px 10px; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background-color: var(--color-bg); color: var(--color-fg); min-width: 200px; flex: 1 1 200px; max-width: 320px; }
+.aw-chartbox { position: relative; min-height: 260px; margin-top: var(--cds-gap-md); }
+.aw-chartbox svg text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+.aw-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 10px; font-size: var(--cds-font-size-caption); max-width: 260px; }
+.aw-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-md); }
+.aw-notes summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+.aw-notes ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; line-height: 1.5; }
+.aw-note-cell { max-width: 38ch; }
+</style>
+
+<div class="aw">
+  <header id="overview">
+    <h1 class="aw-title">Accounting research workshops — Fall 2026 &amp; Spring 2027</h1>
+    <p class="aw-lede">Of the <b data-draw="n-depts" data-source="summary" data-field="depts" data-row="0">—</b> departments tracked, <b data-draw="n-spring" data-source="summary" data-field="spring_posted" data-row="0">—</b> have Spring 2027 speakers public so far and <b data-draw="n-fall" data-source="summary" data-field="fall_posted" data-row="0">—</b> list Fall 2026 speakers.</p>
+    <p class="aw-sub">Snapshot of each department's public workshop page, taken <span data-draw="checked-at" data-source="schools" data-field="checked_at" data-row="0">—</span>. Every row links to the page it came from.</p>
+  </header>
+
+  <div class="aw-tiles" id="tiles">
+    <div class="aw-card" id="tile-spring" data-embeddable>
+      <p class="aw-tile-label">Spring 2027 schedules public</p>
+      <div class="aw-tile-num dash-skeleton" data-draw="t-spring" data-source="summary" data-field="spring_posted" data-row="0"></div>
+      <p class="aw-tile-foot">departments with at least one named speaker</p>
+    </div>
+    <div class="aw-card" id="tile-spring-inv" data-embeddable>
+      <p class="aw-tile-label">Spring 2027 invitees listed</p>
+      <div class="aw-tile-num dash-skeleton" data-draw="t-spring-inv" data-source="summary" data-field="invitees_spring" data-row="0"></div>
+      <p class="aw-tile-foot">speaker slots across all departments</p>
+    </div>
+    <div class="aw-card" id="tile-fall" data-embeddable>
+      <p class="aw-tile-label">Fall 2026 schedules public</p>
+      <div class="aw-tile-num dash-skeleton" data-draw="t-fall" data-source="summary" data-field="fall_posted" data-row="0"></div>
+      <p class="aw-tile-foot">departments with at least one named speaker</p>
+    </div>
+    <div class="aw-card" id="tile-fall-inv" data-embeddable>
+      <p class="aw-tile-label">Fall 2026 invitees listed</p>
+      <div class="aw-tile-num dash-skeleton" data-draw="t-fall-inv" data-source="summary" data-field="invitees_fall" data-row="0"></div>
+      <p class="aw-tile-foot">speaker slots across all departments</p>
+    </div>
+    <div class="aw-card" id="tile-none" data-embeddable>
+      <p class="aw-tile-label">Nothing public for either term</p>
+      <div class="aw-tile-num dash-skeleton" data-draw="t-none" data-source="summary" data-field="none_public" data-row="0"></div>
+      <p class="aw-tile-foot">departments to recheck or ask directly</p>
+    </div>
+  </div>
+
+  <section class="aw-card" id="status" data-embeddable>
+    <h2 class="aw-h2">Status by department</h2>
+    <p class="aw-muted">Posted: named speakers on the page. Partial: some slots named. Dates only / TBD: a calendar with no names yet. Not found: no page for that term located.</p>
+    <div class="aw-scroll">
+      <table class="aw-table" data-source="schools" data-row-key="school">
+        <thead><tr>
+          <th data-field="school">Department</th>
+          <th data-field="series_name">Series</th>
+          <th data-field="fall_status">Fall 2026</th>
+          <th data-field="fall_count">Fall invitees</th>
+          <th data-field="spring_status">Spring 2027</th>
+          <th data-field="spring_count">Spring invitees</th>
+          <th data-field="latest_year_listed">Latest year shown</th>
+          <th data-field="notes">Notes</th>
+        </tr></thead>
+        <tbody data-draw="schools-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="aw-card" id="invitees" data-embeddable>
+    <h2 class="aw-h2">Invitees</h2>
+    <p class="aw-muted">Every speaker named on a department's page for the two terms, with the paper when the page gives it.</p>
+    <div class="aw-filters">
+      <select class="dash-select" id="f-term" aria-label="Term">
+        <option value="">Both terms</option>
+        <option value="Fall 2026">Fall 2026</option>
+        <option value="Spring 2027">Spring 2027</option>
+      </select>
+      <select class="dash-select" id="f-school" data-draw="school-filter" aria-label="Department" data-source="schools"></select>
+      <input class="aw-search" id="f-q" type="search" placeholder="Search speaker, school, paper" aria-label="Search invitees">
+      <span class="aw-muted" data-draw="events-count">—</span>
+    </div>
+    <div class="aw-scroll">
+      <table class="aw-table" data-source="events" data-row-key="id">
+        <thead><tr>
+          <th data-field="date">Date</th>
+          <th data-field="school">Host department</th>
+          <th data-field="speaker">Speaker</th>
+          <th data-field="affiliation">Home institution</th>
+          <th data-field="title">Paper</th>
+          <th data-field="source_url">Source</th>
+        </tr></thead>
+        <tbody data-draw="events-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="aw-two">
+    <section class="aw-card" id="home-institutions" data-embeddable>
+      <h2 class="aw-h2">Where the invitees come from</h2>
+      <p class="aw-muted">Home institutions with the most speaker slots, both terms combined.</p>
+      <div class="aw-chartbox" data-draw="affil-chart" data-source="affiliations"></div>
+    </section>
+    <section class="aw-card" id="circuit" data-embeddable>
+      <h2 class="aw-h2">Speakers on the circuit</h2>
+      <p class="aw-muted">Invited by two or more of the tracked departments this year.</p>
+      <div class="aw-scroll">
+        <table class="aw-table" data-source="repeat_speakers" data-row-key="speaker">
+          <thead><tr>
+            <th data-field="speaker">Speaker</th>
+            <th data-field="affiliation">Home institution</th>
+            <th data-field="visits">Visits</th>
+            <th data-field="hosts">Hosts</th>
+          </tr></thead>
+          <tbody data-draw="repeat-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <details class="aw-notes" id="method">
+    <summary>How this list was made</summary>
+    <ul>
+      <li>The 25 departments are a reputation-based list of leading U.S. accounting research departments; the BYU Accounting Research Rankings site could not be reached for this pass, so the list can be swapped for any ranking you prefer.</li>
+      <li>For each department, the external-speaker accounting research workshop (seminar, colloquium) was located on the school's own site, and only speakers seen on a fetched page are listed. Brown bags, internal series and conferences are noted, not listed.</li>
+      <li>"Not found" means no public page for that term was located on this pass; the schedule may exist behind a login or on a mailing list.</li>
+      <li>The "Monitor" link on each department is the page to recheck daily once updates are automated.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+window.awState = { term: '', school: '', q: '' };
+
+dash.calc('summary', {
+  inputs: ['schools', 'events'],
+  title: 'Snapshot totals',
+  description: 'Departments with named speakers per term, invitees listed per term, and departments with nothing public.',
+  fn: (schools, events) => [{
+    depts: schools.length,
+    fall_posted: schools.filter((s) => Number(s.fall_count) > 0).length,
+    spring_posted: schools.filter((s) => Number(s.spring_count) > 0).length,
+    none_public: schools.filter((s) => Number(s.fall_count) === 0 && Number(s.spring_count) === 0).length,
+    invitees_fall: events.filter((e) => e.term === 'Fall 2026').length,
+    invitees_spring: events.filter((e) => e.term === 'Spring 2027').length
+  }]
+});
+
+dash.calc('affiliations', {
+  inputs: ['events'],
+  title: 'Invitees by home institution',
+  description: 'Speaker slots per home institution, both terms, top 12.',
+  fn: (events) => {
+    const m = new Map();
+    for (const e of events) {
+      const a = (e.affiliation || '').trim();
+      if (!a) continue;
+      m.set(a, (m.get(a) || 0) + 1);
+    }
+    return [...m].map(([affiliation, slots]) => ({ affiliation, slots }))
+      .sort((a, b) => b.slots - a.slots || a.affiliation.localeCompare(b.affiliation)).slice(0, 12);
+  }
+});
+
+dash.calc('repeat_speakers', {
+  inputs: ['events'],
+  title: 'Speakers invited by two or more departments',
+  description: 'Speakers whose name appears at two or more host departments across both terms.',
+  fn: (events) => {
+    const m = new Map();
+    for (const e of events) {
+      const k = (e.speaker || '').trim();
+      if (!k) continue;
+      const r = m.get(k) || { speaker: k, affiliation: e.affiliation || '', hosts: new Set(), visits: 0 };
+      r.hosts.add(e.school); r.visits += 1; m.set(k, r);
+    }
+    return [...m.values()].filter((r) => r.hosts.size >= 2)
+      .map((r) => ({ speaker: r.speaker, affiliation: r.affiliation, visits: r.visits, hosts: [...r.hosts].sort().join('; ') }))
+      .sort((a, b) => b.visits - a.visits || a.speaker.localeCompare(b.speaker));
+  }
+});
+
+window.awSafeUrl = (u) => (typeof u === 'string' && /^https?:\/\//i.test(u.trim())) ? u.trim() : null;
+window.awFmtDate = (s) => {
+  const d = d3.utcParse('%Y-%m-%d')(s || '');
+  return d ? d3.utcFormat('%b %-d, %Y')(d) : (s || '');
+};
+window.awPill = (status) => {
+  const s = (status || '').toLowerCase();
+  const cls = s === 'posted' ? 'ok' : (s === 'partial' || s.startsWith('dates')) ? 'warn' : (s.includes('unreach') || s.includes('login')) ? 'bad' : 'none';
+  const el = document.createElement('span');
+  el.className = 'aw-pill ' + cls;
+  el.textContent = status || 'Not found';
+  return el;
+};
+window.awLink = (url, text) => {
+  const u = awSafeUrl(url);
+  if (!u) { const s = document.createElement('span'); s.textContent = text; return s; }
+  const a = document.createElement('a');
+  a.href = u; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text;
+  return a;
+};
+
+function awNum(name, field) {
+  dash.draw(name, (el) => {
+    const r = dash.data('summary');
+    if (r.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    el.textContent = (r.status === 'ok' && r.data && r.data[0]) ? d3.format(',')(r.data[0][field]) : '—';
+  });
+}
+awNum('n-depts', 'depts'); awNum('n-spring', 'spring_posted'); awNum('n-fall', 'fall_posted');
+awNum('t-spring', 'spring_posted'); awNum('t-spring-inv', 'invitees_spring');
+awNum('t-fall', 'fall_posted'); awNum('t-fall-inv', 'invitees_fall'); awNum('t-none', 'none_public');
+
+dash.draw('checked-at', (el) => {
+  const r = dash.data('schools');
+  const v = r.status === 'ok' && r.data[0] ? r.data[0].checked_at : '';
+  const d = v ? new Date(v) : null;
+  el.textContent = d && !isNaN(d) ? d3.timeFormat('%B %-d, %Y')(d) : '—';
+});
+
+dash.draw('schools-body', (tb) => {
+  const r = dash.data('schools');
+  tb.replaceChildren();
+  if (r.status !== 'ok') {
+    const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 8;
+    td.textContent = r.status === 'loading' ? 'Loading…' : (r.status === 'error' ? 'The department list failed to load.' : '—');
+    return;
+  }
+  for (const s of r.data) {
+    const tr = tb.insertRow();
+    const c0 = tr.insertCell();
+    c0.append(awLink(s.monitor_url, s.school));
+    const u = document.createElement('div'); u.className = 'aw-muted'; u.textContent = s.unit || ''; c0.append(u);
+    tr.insertCell().textContent = s.series_name || '—';
+    for (const p of ['fall', 'spring']) {
+      const c = tr.insertCell();
+      c.append(awPill(s[p + '_status']));
+      if (awSafeUrl(s[p + '_url'])) { const d = document.createElement('div'); d.className = 'aw-muted'; d.append(awLink(s[p + '_url'], 'schedule ↗')); c.append(d); }
+      if (s[p + '_note']) { const d = document.createElement('div'); d.className = 'aw-muted'; d.textContent = s[p + '_note']; c.append(d); }
+      const n = tr.insertCell(); n.className = 'aw-num'; n.textContent = s[p + '_count'] || '0';
+    }
+    tr.insertCell().textContent = s.latest_year_listed || '—';
+    const nc = tr.insertCell(); nc.className = 'aw-muted aw-note-cell'; nc.textContent = s.notes || '';
+  }
+});
+
+dash.draw('school-filter', (sel) => {
+  const r = dash.data('schools');
+  const names = r.status === 'ok' ? r.data.map((s) => s.school) : [];
+  sel.replaceChildren(new Option('All departments', ''), ...names.map((n) => new Option(n, n)));
+  sel.value = awState.school;
+  sel.onchange = () => { awState.school = sel.value; dash.draw('events-body'); dash.draw('events-count'); };
+});
+
+window.awFiltered = () => {
+  const r = dash.data('events');
+  if (r.status !== 'ok') return null;
+  const q = awState.q.trim().toLowerCase();
+  return r.data.filter((e) => (!awState.term || e.term === awState.term) && (!awState.school || e.school === awState.school) &&
+    (!q || [e.speaker, e.affiliation, e.school, e.title, e.coauthors].join(' ').toLowerCase().includes(q)));
+};
+
+dash.draw('events-count', (el) => {
+  const rows = awFiltered();
+  const all = dash.data('events');
+  el.textContent = rows ? `${rows.length} of ${all.data.length} invitees` : '—';
+});
+
+dash.draw('events-body', (tb) => {
+  const r = dash.data('events');
+  tb.replaceChildren();
+  const rows = awFiltered();
+  if (!rows) {
+    const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 6;
+    td.textContent = r.status === 'loading' ? 'Loading…' : (r.status === 'error' ? 'The invitee list failed to load.' : '—');
+    return;
+  }
+  if (!rows.length) {
+    const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 6; td.className = 'aw-muted';
+    td.textContent = 'No invitees match these filters.';
+    return;
+  }
+  let lastTerm = null;
+  for (const e of rows) {
+    if (!awState.term && e.term !== lastTerm) {
+      const h = tb.insertRow(); const td = h.insertCell(); td.colSpan = 6;
+      const b = document.createElement('b'); b.textContent = e.term; td.append(b);
+      lastTerm = e.term;
+    }
+    const tr = tb.insertRow(); tr.dataset.key = e.id;
+    const d = tr.insertCell(); d.className = 'aw-num'; d.textContent = awFmtDate(e.date);
+    tr.insertCell().textContent = e.school;
+    tr.insertCell().textContent = e.speaker;
+    tr.insertCell().textContent = e.affiliation || '—';
+    const t = tr.insertCell();
+    t.textContent = e.title || '—';
+    if (e.coauthors) { const c = document.createElement('div'); c.className = 'aw-muted'; c.textContent = 'with ' + e.coauthors; t.append(c); }
+    tr.insertCell().append(awLink(e.source_url, 'page ↗'));
+  }
+});
+
+dash.draw('repeat-body', (tb) => {
+  const r = dash.data('repeat_speakers');
+  tb.replaceChildren();
+  if (r.status !== 'ok' || !r.data || !r.data.length) {
+    const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 4; td.className = 'aw-muted';
+    td.textContent = r.status === 'ok' ? 'No speaker appears at two or more departments yet.' : (r.status === 'error' ? 'Failed to load.' : '—');
+    return;
+  }
+  for (const s of r.data) {
+    const tr = tb.insertRow();
+    tr.insertCell().textContent = s.speaker;
+    tr.insertCell().textContent = s.affiliation || '—';
+    const v = tr.insertCell(); v.className = 'aw-num'; v.textContent = s.visits;
+    const h = tr.insertCell(); h.className = 'aw-muted'; h.textContent = s.hosts;
+  }
+});
+
+dash.draw('affil-chart', (el) => {
+  const r = dash.data('affiliations');
+  if (r.status !== 'ok' || !r.data || !r.data.length) {
+    el.replaceChildren();
+    const p = document.createElement('p'); p.className = 'aw-muted';
+    p.textContent = r.status === 'ok' ? 'No invitees listed yet.' : (r.status === 'error' ? 'Failed to load.' : '—');
+    el.append(p); return;
+  }
+  const data = r.data;
+  el.replaceChildren();
+  const W = el.clientWidth || 400, barH = 20, gap = 6;
+  const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img')
+    .attr('aria-label', 'Bar chart of speaker slots by home institution: ' + data.map((d) => d.affiliation + ' ' + d.slots).join(', '));
+  const probe = svg.append('text').attr('x', -1000);
+  let labelW = 0;
+  for (const d of data) { probe.text(d.affiliation); labelW = Math.max(labelW, probe.node().getComputedTextLength()); }
+  probe.remove();
+  labelW = Math.min(labelW + 8, W * 0.45);
+  const H = data.length * (barH + gap);
+  svg.attr('height', H).attr('viewBox', `0 0 ${W} ${H}`);
+  const x = d3.scaleLinear().domain([0, d3.max(data, (d) => d.slots)]).range([0, Math.max(10, W - labelW - 30)]);
+  const tip = d3.select(el).append('div').attr('class', 'aw-tip').style('display', 'none');
+  const g = svg.selectAll('g').data(data).join('g').attr('transform', (d, i) => `translate(0,${i * (barH + gap)})`);
+  g.append('text').attr('x', labelW - 8).attr('y', barH / 2).attr('dy', '0.35em').attr('text-anchor', 'end')
+    .text((d) => d.affiliation).each(function () {
+      let t = this.textContent;
+      while (this.getComputedTextLength() > labelW - 10 && t.length > 4) { t = t.slice(0, -2); this.textContent = t + '…'; }
+    });
+  g.append('rect').attr('x', labelW).attr('height', barH).attr('width', (d) => x(d.slots)).attr('rx', 3)
+    .style('fill', dash.colors[0]);
+  g.append('text').attr('x', (d) => labelW + x(d.slots) + 6).attr('y', barH / 2).attr('dy', '0.35em').text((d) => d.slots);
+  g.on('pointerenter pointermove', (ev, d) => {
+    const [mx, my] = d3.pointer(ev, el);
+    tip.style('display', null).text(`${d.affiliation}: ${d.slots} speaker slot${d.slots === 1 ? '' : 's'}`)
+      .style('left', Math.min(mx + 12, W - 200) + 'px').style('top', (my + 12) + 'px');
+  }).on('pointerleave', () => tip.style('display', 'none'));
+});
+</script>
+<script>
+for (const sel of document.querySelectorAll('#f-term')) {
+  sel.addEventListener('change', () => { awState.term = sel.value; dash.draw('events-body'); dash.draw('events-count'); });
+}
+for (const inp of document.querySelectorAll('#f-q')) {
+  inp.addEventListener('input', () => { awState.q = inp.value; dash.draw('events-body'); dash.draw('events-count'); });
+}
+</script>
