@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T15:41:31Z",
+ "checked_at": "2026-12-12T15:53:10Z",
  "departments": [
   {
    "school": "Columbia University",
@@ -568,28 +568,28 @@
    "school": "Penn State University",
    "unit": "Smeal College of Business \u2014 Department of Accounting",
    "series_name": "Accounting weekly research colloquium (visiting researchers; no public schedule page found)",
-   "monitor_url": "https://www.smeal.psu.edu/accounting/research",
+   "monitor_url": "https://smeal.psu.edu/dept/accounting/research",
    "other_urls": [
     "https://www.smeal.psu.edu/phd/accounting/",
     "https://www.smeal.psu.edu/accounting/research/accounting-research-conference",
     "https://25livepub.collegenet.com/events-calendar/pa/university-park/business/smeal/accounting/finance/mba/marketing/management/trading-room/supply-chain/alumni/smeal-seminars"
    ],
    "fall2026": {
-    "status": "unreachable",
-    "verified": false,
-    "source_url": "https://www.smeal.psu.edu/accounting/research",
-    "note": "Not verified live. Every www.smeal.psu.edu URL returns HTTP 307 to https://smeal.psu.edu/... (no www), and that host is blocked in this session. Earlier web-search results found no accounting seminar schedule page and no Fall 2026 accounting talks on the Smeal 25Live seminars calendar.",
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://smeal.psu.edu/dept/accounting/research",
+    "note": "Accounting department and research pages and the Smeal events page load (Dec 12, 2026) but list no workshop speakers.",
     "events": []
    },
    "spring2027": {
-    "status": "unreachable",
-    "verified": false,
-    "source_url": "https://www.smeal.psu.edu/accounting/research",
-    "note": "Not verified live (same redirect problem). Search results showed no Spring 2027 listing.",
+    "status": "not_found",
+    "verified": true,
+    "source_url": "https://smeal.psu.edu/dept/accounting/research",
+    "note": "Accounting department and research pages and the Smeal events page load (Dec 12, 2026) but list no workshop speakers.",
     "events": []
    },
    "latest_year_listed": "none found (search index shows no public accounting seminar schedule; the Accounting Research Conference page covers May 2025)",
-   "notes": "To verify, smeal.psu.edu (no www) must be allowed: www.smeal.psu.edu always 307-redirects there. Per search results, the PhD emphasis page says there is a weekly research colloquium with visiting researchers, but no schedule was found online. The invitational Accounting Research Conference runs each May; its 15th edition was May 15-16, 2025."
+   "notes": "Checked live on Dec 12, 2026 after smeal.psu.edu was allowed: smeal.psu.edu/dept/accounting, /dept/accounting/research and /news/events have no accounting seminar listing. The PhD page mentions a weekly research colloquium, but its schedule is not public."
   },
   {
    "school": "Stanford University",
